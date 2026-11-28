@@ -9,6 +9,7 @@ Draft MCQ and MRQ questions for the Questions tab (`site/questions.html`). After
   Of the 540 questions, 454 rest on bold text, 69 on body text and 17 on panels.
 - **Source** lists the Guide topic IDs that back the answer.
 - Correct options are marked ✅ and repeated on the **Answer** line. Explanations never refer to option letters, so options can be shuffled when shown.
+- Options are written so the key cannot be spotted by test-taking tricks: it is not systematically the longest or most elaborate option, hedged wording ("can", "usually") is not reserved for keys, absolute wording ("always", "never") is not reserved for wrong options, there is no "all/none of the above", and MRQs vary in how many options are correct. The build enforces this; run `python3 tools/build_questions.py --cues` after editing.
 - These are study questions written for this guide, not official exam questions.
 
 ## Summary by topic
@@ -121,11 +122,11 @@ These topics are only links to external lessons (Git-Mastery tours, IDE guides, 
 **Question:** Which statements about Object-Oriented Programming are correct? (Select all that apply.)
 
 - A. It is a programming paradigm ✅
-- B. It guides how programmers structure a solution ✅
-- C. It is a programming language
-- D. Some languages support it alongside other paradigms ✅
+- B. It is a programming language, like Java or Python
+- C. Some languages support it alongside other paradigms ✅
+- D. Each language has to pick exactly one paradigm, such as OOP
 
-**Answer:** A, B, D
+**Answer:** A, C
 
 **Explanation:** OOP is a programming paradigm — a way of analysing problems and structuring solutions — not a language. Languages such as Java, Python and JavaScript support multiple paradigms.
 
@@ -136,7 +137,7 @@ These topics are only links to external lessons (Git-Mastery tours, IDE guides, 
 **Question:** Which pairing of language and paradigm matches the course material?
 
 - A. Haskell — functional programming ✅
-- B. Prolog — procedural programming
+- B. Prolog — procedural (imperative) programming
 - C. C — functional programming
 - D. Java — logic programming
 
@@ -166,8 +167,8 @@ These topics are only links to external lessons (Git-Mastery tours, IDE guides, 
 **Question:** Which statements reflect how OOP views a problem and its solution? (Select all that apply.)
 
 - A. The world is viewed as a network of interacting objects ✅
-- B. An OOP solution tries to create a similar object network in the computer's memory ✅
-- C. The virtual object network must match the real-world one exactly
+- B. An OOP solution builds a similar network of objects in memory ✅
+- C. The virtual network copies the real-world objects one for one
 - D. Objects interact by sending messages ✅
 
 **Answer:** A, B, D
@@ -180,10 +181,10 @@ These topics are only links to external lessons (Git-Mastery tours, IDE guides, 
 
 **Question:** For a physical calculator, the buttons and display are to the internal circuits as, for a software object, …
 
-- A. its state is to its behavior
+- A. its stored state is to the behavior it offers
 - B. its class is to its instances
 - C. its interface is to its implementation ✅
-- D. its messages are to its responses
+- D. its incoming messages are to its outgoing responses
 
 **Answer:** C
 
@@ -241,7 +242,7 @@ These topics are only links to external lessons (Git-Mastery tours, IDE guides, 
 **Question:** Which statements about Java constructors are correct? (Select all that apply.)
 
 - A. A constructor has the same name as its class ✅
-- B. A constructor does not declare a return type ✅
+- B. A constructor never declares a return type, not even `void` ✅
 - C. A constructor must be declared `static`
 - D. A class can have more than one constructor (overloading) ✅
 
@@ -255,10 +256,10 @@ These topics are only links to external lessons (Git-Mastery tours, IDE guides, 
 
 **Question:** What does `this(0, 0, 0);` do when it is the first statement of the constructor `public Time() { … }`?
 
-- A. It creates a second `Time` object and discards it
-- B. It calls another constructor of the same class, `Time(int, int, int)` ✅
-- C. It calls the constructor of the superclass
-- D. It assigns 0 to three local variables
+- A. It creates a second `Time` object with all fields set to 0 and discards it
+- B. It calls the constructor `Time(int, int, int)` of the same class ✅
+- C. It calls the superclass constructor with three zero arguments
+- D. It assigns 0 to three new local variables of the constructor
 
 **Answer:** B
 
@@ -270,10 +271,10 @@ These topics are only links to external lessons (Git-Mastery tours, IDE guides, 
 
 **Question:** Why is `this.hour = hour;` needed in the constructor `Time(int hour, int minute, int second)`?
 
-- A. Because instance variables can only be assigned through `this`
-- B. Because `hour` is a class-level variable
-- C. Because the parameter `hour` shadows the instance variable of the same name ✅
-- D. Because constructors cannot access parameters directly
+- A. Because Java needs `this` to assign any instance variable inside a constructor
+- B. Because `hour` is a class-level variable shared by all `Time` objects
+- C. Because the parameter `hour` shadows the instance variable `hour` ✅
+- D. Because a constructor's parameters are read-only until `this` is used
 
 **Answer:** C
 
@@ -285,10 +286,10 @@ These topics are only links to external lessons (Git-Mastery tours, IDE guides, 
 
 **Question:** Which variable is most suitable as a class-level variable?
 
-- A. `Player.totalScore` — the score of a player
-- B. `Course.totalStudents` — the students in a course
-- C. `ArrayList.total` — the number of items in a list
-- D. `Task.totalPendingTasks` — the number of pending tasks across all Task objects ✅
+- A. `Player.totalScore` — the total score that one player has earned
+- B. `Course.totalStudents` — the number of students enrolled in one course
+- C. `ArrayList.total` — the number of items stored in one particular list
+- D. `Task.totalPendingTasks` — the count of pending tasks among all tasks ✅
 
 **Answer:** D
 
@@ -301,11 +302,11 @@ These topics are only links to external lessons (Git-Mastery tours, IDE guides, 
 **Question:** Which statements about class-level (static) members in Java are correct? (Select all that apply.)
 
 - A. A static variable is shared by all instances of the class ✅
-- B. Class-level members should be accessed using the class name rather than an instance ✅
-- C. `static` combined with `final` is used to define constants ✅
+- B. Class-level members should be accessed using the class name ✅
+- C. Each object gets its own copy of a static variable when it is constructed
 - D. A static method can be called only after an object of the class has been created
 
-**Answer:** A, B, C
+**Answer:** A, B
 
 **Explanation:** Static fields are associated with the class, with one shared copy; they are referenced by the class name (e.g. `Bicycle.numberOfBicycles`), and `static final` defines constants. Static members can be used without creating any instance.
 
@@ -315,10 +316,10 @@ These topics are only links to external lessons (Git-Mastery tours, IDE guides, 
 
 **Question:** In `System.out.println("hi")`, which description is correct?
 
-- A. `out` is a class-level attribute of `System` and `println` is an instance-level method of the `out` object ✅
-- B. `out` is an instance-level attribute and `println` is a class-level method
-- C. Both `out` and `println` are class-level members of `System`
-- D. `System` is an object and `out` is its method
+- A. `out` is a class-level attribute of `System`, and `println` is an instance method of the `out` object ✅
+- B. `out` is an instance-level attribute of `System`, and `println` is a class-level method of `PrintStream`
+- C. Both `out` and `println` are class-level members, accessed through the class name `System`
+- D. `System` is an object, `out` is one of its methods and `println` is a method of the result
 
 **Answer:** A
 
@@ -330,10 +331,10 @@ These topics are only links to external lessons (Git-Mastery tours, IDE guides, 
 
 **Question:** A task's priority is stored as an `int` where 2, 1 and 0 mean high, medium and low. What is the main benefit of replacing it with an enumeration `Priority { HIGH, MEDIUM, LOW }`?
 
-- A. Enumerations use less memory than integers
-- B. The variable can no longer be assigned an invalid value, because the compiler catches it ✅
-- C. Enumerations can be compared faster than integers
-- D. The priority can then be changed at run time by the user
+- A. Enumerations take less memory than an `int`, so tasks load faster
+- B. The compiler rejects values outside the set, such as a stray 9 ✅
+- C. Enumerations are compared faster than integers in `if` statements
+- D. Users can then add new priority levels while the program runs
 
 **Answer:** B
 
@@ -347,10 +348,10 @@ These topics are only links to external lessons (Git-Mastery tours, IDE guides, 
 
 - A. They are defined using the `enum` keyword ✅
 - B. By convention, their constant names are written in uppercase ✅
-- C. They can have behaviors (methods) too ✅
+- C. They cannot declare methods; they only list constants
 - D. Their set of values can be extended while the program is running
 
-**Answer:** A, B, C
+**Answer:** A, B
 
 **Explanation:** An enum type is defined with `enum`, its fields are constants named in uppercase, and Java enums can also have behaviors. The set of values is fixed.
 
@@ -360,10 +361,10 @@ These topics are only links to external lessons (Git-Mastery tours, IDE guides, 
 
 **Question:** AB3's `Name` class declares `public static boolean isValidName(String test)`, which `ParserUtil` calls as `Name.isValidName(trimmedName)` before constructing a `Name`. Why is it appropriate for this to be a class-level method?
 
-- A. Because static methods run faster than instance methods
-- B. Because `Name` objects are immutable
-- C. Because validity is a question about the class of names in general, asked before any specific `Name` object exists ✅
-- D. Because Java requires validation methods to be static
+- A. Because static methods run faster than instance methods, and parsing is time-critical
+- B. Because `Name` objects are immutable, so they cannot have instance methods
+- C. Because the check concerns names in general and runs before any `Name` object exists ✅
+- D. Because Java requires validation methods in model classes to be `static`
 
 **Answer:** C
 
@@ -375,10 +376,10 @@ These topics are only links to external lessons (Git-Mastery tours, IDE guides, 
 
 **Question:** In AB3, `Person` keeps its fields `private` and offers methods such as `getName()`; `getTags()` returns `Collections.unmodifiableSet(tags)`. Which aspect of encapsulation does this mainly demonstrate?
 
-- A. The packaging aspect only
-- B. Multiple inheritance
-- C. Abstraction over control flow
-- D. The information hiding aspect: the data is reachable only through the object's interface ✅
+- A. Only the packaging aspect: data and behavior are bundled together
+- B. Multiple inheritance: `Person` combines the behavior of several classes
+- C. Abstraction over control flow: callers need not know the order of steps
+- D. Information hiding: outsiders reach the data only through its methods ✅
 
 **Answer:** D
 
@@ -407,10 +408,10 @@ These topics are only links to external lessons (Git-Mastery tours, IDE guides, 
 
 **Question:** Which statement about multiple inheritance is correct?
 
-- A. It means a class has several subclasses
-- B. It is when a class inherits directly from multiple classes, which Java does not allow among classes ✅
-- C. It is allowed among classes in Java and C#
-- D. It is another name for an inheritance hierarchy
+- A. It means one class has several direct subclasses that each extend it
+- B. A class inherits directly from several classes, which Java does not allow ✅
+- C. It is allowed among classes in both Java and C#, though Python and C++ forbid it
+- D. It is another name for an inheritance hierarchy several levels deep
 
 **Answer:** B
 
@@ -454,11 +455,11 @@ These topics are only links to external lessons (Git-Mastery tours, IDE guides, 
 
 - A. Every class except `Object` has exactly one direct superclass ✅
 - B. The keyword `extends` indicates that one class inherits from another ✅
-- C. Constructors are inherited by subclasses
+- C. Constructors are inherited by subclasses, just like public methods are
 - D. A subclass constructor can invoke a superclass constructor using `super(...)` ✅
-- E. A class with no explicit superclass is implicitly a subclass of `Object` ✅
+- E. A class with no `extends` clause has no superclass at all, not even `Object`
 
-**Answer:** A, B, D, E
+**Answer:** A, B, D
 
 **Explanation:** Java has single inheritance among classes, rooted at `Object`. Constructors are not members and so are not inherited, but they can be invoked from the subclass with `super`.
 
@@ -483,10 +484,10 @@ These topics are only links to external lessons (Git-Mastery tours, IDE guides, 
 
 **Question:** `Bicycle` declares only the constructor `Bicycle(int speed, int gear)`. `MountainBike extends Bicycle` has a constructor that does not call `super(...)` explicitly. What happens?
 
-- A. A compile-time error, because the compiler inserts a call to a no-argument superclass constructor that does not exist ✅
-- B. The `Bicycle` part of the object is left uninitialised at run time
-- C. The compiler inserts a call to `Bicycle(0, 0)`
-- D. Nothing; superclass constructors are optional
+- A. Compilation fails, as the implicit `super()` call has no matching `Bicycle()` constructor ✅
+- B. It compiles, but the `Bicycle` fields are left uninitialised when the object is created
+- C. The compiler inserts a call to `Bicycle(0, 0)`, using default values for both arguments
+- D. It compiles and runs, because calling a superclass constructor is optional in Java
 
 **Answer:** A
 
@@ -498,10 +499,10 @@ These topics are only links to external lessons (Git-Mastery tours, IDE guides, 
 
 **Question:** In AB3, `DeleteCommand`, `AddCommand`, `ListCommand` and the other command classes are each declared with `extends Command`. Which statement about this design is correct?
 
-- A. `Command` is more specialized than `DeleteCommand`
+- A. `Command` is more specialized than `DeleteCommand`, which is the general one
 - B. Each of them is-a `Command`, and `Command` is the more general class ✅
-- C. Each command class has several direct superclasses
-- D. `Command` inherits the `execute` method from its subclasses
+- C. Each command class has several direct superclasses, one per feature
+- D. `Command` inherits `execute` from its subclasses, so it can run them all
 
 **Answer:** B
 
@@ -513,10 +514,10 @@ These topics are only links to external lessons (Git-Mastery tours, IDE guides, 
 
 **Question:** AB3's `ParseException extends IllegalValueException` and its constructor body is `super(message);`. Why does it have to declare its own constructor and call `super`?
 
-- A. Because exception classes cannot have fields
-- B. Because `super` is required in every Java method
-- C. Because constructors are not inherited, so the subclass declares one and passes the message up to the superclass constructor ✅
-- D. Because `IllegalValueException` is abstract
+- A. Exception classes cannot have fields, so the message has to live in the superclass
+- B. Java requires a `super` call as the first statement of every method, not just constructors
+- C. Constructors are not inherited, so it must declare one and pass the message to `super` ✅
+- D. `IllegalValueException` is abstract, so each subclass has to supply its own message
 
 **Answer:** C
 
@@ -530,10 +531,10 @@ These topics are only links to external lessons (Git-Mastery tours, IDE guides, 
 
 **Question:** Which statement best captures what polymorphism lets you do?
 
-- A. Give several methods in one class the same name
-- B. Hide an object's data behind its interface
-- C. Create several objects from the same class
-- D. Write code targeting superclass objects, use it on subclass objects, and get possibly different results depending on the actual class ✅
+- A. Give several methods in one class the same name but different parameter lists
+- B. Hide an object's data behind its interface so that other objects cannot change it
+- C. Create many objects from one class, each with its own values for the same set of fields
+- D. Write code for superclass objects that works, possibly differently, on subclass objects ✅
 
 **Answer:** D
 
@@ -546,13 +547,13 @@ These topics are only links to external lessons (Git-Mastery tours, IDE guides, 
 **Question:** A `PetShelter` program is changed from separate `Cat[]` and `Dog[]` arrays with two loops to a single `Animal[]` array with one loop calling `speak()`. According to the course, in which ways is the polymorphic version better? (Select all that apply.)
 
 - A. It is shorter ✅
-- B. It is simpler ✅
+- B. It runs faster, since only one loop executes
 - C. It is more flexible: it keeps working when more animal types are added ✅
 - D. It no longer needs `Cat` and `Dog` to override `speak()`
 
-**Answer:** A, B, C
+**Answer:** A, C
 
-**Explanation:** Polymorphic code targeting the superclass is shorter, simpler and more flexible. It relies on the subclasses overriding `speak()` to give different results.
+**Explanation:** Polymorphic code targeting the superclass is shorter, simpler and more flexible; the course does not claim it is faster. It relies on the subclasses overriding `speak()` to give different results.
 
 ### W1.3-03 · MRQ
 
@@ -561,12 +562,12 @@ These topics are only links to external lessons (Git-Mastery tours, IDE guides, 
 **Question:** Which statements about abstract classes in Java are correct? (Select all that apply.)
 
 - A. An abstract class cannot be instantiated ✅
-- B. An abstract class can be used as a reference type ✅
+- B. An abstract class cannot be used as the declared type of a variable
 - C. A class with no abstract methods can still be declared abstract ✅
 - D. A concrete class can contain an abstract method
 - E. An abstract class can contain concrete methods ✅
 
-**Answer:** A, B, C, E
+**Answer:** A, C, E
 
 **Explanation:** Abstract classes cannot be instantiated but can be subclassed and used as types; they may contain concrete methods or none, and need not have abstract methods. A class containing an abstract method must itself be abstract.
 
@@ -591,10 +592,10 @@ These topics are only links to external lessons (Git-Mastery tours, IDE guides, 
 
 **Question:** What is an interface, conceptually?
 
-- A. A class whose methods are all private
-- B. A behavior specification: a collection of method specifications a class can commit to support ✅
-- C. A class that cannot have subclasses
-- D. The graphical part of an application
+- A. A class whose methods are all private and hidden from other classes
+- B. A behavior specification: method specifications that a class commits to support ✅
+- C. A class that cannot have subclasses, used to stop further inheritance
+- D. The graphical part of an application that users can click and type into
 
 **Answer:** B
 
@@ -608,11 +609,11 @@ These topics are only links to external lessons (Git-Mastery tours, IDE guides, 
 
 - A. An interface cannot be instantiated ✅
 - B. An interface can be used as a type, e.g. `DrivableVehicle dv = new CarModelX();` ✅
-- C. An interface can inherit from several other interfaces ✅
+- C. An interface can extend at most one other interface
 - D. A class can implement at most one interface
-- E. An interface can contain constants and static methods ✅
+- E. An interface can declare instance fields that each implementing object stores
 
-**Answer:** A, B, C, E
+**Answer:** A, B
 
 **Explanation:** Interfaces can only be implemented by classes (or extended by other interfaces), can serve as types, allow multiple inheritance among themselves, and may hold constants and static methods. A class can implement multiple interfaces while extending one class.
 
@@ -638,9 +639,9 @@ These topics are only links to external lessons (Git-Mastery tours, IDE guides, 
 **Question:** `AcademicStaff` is a subclass of `Staff`. Which statement is correct?
 
 - A. `AcademicStaff a = new Staff();` is allowed, because a staff member may be academic
-- B. Neither assignment is allowed
-- C. Both assignments are allowed
-- D. `Staff s = new AcademicStaff();` is allowed, because every `AcademicStaff` instance is a `Staff` instance ✅
+- B. Neither assignment compiles, since the types differ
+- C. Both assignments are allowed, since the classes are related
+- D. `Staff s = new AcademicStaff();` is allowed, as every `AcademicStaff` is a `Staff` ✅
 
 **Answer:** D
 
@@ -652,10 +653,10 @@ These topics are only links to external lessons (Git-Mastery tours, IDE guides, 
 
 **Question:** Which statement about method binding is correct?
 
-- A. Overridden methods are resolved at runtime using the object's actual type; overloaded methods are resolved at compile time ✅
-- B. Both overloaded and overridden methods are resolved at compile time
-- C. Overloaded methods are resolved at runtime; overridden methods at compile time
-- D. Both overloaded and overridden methods are resolved at runtime
+- A. Overridden methods bind at runtime by the object's type; overloaded ones bind at compile time ✅
+- B. Both overloaded and overridden methods are bound at compile time from the declared type
+- C. Overloaded methods bind at runtime by the object's type; overridden ones bind at compile time
+- D. Both overloaded and overridden methods are bound at runtime, by the object's actual type
 
 **Answer:** A
 
@@ -669,7 +670,7 @@ These topics are only links to external lessons (Git-Mastery tours, IDE guides, 
 
 - A. Substitutability
 - B. Operation overloading ✅
-- C. Dynamic binding
+- C. Dynamic (late) binding
 - D. Operation overriding
 
 **Answer:** B
@@ -686,10 +687,10 @@ Command command = addressBookParser.parseCommand(commandText);
 commandResult = command.execute(model);
 ```
 
-- A. Static binding chooses the method from the declared type `Command`
-- B. Method overloading of `execute` in `Command`
-- C. Dynamic binding resolves the overridden `execute` to the implementation in the object's actual class ✅
-- D. `LogicManager` copies the code of each command at compile time
+- A. Static binding picks `execute` from the declared type `Command` at compile time
+- B. Overloading: `Command` declares one `execute` overload per command type
+- C. Dynamic binding runs the `execute` override of the object's actual class ✅
+- D. `LogicManager` copies each command's `execute` code into itself at compile time
 
 **Answer:** C
 
@@ -702,9 +703,9 @@ commandResult = command.execute(model);
 **Question:** AB3 declares `public abstract class Command` with `public abstract CommandResult execute(Model model) throws CommandException;`. Which consequence follows?
 
 - A. `new Command()` can be used when no specific command is needed
-- B. Subclasses may not add other methods
-- C. `Command` cannot be used as a variable type
-- D. Every concrete subclass such as `ListCommand` must provide an implementation of `execute` ✅
+- B. Subclasses may not add methods beyond the inherited `execute` method
+- C. `Command` cannot be used as the declared type of a variable
+- D. Every concrete subclass such as `ListCommand` must implement `execute` ✅
 
 **Answer:** D
 
@@ -716,10 +717,10 @@ commandResult = command.execute(model);
 
 **Question:** AB3's `MainApp` declares the field `protected Logic logic;` and later assigns `logic = new LogicManager(model, storage);`, where `LogicManager implements Logic`. Which point about interfaces does this show?
 
-- A. An interface can be used as a type, and an implementing class object is-a instance of that type ✅
-- B. An interface can be instantiated when it has a single implementation
-- C. A class can extend an interface
-- D. Interfaces cannot declare methods
+- A. An interface can serve as a type for objects of any class that implements it ✅
+- B. An interface can be instantiated when it has only one implementing class
+- C. A class can extend an interface the same way it extends a superclass
+- D. An interface declares constants such as `logic`, not methods
 
 **Answer:** A
 
@@ -763,8 +764,8 @@ commandResult = command.execute(model);
 
 **Question:** Which statement correctly relates `List` and `ArrayList`?
 
-- A. `List` is an implementation of the `ArrayList` interface
-- B. Both are interfaces
+- A. `List` is a class, and `ArrayList` is an interface that `List` implements
+- B. Both are interfaces, and `ArrayList` extends `List`
 - C. `List` is an interface and `ArrayList` is one implementation of it ✅
 - D. Both are implementations of `Collection`
 
@@ -778,9 +779,9 @@ commandResult = command.execute(model);
 
 **Question:** Which statement about a `Map` is correct?
 
-- A. It can contain duplicate keys but not duplicate values
-- B. It gives access to elements by integer index
-- C. It holds elements in the order they are to be processed
+- A. It may contain duplicate keys, but each value must be unique
+- B. It gives access to its elements by a zero-based integer index
+- C. It holds elements in the order in which they are to be processed
 - D. It maps keys to values, and each key maps to at most one value ✅
 
 **Answer:** D
@@ -838,10 +839,10 @@ commandResult = command.execute(model);
 
 **Question:** AB3's `ArgumentMultimap` declares `private final Map<Prefix, List<String>> argMultimap = new HashMap<>();`. What does this line illustrate about the collections framework?
 
-- A. `Map` and `HashMap` are two names for the same class
-- B. `HashMap` is an interface that `Map` implements
-- C. A `Map` can contain duplicate keys when its values are lists
-- D. The variable is typed with the interface (`Map`) while the object is a concrete implementation (`HashMap`) ✅
+- A. `Map` and `HashMap` are two names for the same class, so either one can be used here
+- B. `HashMap` is an interface, and `Map` is the class that implements it here
+- C. A `Map` may hold duplicate keys as long as its values are lists of strings
+- D. The variable has the interface type `Map`; the object is the implementation `HashMap` ✅
 
 **Answer:** D
 
@@ -856,9 +857,9 @@ commandResult = command.execute(model);
 **Question:** What kind of situation are exceptions meant to deal with?
 
 - A. 'Unusual' but not entirely unexpected situations met at runtime ✅
-- B. The normal, most common path of execution
-- C. Situations that can never happen in a correct program
-- D. Compile-time syntax errors
+- B. The normal, most common path of execution through a method
+- C. Situations that can never happen in a correct, well-tested program
+- D. Compile-time syntax errors such as a missing semicolon
 
 **Answer:** A
 
@@ -870,10 +871,10 @@ commandResult = command.execute(model);
 
 **Question:** A user types the name of a file that does not exist, and the program gets a `FileNotFoundException`. Which category is this, and why?
 
-- A. A runtime exception, because it happens at run time
-- B. A checked exception, because a well-written application should anticipate and recover from it ✅
+- A. A runtime exception, because it is thrown while the program is running
+- B. A checked exception, as a good program should anticipate it and recover ✅
 - C. An error, because the file system is external to the application
-- D. An unchecked exception, because the compiler cannot predict it
+- D. An unchecked exception, because the compiler cannot predict user input
 
 **Answer:** B
 
@@ -901,10 +902,10 @@ commandResult = command.execute(model);
 
 **Question:** A method throws an exception that it does not handle itself. What does the runtime system do next?
 
-- A. Terminates the program immediately
-- B. Restarts the method from its first statement
-- C. Searches the call stack, in reverse order of the calls, for a handler whose type matches ✅
-- D. Returns `null` to the caller and continues
+- A. Terminates the program at once and prints the stack trace
+- B. Restarts the method from its first statement with the same arguments
+- C. Searches back through the call stack for a handler of a matching type ✅
+- D. Returns `null` to the caller and continues from the next statement
 
 **Answer:** C
 
@@ -956,10 +957,10 @@ System.out.println("D");
 
 **Question:** A method calls code that may throw a checked exception. What does the Catch or Specify Requirement demand?
 
-- A. The method must either enclose the code in a `try` with a matching handler or list the exception in its `throws` clause ✅
-- B. The method must both catch the exception and list it in a `throws` clause
-- C. The exception must be converted to a runtime exception
-- D. Nothing; the requirement applies only to unchecked exceptions
+- A. Handle it with `try`/`catch` or declare it in a `throws` clause ✅
+- B. Both catch the exception in a `try` block and also list it in `throws`
+- C. Wrap it in a runtime exception so the compiler no longer checks it
+- D. Nothing, since the requirement applies only to unchecked exceptions
 
 **Answer:** A
 
@@ -986,10 +987,10 @@ System.out.println("D");
 
 **Question:** In AB3, `CommandException extends Exception` and `DuplicatePersonException extends RuntimeException`. What follows from these declarations?
 
-- A. Both must be declared in `throws` clauses
-- B. `DuplicatePersonException` is checked and `CommandException` is unchecked
-- C. `CommandException` is checked, so `Command#execute` declares `throws CommandException`; `DuplicatePersonException` is unchecked and need not be declared ✅
-- D. Neither can be caught with a `catch` block
+- A. Both are checked, so every method that throws either must declare it
+- B. `DuplicatePersonException` is checked; `CommandException` is unchecked and need not be declared
+- C. `CommandException` is checked and must be declared; `DuplicatePersonException` need not be ✅
+- D. Neither can be caught with `catch`, as both are thrown from the model
 
 **Answer:** C
 
@@ -1001,10 +1002,10 @@ System.out.println("D");
 
 **Question:** In AB3, `DeleteCommand#execute` throws a `CommandException` for an invalid index, but the message is shown to the user by `MainWindow#executeCommand`, which has `catch (CommandException | ParseException e)`. Which benefit of exceptions does this show?
 
-- A. Exceptions prevent invalid input from being typed
-- B. Exceptions make the program terminate safely
-- C. Exceptions remove the need for a `throws` clause
-- D. The code that meets the problem need not know how to deal with it; the exception travels up the call stack to code that does ✅
+- A. Exceptions stop invalid input from being typed, so the user sees fewer errors
+- B. Exceptions make the program terminate safely as soon as a problem occurs
+- C. Exceptions remove the need for `throws` clauses in the methods they pass through
+- D. Code that meets the problem need not handle it; the exception travels up to code that does ✅
 
 **Answer:** D
 
@@ -1018,10 +1019,10 @@ System.out.println("D");
 
 **Question:** Which description of software engineering matches the course's "simply put" version?
 
-- A. Turning human needs into dependable software while dealing with real-world limits ✅
-- B. Writing code as quickly as possible
-- C. Managing programmers so that deadlines are met
-- D. Proving programs correct mathematically
+- A. Turning human needs into dependable software within real-world limits ✅
+- B. Writing working code as quickly as possible, then fixing it after release
+- C. Managing programmers so that each project meets its deadline and budget
+- D. Proving programs correct mathematically before any code is deployed
 
 **Answer:** A
 
@@ -1048,10 +1049,10 @@ System.out.println("D");
 
 **Question:** In "No Silver Bullet" (1986), why did Brooks predict that no single breakthrough would transform software development within ten years?
 
-- A. Because computers were not fast enough
-- B. Because programmers resist new tools
-- C. Because most of the remaining difficulty is essential complexity that comes from the problem itself, not from imperfect tools ✅
-- D. Because software projects are always under-funded
+- A. Computers of the 1980s were too slow to run more powerful development tools
+- B. Programmers resist new tools, so breakthroughs take decades to spread
+- C. Most remaining difficulty is essential complexity of the problem, not of the tools ✅
+- D. Software projects are always under-funded, so research cannot keep up
 
 **Answer:** C
 
@@ -1063,12 +1064,12 @@ System.out.println("D");
 
 **Question:** Which statements about software engineering today are consistent with the course? (Select all that apply.)
 
-- A. It covers the whole life of a system, not only writing its code ✅
+- A. It is mainly about writing code; deployment belongs to operations teams
 - B. Success is measured by the value delivered, not the amount of code written ✅
 - C. Generating code faster automatically produces better software
 - D. AI amplifies both the strengths and the weaknesses of the engineering process around it ✅
 
-**Answer:** A, B, D
+**Answer:** B, D
 
 **Explanation:** SE spans studying needs, designing, building, testing, deploying and improving. Faster generation does not automatically mean better software; teams with clear goals, good tests and reviews benefit, while others may just create defects sooner.
 
@@ -1078,10 +1079,10 @@ System.out.println("D");
 
 **Question:** What does the course conclude about software engineering fundamentals as AI takes on more implementation work?
 
-- A. They matter less, because AI writes most of the code
-- B. They matter only for teams that do not use AI
-- C. They will be replaced by natural-language prompts
-- D. They matter more, because engineers must understand the work to direct, evaluate or fix it ✅
+- A. They matter less, because AI now writes and tests most of the code in a project
+- B. They matter only for teams that do not yet use AI tools in their work
+- C. They will be replaced by skill in writing natural-language prompts
+- D. They matter more, since engineers must understand the work to direct or fix it ✅
 
 **Answer:** D
 
@@ -1093,7 +1094,7 @@ System.out.println("D");
 
 **Question:** Which description matches "AI-native software engineering"?
 
-- A. Redesigning the workflow itself for ongoing collaboration between humans and AI ✅
+- A. Redesigning the workflow for ongoing human–AI collaboration ✅
 - B. Humans handing AI multi-step tasks within today's workflow
 - C. Using an AI assistant for code completion inside the existing process
 - D. Letting AI release software without human involvement
@@ -1108,7 +1109,7 @@ System.out.println("D");
 
 **Question:** What is the main idea of The Mythical Man-Month, known as Brooks's law?
 
-- A. The second version of a system is always better than the first
+- A. The second version of a system tends to be better than the first
 - B. Adding manpower to a late software project makes it later ✅
 - C. Software cost doubles every eighteen months
 - D. No project should exceed ten developers
@@ -1129,10 +1130,10 @@ System.out.println("D");
 
 **Question:** A solo developer writes a small script over a weekend by coding straight away and fixing whatever breaks, with no explicit stages. What does the course say about this approach?
 
-- A. It is a sequential model with very short stages
-- B. It is never acceptable, even for small programs
-- C. It is code-and-fix: fine for small, short, one-person work, but it stops working as the software and the team grow ✅
-- D. It is an iterative model with one iteration
+- A. It is a sequential model in which each stage is very short
+- B. It is never acceptable, even for a small one-person program
+- C. Code-and-fix suits small solo work but stops working as the project grows ✅
+- D. It is an iterative model with one iteration, so it scales well
 
 **Answer:** C
 
@@ -1144,12 +1145,12 @@ System.out.println("D");
 
 **Question:** Which statements about the software development lifecycle (SDLC) are correct? (Select all that apply.)
 
-- A. Stages such as requirements, analysis, design, implementation and testing are collectively known as the SDLC ✅
-- B. The lifecycle ends when the product reaches its users
-- C. Deployment, operation and maintenance are commonly counted as lifecycle activities ✅
-- D. What happens after release, such as defect reports and feature requests, feeds back into development ✅
+- A. Stages such as requirements, design, implementation and testing make up the SDLC ✅
+- B. The lifecycle ends once the product has been released to its users
+- C. Maintenance is outside the SDLC, as it happens after the product is delivered
+- D. What happens after release, such as defect reports, feeds back into development ✅
 
-**Answer:** A, C, D
+**Answer:** A, D
 
 **Explanation:** Reaching users is not the end of the lifecycle; deployment, operation and maintenance count too, and what happens then becomes input to later work.
 
@@ -1161,11 +1162,11 @@ System.out.println("D");
 
 - A. It views software development as a linear process ✅
 - B. Each completed stage produces artifacts used by the next stage ✅
-- C. A strict version moves only in the forward direction ✅
+- C. It runs through all stages repeatedly, refining the product each cycle
 - D. It delivers a working product at the end of every stage
 - E. Feedback from integration and real users tends to arrive late ✅
 
-**Answer:** A, B, C, E
+**Answer:** A, B, E
 
 **Explanation:** The waterfall model goes through the stages in order, passing artifacts forward; strictly, it never goes back. Because each stage's output is checked mainly by the next stage, feedback arrives late. A working product appears only near the end.
 
@@ -1190,10 +1191,10 @@ System.out.println("D");
 
 **Question:** How do the sequential and iterative models differ in the way they divide a project?
 
-- A. Sequential divides by activity; iterative divides into bounded cycles that each run through several activities ✅
-- B. Sequential divides by team; iterative divides by feature
-- C. Sequential divides into cycles; iterative divides by activity
-- D. Both divide by activity, but iterative has shorter stages
+- A. Sequential splits by activity; iterative into cycles spanning several activities ✅
+- B. Sequential divides by team; iterative divides by feature, one feature per cycle
+- C. Sequential divides into cycles; iterative divides by activity, one activity per stage
+- D. Both divide by activity, but the iterative model runs much shorter stages
 
 **Answer:** A
 
@@ -1205,10 +1206,10 @@ System.out.println("D");
 
 **Question:** A team building a Minesweeper game spends its first iteration producing the complete, polished UI with no game logic behind it. Which approach is this, and what is its consequence?
 
-- A. Breadth-first; a working product exists after the iteration
+- A. Breadth-first; a working product can be delivered after the iteration
 - B. Depth-first; the iteration may not produce a working product ✅
 - C. Breadth-first; all components evolve in parallel
-- D. Depth-first; every feature is partially usable
+- D. Depth-first; every feature may be partially usable
 
 **Answer:** B
 
@@ -1220,9 +1221,9 @@ System.out.println("D");
 
 **Question:** What is the difference between iterating and incrementing?
 
-- A. They are two names for the same thing
-- B. Iterating adds new functionality; incrementing fixes defects
-- C. Iterating reworks something that already exists in light of feedback; incrementing adds to it ✅
+- A. They are two names for the same activity in iterative projects
+- B. Iterating adds new functionality; incrementing fixes defects found in testing
+- C. Iterating reworks what exists based on feedback; incrementing adds to it ✅
 - D. Iterating is done in sequential projects; incrementing in iterative ones
 
 **Answer:** C
@@ -1236,9 +1237,9 @@ System.out.println("D");
 **Question:** A project depends on an unproven technology. According to the course, when should work that tests this assumption be scheduled, and why?
 
 - A. In the last iteration, when the rest of the product is stable
-- B. Whenever the team has spare time
+- B. Whenever the team has spare time, so other work is not delayed
 - C. Never; risky assumptions should be removed from the project
-- D. In an early iteration, because finding out you were wrong is cheapest while changing course is still cheap ✅
+- D. In an early iteration, while changing course is still cheap ✅
 
 **Answer:** D
 
@@ -1252,10 +1253,10 @@ System.out.println("D");
 
 **Question:** Why are Integrated Development Environments called "integrated"?
 
-- A. They support most development-related work, such as editing, building and debugging, within the same tool ✅
-- B. They can only be used with integrated build servers
+- A. They bring editing, building and debugging together in one tool ✅
+- B. They work only with build servers that are integrated into the IDE
 - C. They integrate the work of several developers into one code base
-- D. They integrate the program with the operating system at run time
+- D. They link the program with the operating system, so it runs faster
 
 **Answer:** A
 
@@ -1269,12 +1270,12 @@ System.out.println("D");
 
 - A. Syntax error highlighting ✅
 - B. Debugging by executing the program one step at a time ✅
-- C. Code navigation and auto-completion ✅
-- D. Support for automated testing and version management ✅
+- C. Writing the requirements specification from user interviews
+- D. Guaranteeing that code which compiles has no bugs
 
-**Answer:** A, B, C, D
+**Answer:** A, B
 
-**Explanation:** IDEs typically provide an editor with highlighting, completion and navigation, build support, a debugger, and further tools such as testing and version management support. Not every IDE has every feature, but most have them in some form.
+**Explanation:** IDEs typically provide an editor with highlighting, completion and navigation, build support, a debugger, and further tools such as testing and version management support. They do not gather requirements, and code that compiles can still have bugs.
 
 ## [W2.5] Intro to Automated Testing
 
@@ -1284,10 +1285,10 @@ System.out.println("D");
 
 **Question:** At a minimum, what does a test case specify?
 
-- A. The name of the tester and the date of the test
-- B. The input to the software under test and the expected behavior ✅
-- C. The code that fixes the defect being tested
-- D. The number of defects the test should find
+- A. The name of the tester and the date on which the test is run
+- B. The input to the SUT and its expected behavior ✅
+- C. The code that fixes the defect the test is meant to reveal
+- D. The number of defects that the test is expected to find
 
 **Answer:** B
 
@@ -1299,10 +1300,10 @@ System.out.println("D");
 
 **Question:** A test case fails. Why does the course say this indicates only a *potential* defect in the software under test?
 
-- A. Because failures are usually caused by hardware
-- B. Because a defect exists only after a developer confirms it
-- C. Because the mismatch could be due to an error in the test case itself ✅
-- D. Because the software may still pass other test cases
+- A. Because failures are usually caused by faulty hardware, not software
+- B. Because a defect exists only after a developer has confirmed it
+- C. Because the test case itself could be the thing that is wrong ✅
+- D. Because the software may still pass other test cases for that feature
 
 **Answer:** C
 
@@ -1329,10 +1330,10 @@ System.out.println("D");
 
 **Question:** "Regression testing is the automated re-testing of software after it has been modified." How accurate is this statement?
 
-- A. Fully accurate
+- A. Fully accurate: regression testing is automated by definition
 - B. Inaccurate: regression testing checks only the modified lines
-- C. Inaccurate: regression testing is done before modification
-- D. Partially accurate: regression testing need not be automated, although automation makes it more practical ✅
+- C. Inaccurate: regression testing is usually done before modification
+- D. Partially accurate: it need not be automated, though automation helps ✅
 
 **Answer:** D
 
@@ -1344,12 +1345,12 @@ System.out.println("D");
 
 **Question:** What makes a test case 'automated'?
 
-- A. It can be run programmatically and its pass/fail result is determined programmatically ✅
-- B. It runs every time the developer saves a file
-- C. It is written by a tool rather than a person
-- D. It needs no expected output
+- A. It runs every time the developer saves a file in the IDE
+- B. Both running it and judging pass/fail are done by a program ✅
+- C. It is written by a tool rather than by a person
+- D. It needs no expected output, since the program can decide
 
-**Answer:** A
+**Answer:** B
 
 **Explanation:** An automated test case is both executed and judged by a program, which cuts the effort of repeated runs and avoids the human error manual testing is prone to.
 
@@ -1362,10 +1363,10 @@ System.out.println("D");
 java AddressBook < input.txt > output.txt
 ```
 
-- A. `<` sends the program's output to `input.txt`
-- B. `<` feeds `input.txt` to the app as if typed by the user, and `>` writes the app's output to `output.txt` ✅
-- C. The app's code must be changed to read from files
-- D. The command compares the two files automatically
+- A. `<` sends the program's output to `input.txt`; `>` reads `output.txt` as input
+- B. `<` feeds `input.txt` in as typed input; `>` writes the output to `output.txt` ✅
+- C. The app's code must be changed to read its input from files
+- D. The command also compares the two files and reports any difference
 
 **Answer:** B
 
@@ -1377,10 +1378,10 @@ java AddressBook < input.txt > output.txt
 
 **Question:** In which case will testing by input/output redirection and file comparison NOT work?
 
-- A. The app reads several lines of input
-- B. The expected output is long
+- A. The app reads many lines of input from the user
+- B. The expected output is several pages long
 - C. The app's output contains the current time ✅
-- D. The app is written in Python
+- D. The app is written in Python instead of Java
 
 **Answer:** C
 
@@ -1398,9 +1399,9 @@ java AddressBook < input.txt > output.txt
 
 **Question:** What is 'integration' in software development?
 
-- A. Converting source code into machine code
-- B. Installing the product on the user's machine
-- C. Merging two companies' development teams
+- A. Converting source code into machine code for a target platform
+- B. Installing the finished product on the user's machine
+- C. Merging two companies' development teams into one
 - D. Combining parts of a software product to form a whole ✅
 
 **Answer:** D
@@ -1415,10 +1416,10 @@ java AddressBook < input.txt > output.txt
 
 - A. They automate the steps of the build process, usually by means of build scripts ✅
 - B. Some of them also serve as dependency management tools ✅
-- C. Gradle and Maven are examples for Java ✅
+- C. JUnit and Checkstyle are examples of build automation tools for Java
 - D. They are needed only when a project has no automated tests
 
-**Answer:** A, B, C
+**Answer:** A, B
 
 **Explanation:** Build tools such as Gradle, Maven, Ant and Make automate steps like compiling, testing and packaging via build scripts; Maven and Gradle also manage third-party dependencies. Running automated tests is typically one of the build steps.
 
@@ -1428,10 +1429,10 @@ java AddressBook < input.txt > output.txt
 
 **Question:** What does continuous deployment (CD) add to continuous integration (CI)?
 
-- A. Changes are also deployed to end users, not only integrated, built and tested ✅
-- B. Automatic running of tests after each change
-- C. Automatic compilation after each change
-- D. Manual approval of each change by a tester
+- A. Changes are also deployed to end users automatically ✅
+- B. Automatic running of the tests after each code change
+- C. Automatic compilation of the code after each change
+- D. Manual approval of each change by a tester before merging
 
 **Answer:** A
 
@@ -1443,10 +1444,10 @@ java AddressBook < input.txt > output.txt
 
 **Question:** AB3's repository contains `.github/workflows/gradle.yml`, which runs `./gradlew check coverage` on every push and pull request. Which practice is this an example of?
 
-- A. Continuous deployment, because the app is released to users on every push
-- B. Continuous integration, because building and testing happen automatically after each code change ✅
-- C. Dependency management, because Gradle downloads libraries
-- D. Manual regression testing
+- A. Continuous deployment: the app is released to users on every push
+- B. Continuous integration: each change is built and tested automatically ✅
+- C. Dependency management: Gradle downloads the libraries the app needs
+- D. Manual regression testing, triggered by a developer before each release
 
 **Answer:** B
 
@@ -1458,10 +1459,10 @@ java AddressBook < input.txt > output.txt
 
 **Question:** AB3's `build.gradle` lists JUnit and Jackson libraries under `dependencies { … }` as well as defining tasks such as running tests and building the JAR. Which statement about Gradle does this illustrate?
 
-- A. Gradle is only a compiler
-- B. Gradle replaces the need for revision control
-- C. Gradle is a build automation tool that also serves as a dependency management tool ✅
-- D. Gradle is a continuous deployment service
+- A. Gradle is only a compiler, invoked in place of `javac`
+- B. Gradle replaces the need for revision control of the code
+- C. Gradle automates builds and also manages dependencies ✅
+- D. Gradle is a continuous deployment service hosted on GitHub
 
 **Answer:** C
 
@@ -1475,10 +1476,10 @@ java AddressBook < input.txt > output.txt
 
 **Question:** What is JavaDoc?
 
-- A. A Java library for reading documents
-- B. A tool that checks that code matches its comments
-- C. A coding standard for writing Java comments
-- D. A tool that generates API documentation in HTML format from comments in the source code ✅
+- A. A Java library for reading and writing documents such as PDF and HTML files
+- B. A tool that checks that code behaves as its comments describe
+- C. A coding standard that specifies how Java comments are formatted
+- D. A tool that generates HTML API documentation from source-code comments ✅
 
 **Answer:** D
 
@@ -1505,10 +1506,10 @@ java AddressBook < input.txt > output.txt
 
 **Question:** What does `new FileWriter(filePath, true)` do differently from `new FileWriter(filePath)`?
 
-- A. It appends to the file instead of overwriting its current content ✅
-- B. It writes binary data instead of text
+- A. It appends to the file instead of overwriting its content ✅
+- B. It writes binary data instead of text, using a byte buffer
 - C. It creates the file only if it does not already exist
-- D. It closes the file automatically after each write
+- D. It closes the file automatically after each `write` call
 
 **Answer:** A
 
@@ -1521,9 +1522,9 @@ java AddressBook < input.txt > output.txt
 **Question:** Which pairing of class and purpose matches the course material?
 
 - A. `java.io.File` — reads the lines of a file one at a time
-- B. `java.nio.file.Files` — a utility class offering file operations such as copy and delete ✅
-- C. `Scanner` — copies and deletes files
-- D. `FileWriter` — checks whether a file exists
+- B. `java.nio.file.Files` — utility operations such as copy and delete ✅
+- C. `Scanner` — copies, moves and deletes files on the disk
+- D. `FileWriter` — checks whether a file exists before reading it
 
 **Answer:** B
 
@@ -1537,13 +1538,13 @@ java AddressBook < input.txt > output.txt
 
 - A. The package statement goes at the very top of every source file in the package ✅
 - B. The package of a type should match the folder path of its source file ✅
-- C. Package names are written in all lower case ✅
+- C. Package names are written in PascalCase, like class names
 - D. Importing a package also imports its sub-packages
-- E. A static import lets static members be used without the type name ✅
+- E. A static import brings in every class of a package at once
 
-**Answer:** A, B, C, E
+**Answer:** A, B
 
-**Explanation:** Packages need a package statement first in each file, match the folder structure, and use lower-case names. Packages do not behave as hierarchies: `import a.b.*` does not import classes in `a.b.c`.
+**Explanation:** Packages need a package statement first in each file, match the folder structure, and use lower-case names. Packages do not behave as hierarchies: `import a.b.*` does not import classes in `a.b.c`. A static import brings in static members of a type so they can be used without the type name.
 
 ### W3.4-06 · MCQ
 
@@ -1551,10 +1552,10 @@ java AddressBook < input.txt > output.txt
 
 **Question:** Class `Main` in package `seedu.tojava` needs the public class `Processor` from package `seedu.tojava.logic`, without adding any `import` statement. What can it do?
 
-- A. Nothing; an import is mandatory
-- B. Refer to it as `logic.Processor`
-- C. Refer to it by its fully qualified name, `seedu.tojava.logic.Processor` ✅
-- D. Move `Main` into the default package
+- A. Nothing; an `import` statement is mandatory for any other package
+- B. Refer to it as `logic.Processor`, relative to its own package
+- C. Use its fully qualified name, `seedu.tojava.logic.Processor` ✅
+- D. Move `Main` into the default package, which sees all classes
 
 **Answer:** C
 
@@ -1566,10 +1567,10 @@ java AddressBook < input.txt > output.txt
 
 **Question:** A member is declared `protected`. From where can it be accessed?
 
-- A. Only within its own class
-- B. Only within its own package
-- C. From any class anywhere
-- D. Within its own package and, in addition, by subclasses of its class in other packages ✅
+- A. Only within its own class and any nested classes
+- B. Only within its own package, like a member with no modifier
+- C. From any class anywhere, exactly like a `public` member
+- D. Only within its package and from subclasses in other packages ✅
 
 **Answer:** D
 
@@ -1582,9 +1583,9 @@ java AddressBook < input.txt > output.txt
 **Question:** A top-level class is declared without any access modifier. Which classes can see it?
 
 - A. Only classes within its own package ✅
-- B. All classes everywhere
-- C. Only its subclasses
-- D. Only itself
+- B. All classes everywhere, as if it were public
+- C. Only its subclasses, in any package
+- D. Only itself and its nested classes
 
 **Answer:** A
 
@@ -1596,10 +1597,10 @@ java AddressBook < input.txt > output.txt
 
 **Question:** How are Java applications typically delivered, and how is such a file launched?
 
-- A. As `.class` files, launched with `javac`
-- B. As JAR files, with an executable JAR launched using `java -jar foo.jar` ✅
-- C. As `.java` files, launched with `java`
-- D. As ZIP files, launched by double-clicking the source folder
+- A. As compiled `.class` files, each launched with `javac`
+- B. As JAR files; an executable JAR is run with `java -jar foo.jar` ✅
+- C. As `.java` source files, launched with the `java` command
+- D. As ZIP files of the source, launched by double-clicking the folder
 
 **Answer:** B
 
@@ -1611,10 +1612,10 @@ java AddressBook < input.txt > output.txt
 
 **Question:** AB3's `AddCommand.java` is stored at `src/main/java/seedu/address/logic/commands/AddCommand.java`. What must its package statement be, and why?
 
-- A. `package commands;` — only the last folder counts
+- A. `package commands;` — the folder the file is directly in is what counts
 - B. `package src.main.java.seedu.address.logic.commands;` — the full path from the project root
-- C. `package seedu.address.logic.commands;` — the package should match the folder path under the source root ✅
-- D. No package statement is needed for classes in sub-folders
+- C. `package seedu.address.logic.commands;` — it matches the folder path under the source root ✅
+- D. None — classes in sub-folders of the source root need no package statement
 
 **Answer:** C
 
@@ -1626,10 +1627,10 @@ java AddressBook < input.txt > output.txt
 
 **Question:** AB3's `Name.java` contains `import static java.util.Objects.requireNonNull;` and then calls `requireNonNull(name);`. What does the static import achieve?
 
-- A. It makes `Objects` a superclass of `Name`
-- B. It copies the method into the `Name` class at compile time
-- C. It imports every class in `java.util`
-- D. It lets the static method be used without writing the type name `Objects` ✅
+- A. It makes `Objects` a superclass of `Name`, so its methods are inherited
+- B. It copies the method's code into the `Name` class at compile time
+- C. It imports every class in `java.util` for use in `Name`
+- D. It lets `requireNonNull` be called without the type name `Objects` ✅
 
 **Answer:** D
 
@@ -1644,9 +1645,9 @@ java AddressBook < input.txt > output.txt
 **Question:** What is the aim of a coding standard?
 
 - A. To make the entire code base look as if it was written by one person ✅
-- B. To let each developer keep a recognisable personal style
-- C. To make the code run faster
-- D. To reduce the number of comments needed
+- B. To let each developer keep a recognisable personal style in their files
+- C. To make the code run faster by avoiding slow constructs
+- D. To reduce the number of comments needed in the code
 
 **Answer:** A
 
@@ -1659,7 +1660,7 @@ java AddressBook < input.txt > output.txt
 **Question:** You join an existing project. What is the recommended approach to coding standards?
 
 - A. Use the style you are most productive with
-- B. Find out the coding standard the project currently uses and follow it closely ✅
+- B. Learn the coding standard the project already uses and follow it ✅
 - C. Propose a new standard that follows your previous company's practice
 - D. Follow no standard until the code is reviewed
 
@@ -1673,10 +1674,10 @@ java AddressBook < input.txt > output.txt
 
 **Question:** AB3 applies the `checkstyle` Gradle plugin with rules in `config/checkstyle/checkstyle.xml`, and the rules are run as part of the build's checks. What is the purpose of this setup in terms of code quality?
 
-- A. To measure how much of the code is covered by tests
-- B. To generate API documentation
-- C. To enforce a consistent coding standard across all contributors automatically ✅
-- D. To optimise the compiled code
+- A. To measure how much of the code is covered by the test suite
+- B. To generate API documentation from the comments in the code
+- C. To enforce one coding standard automatically for all contributors ✅
+- D. To optimise the compiled code before the JAR file is built
 
 **Answer:** C
 
@@ -1690,10 +1691,10 @@ java AddressBook < input.txt > output.txt
 
 **Question:** What is developer testing?
 
-- A. Testing that checks whether developers follow the coding standard
-- B. Testing performed only after the product is released
-- C. Testing of development tools such as compilers
-- D. Testing done by the developers themselves, as opposed to dedicated testers or end-users ✅
+- A. Testing that checks whether the developers follow the team's coding standard
+- B. Testing performed only after the product has been released to users
+- C. Testing of development tools such as compilers and IDEs
+- D. Testing done by the developers themselves, not by testers or end-users ✅
 
 **Answer:** D
 
@@ -1707,12 +1708,12 @@ java AddressBook < input.txt > output.txt
 
 - A. Locating the cause of a failure is difficult because the search space is larger ✅
 - B. Fixing a bug found then could result in major rework ✅
-- C. One bug might hide other bugs ✅
-- D. The delivery may have to be delayed ✅
+- C. Bugs found late are cheaper to fix because the code is stable by then
+- D. Testing can no longer be automated once the product is complete
 
-**Answer:** A, B, C, D
+**Answer:** A, B
 
-**Explanation:** All four are listed by the course, which is why early testing is preferred: the earlier a bug is found, the easier and cheaper it is to fix.
+**Explanation:** The course lists a larger search space for the cause of a failure, major rework, bugs hiding other bugs and delayed delivery, which is why early testing is preferred: the earlier a bug is found, the easier and cheaper it is to fix. Late testing does not make fixes cheaper, and it does not prevent automation.
 
 ### W3.6-03 · MCQ
 
@@ -1720,12 +1721,12 @@ java AddressBook < input.txt > output.txt
 
 **Question:** How does the cost of fixing a bug change as a project moves towards release?
 
-- A. It goes up: the earlier a bug is found, the easier and cheaper it is to fix ✅
-- B. It stays about the same
-- C. It goes down, because the code is better understood
-- D. It depends only on who finds the bug
+- A. It stays about the same, whatever the stage of the project
+- B. It falls, because the code is better understood by release time
+- C. It rises: the earlier a bug is found, the cheaper it is to fix ✅
+- D. It depends only on who finds the bug, not on when it is found
 
-**Answer:** A
+**Answer:** C
 
 **Explanation:** The rule of thumb is that earlier is cheaper, since late-found bugs can require major rework, especially if they stem from design or requirements.
 
@@ -1737,10 +1738,10 @@ java AddressBook < input.txt > output.txt
 
 **Question:** What is a test driver?
 
-- A. A person who leads the testing team
-- B. Code that 'drives' the SUT by invoking it with test inputs and verifying that the behavior is as expected ✅
-- C. A stub that replaces a dependency
-- D. A tool that measures test coverage
+- A. A person who leads the testing team and assigns test cases
+- B. Code that invokes the SUT with test inputs and checks its behavior ✅
+- C. A stub that replaces a dependency of the SUT during testing
+- D. A tool that measures how much code the tests cover
 
 **Answer:** B
 
@@ -1752,10 +1753,10 @@ java AddressBook < input.txt > output.txt
 
 **Question:** What is unit testing?
 
-- A. Testing the whole system against the requirements
+- A. Testing the whole system against the requirements specification
 - B. Testing whether units integrate correctly with each other
-- C. Testing individual units such as methods or classes to ensure each piece works correctly ✅
-- D. Testing by end users in their own environment
+- C. Testing each individual unit such as a method or class on its own ✅
+- D. Testing by end users in their own environment before release
 
 **Answer:** C
 
@@ -1767,10 +1768,10 @@ java AddressBook < input.txt > output.txt
 
 **Question:** A JUnit test method is named `intDivision_zeroDivisor_exceptionThrown`. What do the three parts stand for?
 
-- A. Test class, test number, tester
-- B. Setup, action, cleanup
-- C. Package, class, method
-- D. Unit being tested, description of the test inputs, expected outcome ✅
+- A. Test class, test number and the name of the tester
+- B. Setup steps, the action performed and the cleanup
+- C. Package, class and method of the code under test
+- D. Unit tested, test inputs and expected outcome ✅
 
 **Answer:** D
 
@@ -1790,10 +1791,10 @@ try {
 }
 ```
 
-- A. It makes the test fail if the call did not throw an exception ✅
-- B. It rethrows the exception to JUnit
-- C. It marks the test as skipped
-- D. It resets the object for the next test
+- A. It fails the test if the call did not throw an exception ✅
+- B. It rethrows the caught exception so JUnit can report it
+- C. It marks the test as skipped when no exception occurs
+- D. It resets the `IntPair` object before the next test runs
 
 **Answer:** A
 
@@ -1805,10 +1806,10 @@ try {
 
 **Question:** `Logic` depends on `Storage`. A test creates `new Logic(new DatabaseStorage())` and checks `Logic`'s output. Why is this not a proper unit test of `Logic`?
 
-- A. Because `Logic` has a constructor parameter
-- B. Because a bug in `DatabaseStorage` could affect the result, so `Logic` is not tested in isolation ✅
-- C. Because the test uses assertions
-- D. Because unit tests may not create objects
+- A. `Logic` takes a constructor parameter, so it cannot be unit tested
+- B. A bug in `DatabaseStorage` could change the result, so `Logic` is not isolated ✅
+- C. The test uses assertions, which unit tests should avoid
+- D. Unit tests may not create objects of other classes at all
 
 **Answer:** B
 
@@ -1820,13 +1821,13 @@ try {
 
 **Question:** Which statements about a stub are correct? (Select all that apply.)
 
-- A. It has the same interface as the component it replaces ✅
+- A. It must expose a simpler interface than the component it replaces
 - B. Its implementation is so simple that it is unlikely to have bugs ✅
 - C. It mimics responses only for a limited set of predetermined inputs ✅
 - D. It computes its responses by querying the real database
 - E. Its responses are typically hard-coded ✅
 
-**Answer:** A, B, C, E
+**Answer:** B, C, E
 
 **Explanation:** A stub shares the interface of the real component but has a trivial implementation that returns hard-coded responses for a few predetermined inputs, rather than computing or retrieving them.
 
@@ -1837,13 +1838,13 @@ try {
 **Question:** In JUnit 5, which annotation marks a method that should run before every test method in the class?
 
 - A. `@BeforeAll`
-- B. `@Disabled`
+- B. `@BeforeTest`
 - C. `@BeforeEach` ✅
-- D. `@Tag`
+- D. `@AfterEach`
 
 **Answer:** C
 
-**Explanation:** `@BeforeEach` runs before each test method and `@BeforeAll` once for the class. `@Disabled` switches a test off temporarily and `@Tag` labels tests.
+**Explanation:** `@BeforeEach` runs before each test method, `@BeforeAll` once for the whole class and `@AfterEach` after each test method. `@BeforeTest` is not a JUnit 5 annotation.
 
 ### W3.7-08 · MCQ · AB3
 
@@ -1851,10 +1852,10 @@ try {
 
 **Question:** AB3's `AddCommandTest` defines a private class `ModelStub implements Model` whose methods all throw `AssertionError`, with small subclasses that override only what a test needs, and passes these to `AddCommand#execute` instead of a `ModelManager`. What is the purpose?
 
-- A. To make the tests run in parallel
-- B. To test `ModelManager` more thoroughly
-- C. To avoid writing assertions
-- D. To test `AddCommand` in isolation from the real Model implementation ✅
+- A. To make the tests run in parallel without sharing state
+- B. To test `ModelManager` more thoroughly through `AddCommand`
+- C. To avoid writing assertions in each test method
+- D. To test `AddCommand` in isolation from the real `Model` ✅
 
 **Answer:** D
 
@@ -1866,10 +1867,10 @@ try {
 
 **Question:** `DeleteCommandTest` in AB3 has a test method named `execute_invalidIndexUnfilteredList_throwsCommandException`. What does this name tell you?
 
-- A. It tests `execute` with an invalid index on an unfiltered list and expects a `CommandException` ✅
-- B. The test is disabled until the index bug is fixed
-- C. It tests three different methods in one test
-- D. It is an integration test of the UI
+- A. It calls `execute` with an invalid index on an unfiltered list and expects an exception ✅
+- B. The test is disabled until the index bug in `execute` is fixed
+- C. It tests three methods — `execute`, `invalidIndex` and `throwsCommandException`
+- D. It is an integration test of the UI's handling of invalid list input
 
 **Answer:** A
 
@@ -1888,11 +1889,11 @@ try {
 **Question:** Which statements about models are correct? (Select all that apply.)
 
 - A. A model is a representation of something else ✅
-- B. A model gives a simpler view of a complex entity because it captures only a selected aspect ✅
-- C. Multiple models of the same entity may be needed to capture it fully ✅
+- B. A model gives a simpler view by capturing only a selected aspect ✅
+- C. A model should be complete enough that no second model is needed
 - D. A good model captures every aspect of the entity it represents
 
-**Answer:** A, B, C
+**Answer:** A, B
 
 **Explanation:** Models are abstractions: each omits some aspects, which is why several models may be needed. A class diagram, for instance, captures structure but not behavior.
 
@@ -1932,10 +1933,10 @@ try {
 
 **Question:** What characterises model-driven development (MDD)?
 
-- A. Models are drawn after coding, purely as documentation
-- B. Models are used only to communicate with customers
-- C. Models are the primary engineering artifacts: the system is first created as models, which are then converted to code ✅
-- D. Code is written first and models are generated from it automatically
+- A. Models are drawn after coding, purely as documentation for maintainers
+- B. Models are used only to communicate with customers, not developers
+- C. The system is first built as models, which are then converted to code ✅
+- D. Code is written first, and models are generated from it automatically
 
 **Answer:** C
 
@@ -1947,10 +1948,10 @@ try {
 
 **Question:** What is the Unified Modeling Language (UML)?
 
-- A. A programming language for generating models
-- B. A process for gathering requirements
-- C. A tool for drawing diagrams
-- D. A graphical notation to describe various aspects of a software system ✅
+- A. A programming language for writing models that are executed directly
+- B. A process for gathering and documenting requirements
+- C. A drawing tool for creating diagrams of a software design
+- D. A graphical notation for describing aspects of a software system ✅
 
 **Answer:** D
 
@@ -1962,10 +1963,10 @@ try {
 
 **Question:** The AB3 Developer Guide shows an architecture diagram, a separate (partial) class diagram for each component, and sequence diagrams for specific commands. Which point about models does this best illustrate?
 
-- A. Multiple models of the same entity may be needed, each capturing a selected aspect ✅
-- B. Models are useful only as blueprints for code generation
-- C. A single model should capture every aspect of a system
-- D. Class diagrams can show behavior as well as structure
+- A. Several models of one entity may be needed, each showing one aspect ✅
+- B. Models are useful only as blueprints for generating code
+- C. A single model should capture all aspects of the system at once
+- D. Class diagrams can show behavior over time as well as structure
 
 **Answer:** A
 
@@ -1996,7 +1997,7 @@ try {
 
 - A. Dependencies, drawn as dashed arrows
 - B. Inheritance, drawn as a triangle
-- C. Associations, drawn as solid lines between the classes ✅
+- C. Associations, drawn as solid lines ✅
 - D. Notes, drawn as boxes with a folded corner
 
 **Answer:** C
@@ -2010,13 +2011,13 @@ try {
 **Question:** Which of these are decorations that can be added to an association in a class diagram? (Select all that apply.)
 
 - A. Association label ✅
-- B. Association role ✅
+- B. Return type
 - C. Multiplicity ✅
-- D. Navigability ✅
+- D. Default value
 
-**Answer:** A, B, C, D
+**Answer:** A, C
 
-**Explanation:** Associations can show labels, roles, multiplicity and navigability to add more information.
+**Explanation:** Associations can show labels, roles, multiplicity and navigability. Return types and default values belong to methods and attributes, not to associations.
 
 ### W4.2-04 · MRQ
 
@@ -2024,12 +2025,12 @@ try {
 
 **Question:** How does an object diagram differ from a class diagram in notation? (Select all that apply.)
 
-- A. Instance and class names are underlined, with a colon before the class name ✅
+- A. Names are underlined, written as `name:Class` ✅
 - B. Methods are omitted ✅
-- C. Multiplicities are omitted ✅
+- C. Multiplicities are shown on both ends of each link
 - D. Associations are drawn as dashed lines
 
-**Answer:** A, B, C
+**Answer:** A, B
 
 **Explanation:** Object diagrams show objects such as `jake:Employee` underlined, and omit methods and multiplicities — each association line connects to exactly one object. Links are still solid lines.
 
@@ -2054,7 +2055,7 @@ try {
 
 **Question:** `Employee` is a child class of `Person`. An object diagram needs to show one employee, Jake. What should it show?
 
-- A. A single object, shown either as `jake:Employee` or as `jake:Person` ✅
+- A. One object, shown as `jake:Employee` or as `jake:Person` ✅
 - B. Two linked objects, `jake:Person` and `jake:Employee`
 - C. A triangle between a `Person` object and an `Employee` object
 - D. Nothing; inherited classes cannot appear in object diagrams
@@ -2069,10 +2070,10 @@ try {
 
 **Question:** The AB3 Developer Guide illustrates the proposed undo/redo feature with a series of diagrams containing boxes labelled `ab0:AddressBook`, `ab1:AddressBook`, `ab2:AddressBook` (underlined). What do these boxes represent?
 
-- A. Three subclasses of `AddressBook`
-- B. Three `AddressBook` objects, drawn in object-diagram notation ✅
-- C. Three components of the architecture
-- D. Three methods of the `AddressBook` class
+- A. Three subclasses of `AddressBook` that store different data
+- B. Three `AddressBook` objects, in object notation ✅
+- C. Three components of the architecture, one per layer
+- D. Three methods of the `AddressBook` class, in call order
 
 **Answer:** B
 
@@ -2084,12 +2085,12 @@ try {
 
 **Question:** In AB3's UI class diagram, the association from `MainWindow` to `HelpWindow` is marked `0..1`, while the one from `MainWindow` to `CommandBox` is marked `1`. What does this say?
 
-- A. A `MainWindow` has several help windows but one command box
-- B. `HelpWindow` is a subclass of `MainWindow`
-- C. A `MainWindow` is linked to at most one `HelpWindow` (possibly none) and to exactly one `CommandBox` ✅
-- D. `CommandBox` is optional and `HelpWindow` is compulsory
+- A. Several `HelpWindow` objects, but just one `CommandBox`
+- B. `HelpWindow` is a subclass of `MainWindow`, used at most once
+- C. `CommandBox` is optional, while `HelpWindow` is compulsory
+- D. At most one `HelpWindow` (maybe none) and exactly one `CommandBox` ✅
 
-**Answer:** C
+**Answer:** D
 
 **Explanation:** These numbers are multiplicities, one of the decorations on an association: `0..1` means zero or one object, `1` means exactly one.
 
@@ -2118,12 +2119,12 @@ try {
 
 - A. Inheritance ✅
 - B. Composition ✅
-- C. Aggregation ✅
-- D. Dependency ✅
+- C. Concurrency
+- D. Call sequence
 
-**Answer:** A, B, C, D
+**Answer:** A, B
 
-**Explanation:** A class diagram can show inheritance, compositions, aggregations and dependencies, as well as class-like entities such as enumerations, abstract classes and interfaces.
+**Explanation:** A class diagram can show inheritance, compositions, aggregations and dependencies, as well as class-like entities such as enumerations, abstract classes and interfaces. The order of method calls belongs in sequence diagrams, and concurrency is not a relationship between classes.
 
 ### W4.3-03 · MCQ
 
@@ -2131,10 +2132,10 @@ try {
 
 **Question:** In a class diagram, the `Board`–`Snake` association has multiplicity `3..5` at the `Snake` end. Which statement matches the diagram?
 
-- A. A Board must have at least three and at most five Snakes ✅
-- B. A Board can have any number of Snakes up to five
-- C. A Board can have two Snakes
-- D. A Snake can be on three to five Boards
+- A. A Board has at least three and at most five Snakes ✅
+- B. A Board can have any number of Snakes, up to five
+- C. A Board can have two Snakes, or three when the game is long
+- D. A Snake can be on three to five Boards at a time
 
 **Answer:** A
 
@@ -2146,10 +2147,10 @@ try {
 
 **Question:** Which of these is a suitable association class for the association between `Driver` and `Car`?
 
-- A. `Mileage` — the total distance the car has travelled
+- A. `Mileage` — the total distance that car has travelled so far
 - B. `Rental` — the period for which that driver hired that car ✅
-- C. `Licence` — the driver's licence details
-- D. `Engine` — the engine fitted in the car
+- C. `Licence` — the details on the driver's driving licence
+- D. `Engine` — the type of engine fitted in that car
 
 **Answer:** B
 
@@ -2161,10 +2162,10 @@ try {
 
 **Question:** How is an association class implemented in code?
 
-- A. With a special `association` keyword
-- B. As an interface implemented by both associated classes
-- C. As a normal class with variables referring to the two ends of the association ✅
-- D. It cannot be implemented; it exists only in diagrams
+- A. With a special `association` keyword placed before the class
+- B. As an interface that both associated classes implement
+- C. As a normal class with variables for the two associated objects ✅
+- D. It cannot be implemented in code; it exists only in UML diagrams
 
 **Answer:** C
 
@@ -2176,10 +2177,10 @@ try {
 
 **Question:** What distinguishes `<<interface>>` from a stereotype such as `<<facade>>`, although both use the `<< >>` notation?
 
-- A. `<<interface>>` can be applied only to associations
-- B. There is no difference; both are optional labels
+- A. `<<interface>>` can be applied only to associations, not to classes
+- B. There is no difference; both are optional labels that tools ignore
 - C. `<<facade>>` is built into UML, while `<<interface>>` is user-defined
-- D. Removing `<<interface>>` turns the element into a regular class, whereas removing a stereotype does not change the element's type ✅
+- D. Removing `<<interface>>` changes the element's type; removing a stereotype does not ✅
 
 **Answer:** D
 
@@ -2206,7 +2207,7 @@ try {
 
 **Question:** In AB3's Logic class diagram, the dashed arrow from `Command` to `CommandResult` carries the label `<<create>>`. What kind of UML element is that label?
 
-- A. A stereotype, adding the meaning that a Command creates CommandResult objects ✅
+- A. A stereotype ✅
 - B. A constraint
 - C. A multiplicity
 - D. A navigability marker
@@ -2223,10 +2224,10 @@ try {
 
 **Question:** Which statement about JavaFX matches the course material?
 
-- A. It is a build tool for Java GUIs
-- B. It is a technology for building Java-based GUIs that used to be part of Java but is now a third-party dependency ✅
-- C. It is the part of the JDK that replaced Swing and cannot be removed
-- D. It is a testing framework for user interfaces
+- A. A build tool for Java GUIs, used in place of Gradle
+- B. A Java GUI technology, once part of Java, now a third-party dependency ✅
+- C. The part of the JDK that replaced Swing and cannot be removed
+- D. A testing framework for user interfaces, run alongside JUnit
 
 **Answer:** B
 
@@ -2238,10 +2239,10 @@ try {
 
 **Question:** AB3's `build.gradle` lists `org.openjfx` modules such as `javafx-controls` and `javafx-fxml` in its `dependencies` block. Why are they there?
 
-- A. Because Gradle cannot compile GUI code otherwise
-- B. Because AB3 tests its UI with JavaFX
-- C. Because JavaFX is a third-party dependency rather than a built-in part of Java ✅
-- D. Because JavaFX replaces the Java compiler
+- A. Gradle cannot compile any GUI code unless JavaFX is listed
+- B. AB3 tests its UI with JavaFX instead of JUnit
+- C. JavaFX is a third-party dependency, not a built-in part of Java ✅
+- D. JavaFX replaces the Java compiler for the UI classes
 
 **Answer:** C
 
@@ -2255,9 +2256,9 @@ try {
 
 **Question:** Given `public static void search(String ... keywords)`, which calls are valid?
 
-- A. Only `search("book")`
-- B. Only calls with at least one argument
-- C. Only `search(new String[] {"book"})`
+- A. `search("book")` and `search("book", "paper")`, but not `search()`
+- B. Calls passing a `String[]`, but not separate `String` arguments
+- C. `search("book")` alone, as varargs takes exactly one value
 - D. `search()`, `search("book")` and `search("book", "paper")` ✅
 
 **Answer:** D
@@ -2289,7 +2290,7 @@ try {
 
 - A. Class `CheckLimit`, method `result()`
 - B. Class `LimitChecker`, method `calculate()` ✅
-- C. Class `CheckLimit`, method `calculate()`
+- C. Class `CheckLimit`, method `calculateLimit()`
 - D. Class `LimitChecker`, method `result()`
 
 **Answer:** B
@@ -2332,10 +2333,10 @@ try {
 
 **Question:** A developer names a retry counter after a character from a currently popular TV show. Which guideline is broken?
 
-- A. Use nouns for things and verbs for actions
-- B. Related things should be named similarly
-- C. Keep names as short as possible
-- D. Avoid foreign language words, slang, and names meaningful only in specific contexts or times ✅
+- A. Use nouns for things and verbs for actions, as in `retryCount`
+- B. Related things should be named similarly, and unrelated ones differently
+- C. Keep names as short as possible, ideally a single word
+- D. Avoid slang and names meaningful only in a certain context or time ✅
 
 **Answer:** D
 
@@ -2347,10 +2348,10 @@ try {
 
 **Question:** `colorBlack` and `colorWhite` hold hexadecimal colour values, `colorBlue` holds the number of times blue is used, and `hexForRed` holds a hexadecimal colour value. What is the problem?
 
-- A. Related things are named differently and an unrelated thing is named similarly ✅
-- B. The names use camelCase
-- C. The names are too long
-- D. The names contain colour words
+- A. Related things are named differently, unrelated things similarly ✅
+- B. The names use camelCase instead of the required snake_case
+- C. The names are too long and should be abbreviated
+- D. The names contain colour words, which are ambiguous
 
 **Answer:** A
 
@@ -2362,10 +2363,10 @@ try {
 
 **Question:** What is the course's position on name length?
 
-- A. Shorter is always better
-- B. Lengthy names are best avoided, but names that are too short are even worse ✅
-- C. Longer is always better
-- D. Length does not matter if names are unique
+- A. Shorter is better, since short names are quicker to read and type
+- B. Avoid lengthy names, but names that are too short are even worse ✅
+- C. Longer is always better, as long names explain more
+- D. Length does not matter, as long as names are unique
 
 **Answer:** B
 
@@ -2424,12 +2425,12 @@ try {
 
 **Question:** How are linters related to static analyzers?
 
-- A. Linters are a subset of static analyzers that aim to locate areas where code can be made 'cleaner' ✅
-- B. Static analyzers are a subset of linters
-- C. Linters are dynamic analysis tools
-- D. They are unrelated kinds of tools
+- A. Static analyzers are a subset of linters that also run the code
+- B. Linters are dynamic analysis tools that watch the program run
+- C. Linters are a subset of static analyzers, focused on making code cleaner ✅
+- D. They are unrelated: linters format code, analyzers find bugs
 
-**Answer:** A
+**Answer:** C
 
 **Explanation:** Linters are static analyzers focused specifically on making code cleaner; analyzers in general can also locate potential bugs, memory leaks and inefficient structures.
 
@@ -2439,10 +2440,10 @@ try {
 
 **Question:** AB3 runs Checkstyle (rules such as `UnusedImports` and `MissingSwitchDefault`) and JaCoCo (which reports the code exercised when the tests run). Which classification is correct?
 
-- A. Both are static analysis
-- B. Checkstyle is static analysis; JaCoCo's coverage data comes from executing the code ✅
-- C. Both are dynamic analysis
-- D. Checkstyle is dynamic analysis; JaCoCo is static analysis
+- A. Both are static analysis, since neither changes the code
+- B. Checkstyle is static analysis; JaCoCo's data comes from running the code ✅
+- C. Both are dynamic analysis, since both run during the build
+- D. Checkstyle is dynamic analysis; JaCoCo is static analysis of tests
 
 **Answer:** B
 
@@ -2456,10 +2457,10 @@ try {
 
 **Question:** What is a code review?
 
-- A. Running the code to see whether it fails
-- B. A meeting to assign coding tasks
-- C. The systematic examination of code with the intention of finding where it can be improved ✅
-- D. Rewriting a colleague's code
+- A. Running the code to see whether it can fail on unusual inputs
+- B. A meeting where the team lead assigns the next coding tasks
+- C. A systematic examination of code to find where it can be improved ✅
+- D. Rewriting a colleague's code in your own preferred style
 
 **Answer:** C
 
@@ -2474,7 +2475,7 @@ try {
 - A. One writes code and the other writes tests, at separate workstations
 - B. Both type on the same file from separate computers
 - C. The senior programmer codes while the junior watches, without switching
-- D. The driver writes code while the observer (navigator) reviews each line as it is typed; they switch roles frequently ✅
+- D. One drives (writes code), the other navigates (reviews each line); they swap frequently ✅
 
 **Answer:** D
 
@@ -2504,12 +2505,12 @@ try {
 
 - A. They can detect coding standard violations as well as functionality defects ✅
 - B. They can verify non-code artifacts and incomplete code ✅
-- C. They do not require test drivers or stubs ✅
+- C. They can measure the code's performance under realistic load
 - D. They are automated and therefore less error-prone
 
-**Answer:** A, B, C
+**Answer:** A, B
 
-**Explanation:** Reviews can examine things testing cannot and need no test scaffolding. Their disadvantage is that they are a manual process and therefore error-prone.
+**Explanation:** Reviews can examine things testing cannot, such as non-code artifacts and incomplete code, and need no test scaffolding. They cannot measure run-time behavior such as performance, and they are a manual process and therefore error-prone.
 
 ---
 
@@ -2524,9 +2525,9 @@ try {
 **Question:** A university already runs a course registration system. A team is hired to add an online payment option to it. In the course's terms, what type of project is this?
 
 - A. A brownfield project, because it updates an existing software product ✅
-- B. A greenfield project, because the payment feature is entirely new
-- C. A greenfield project, because new requirements must be gathered
-- D. A brownfield project, because the stakeholders are already known
+- B. A greenfield project, because the payment feature is brand new
+- C. A greenfield project, because new requirements have to be gathered
+- D. A brownfield project, because the stakeholders are already known to the team
 
 **Answer:** A
 
@@ -2539,13 +2540,13 @@ try {
 **Question:** Which of the following can be stakeholders of a software project? (Select all that apply.)
 
 - A. The users of the product ✅
-- B. The developers building the product ✅
+- B. A company with no link to the product or its users
 - C. A government agency whose regulations the product must follow ✅
-- D. The sponsor paying for the product ✅
+- D. A programming language the product happens to be written in
 
-**Answer:** A, B, C, D
+**Answer:** A, C
 
-**Explanation:** A stakeholder is any individual or organization involved in, or potentially affected by, the project. That covers users and sponsors as well as less obvious parties such as developers and regulators.
+**Explanation:** A stakeholder is any individual or organization involved in, or potentially affected by, the project: users, developers and sponsors, and less obvious parties such as regulators. An unrelated company is neither involved nor affected, and a programming language is not an individual or organization.
 
 ### W5.1-03 · MRQ
 
@@ -2569,10 +2570,10 @@ try {
 
 **Question:** Why does the course advise identifying non-functional requirements as early as possible?
 
-- A. They take longer to implement than functional requirements
+- A. They take longer to implement than the functional requirements do
 - B. They are easier to miss, yet can be critical to the product's success ✅
-- C. They are usually more numerous than functional requirements
-- D. They cannot be changed once the design has started
+- C. They are usually far more numerous than functional requirements
+- D. They cannot be changed once the design work on the product has started
 
 **Answer:** B
 
@@ -2599,10 +2600,10 @@ try {
 
 **Question:** Which requirement is unambiguous and testable in the sense used by the course?
 
-- A. The interface should have a modern look and feel.
-- B. Error messages should be helpful.
-- C. The system should be usable by a novice.
-- D. The app should launch within three seconds on a five-year-old phone. ✅
+- A. The interface should have a modern look and feel on all devices.
+- B. Error messages should be helpful and friendly to every user.
+- C. The system should be easy for a novice to use within a short time.
+- D. The app should start within 3 seconds on a five-year-old phone. ✅
 
 **Answer:** D
 
@@ -2615,11 +2616,11 @@ try {
 **Question:** According to the course, why do requirements keep changing while a product is being built? (Select all that apply.)
 
 - A. Stakeholders work out what they want by seeing something concrete ✅
-- B. The world the product lives in changes ✅
-- C. The team learns what things actually cost ✅
-- D. Requirements are only written down after the product is delivered
+- B. Developers prefer to keep adding features once coding has begun
+- C. The world the product lives in changes ✅
+- D. Requirements are written down after the product is delivered
 
-**Answer:** A, B, C
+**Answer:** A, C
 
 **Explanation:** The three reasons given are that stakeholders refine their wants once they see something concrete, the environment changes (e.g. new regulation, competitors), and the team discovers real costs. Requirements are recorded during the project, not after it.
 
@@ -2629,12 +2630,12 @@ try {
 
 **Question:** A team accepts a new requirement late in the project. What does the course say this implies?
 
-- A. Priorities must be revisited, because the change is also a decision about what will not be built ✅
-- B. The specification no longer needs to be kept up to date
-- C. The new requirement automatically takes the lowest priority
-- D. Earlier requirements were gathered incorrectly
+- A. The specification no longer needs to be kept up to date after this
+- B. The new requirement automatically takes the lowest priority in the list
+- C. Earlier requirements were gathered incorrectly and must be redone
+- D. Priorities must be revisited, as it also decides what will not be built ✅
 
-**Answer:** A
+**Answer:** D
 
 **Explanation:** Every change is also a decision about what will not be built: a late requirement competes with those already agreed, so priorities are revisited rather than settled once. An out-of-date specification becomes misleading, so it must still be maintained.
 
@@ -2644,10 +2645,10 @@ try {
 
 **Question:** The AB3 Developer Guide states that the app "should be able to hold up to 1000 persons without a noticeable sluggishness in performance for typical usage". How should this be classified?
 
-- A. A functional requirement, because it concerns storing persons
-- B. A non-functional requirement, because it constrains how the system operates ✅
-- C. A user story, because it mentions typical usage
-- D. A glossary entry, because it defines a limit
+- A. A functional requirement, because it concerns storing persons in the app
+- B. A non-functional requirement, as it constrains how the system operates ✅
+- C. A user story, because it mentions typical usage by the target user
+- D. A glossary entry, because it defines a numeric limit for the product
 
 **Answer:** B
 
@@ -2661,10 +2662,10 @@ try {
 
 **Question:** Which statement describes a key characteristic of a brainstorming session?
 
-- A. It needs at least five participants to be effective
-- B. Only the most experienced people should take part
-- C. All ideas are welcome; the aim is to generate ideas, not to validate them ✅
-- D. It is mainly a way to eliminate bad ideas early
+- A. It needs at least five participants, or too few ideas will be produced
+- B. Only the most experienced people should take part, to save time
+- C. All ideas are welcome; the aim is to generate ideas, not validate them ✅
+- D. It is mainly a way to eliminate bad ideas early, before design
 
 **Answer:** C
 
@@ -2739,11 +2740,11 @@ try {
 
 - A. To get users' feedback ✅
 - B. To validate a technical concept (a proof-of-concept) ✅
-- C. To compare multiple alternatives on a small scale before committing to one ✅
+- C. To replace requirements gathering once users have seen it
 - D. To serve as the final product once enough features are added
 - E. To do early field-testing under controlled conditions ✅
 
-**Answer:** A, B, C, E
+**Answer:** A, B, E
 
 **Explanation:** A prototype is a mock-up, scaled-down version or partial system built to get feedback, validate a technical concept, preview or compare alternatives, or field-test early. It is not described as the final product.
 
@@ -2753,10 +2754,10 @@ try {
 
 **Question:** Prototyping is said to be particularly good at uncovering which kind of requirements?
 
-- A. Requirements about legal compliance
-- B. Requirements about data storage volumes
-- C. Requirements related to how users interact with the system ✅
-- D. Requirements about the development schedule
+- A. Requirements about legal and regulatory compliance
+- B. Requirements about data storage volumes and growth
+- C. Requirements about how users interact with the system ✅
+- D. Requirements about the development schedule and budget
 
 **Answer:** C
 
@@ -2771,7 +2772,7 @@ try {
 - A. Gathering is done by developers; validating is done by testers after release
 - B. Gathering produces user stories; validating produces use cases
 - C. Gathering covers functional requirements; validating covers non-functional ones
-- D. Gathering tells you what people said; validating tells you whether what you noted is what they meant ✅
+- D. Gathering records what people said; validating checks it is what they meant ✅
 
 **Answer:** D
 
@@ -2783,10 +2784,10 @@ try {
 
 **Question:** While validating a requirement, stakeholders cannot agree on what observable result would mean it has been 'met'. What does the course recommend?
 
-- A. Treat it as not ready: record it as an open question or put a prototype in front of users next ✅
-- B. Drop the requirement as out of scope
-- C. Implement the developers' interpretation and adjust later
-- D. Split it into several user stories with the same wording
+- A. Treat it as not ready: log an open question or prototype it next ✅
+- B. Drop the requirement as out of scope, and revisit it in the next release
+- C. Implement the developers' interpretation and adjust it later
+- D. Split it into several user stories that keep the same wording
 
 **Answer:** A
 
@@ -2815,10 +2816,10 @@ try {
 
 **Question:** Why is "As a developer, I want to use Python to implement the software, so that we can reuse existing Python modules" a poor user story?
 
-- A. It does not follow the role–function–benefit format
+- A. It does not follow the role–function–benefit format of a user story
 - B. It states a benefit, which user stories should omit
-- C. It is not written from the perspective of a user or customer of the system ✅
-- D. It is too short to estimate
+- C. It is not written from a user's or customer's perspective ✅
+- D. It is too short to estimate the effort reliably
 
 **Answer:** C
 
@@ -2861,10 +2862,10 @@ try {
 
 **Question:** How do user stories mainly differ from traditional requirements specifications?
 
-- A. In the level of detail: they give only enough to make a reasonably low-risk estimate ✅
-- B. They must be written by the customer
-- C. They can only express functional requirements
-- D. They are written after the feature is implemented
+- A. In detail: they give just enough for a reasonably low-risk estimate ✅
+- B. They are written by the customer rather than by the developers
+- C. They can only express functional requirements, not NFRs
+- D. They are written after the feature is implemented, as a record of it
 
 **Answer:** A
 
@@ -2892,8 +2893,8 @@ try {
 
 **Question:** What is a user journey?
 
-- A. A list of features grouped by order of delivery
-- B. A chronological narrative of a persona's interaction with the product, formed by scenarios ✅
+- A. A list of the product's features, grouped by their order of delivery
+- B. A chronological story of a persona's interaction with the product ✅
 - C. A profile of the target user and their work patterns
 - D. A replacement for user stories once the product scope is clear
 
@@ -2909,10 +2910,10 @@ try {
 
 - A. A technical term may not be known to all stakeholders ✅
 - B. A term has multiple meanings and the intended one must be indicated ✅
-- C. Several terms are used for the same concept and one must be chosen ✅
+- C. A term is so common that every stakeholder already uses it the same way
 - D. A requirement does not fit into any other section
 
-**Answer:** A, B, C
+**Answer:** A, B
 
 **Explanation:** A glossary ensures all stakeholders share a common understanding of noteworthy terms, abbreviations and acronyms. Requirements that do not fit elsewhere go in a supplementary requirements section, not the glossary.
 
@@ -2922,10 +2923,10 @@ try {
 
 **Question:** Where are most non-functional requirements typically listed in a requirements document?
 
-- A. In the glossary
-- B. In the feature list
+- A. In the glossary, next to the terms they use
+- B. In the feature list, under each feature
 - C. In a supplementary requirements section ✅
-- D. In the product vision
+- D. In the product vision statement
 
 **Answer:** C
 
@@ -2937,9 +2938,9 @@ try {
 
 **Question:** In the AB3 Developer Guide's user story table, the story "As a user, I want to add a new person" has an empty "So that I can…" cell. Which point about user stories does this illustrate?
 
-- A. User stories must not mention benefits for essential features
-- B. Functional requirements never have benefits
-- C. A story without a benefit is an epic
+- A. Benefits can be left out only for essential features
+- B. Functional requirements do not have benefits worth recording
+- C. A story without a benefit counts as an epic, to be split later
 - D. The benefit can be omitted when it is obvious ✅
 
 **Answer:** D
@@ -2954,10 +2955,10 @@ try {
 
 **Question:** Why does the course rank readability among the most important dimensions of code quality?
 
-- A. Code needs to be read, understood and modified by other developers — and later by yourself as a 'stranger' ✅
-- B. Readable code always runs faster than unreadable code
+- A. Others must read and change it, as will you once you have forgotten it ✅
+- B. Readable code always runs faster, since the compiler optimizes it better
 - C. Compilers reject code that does not follow readability guidelines
-- D. Readable code does not need testing
+- D. Readable code does not need testing, so it saves time
 
 **Answer:** A
 
@@ -2969,12 +2970,12 @@ try {
 
 **Question:** Which pair of guidelines does the course give about method length and nesting?
 
-- A. Keep methods under 10 lines; never nest conditionals
-- B. Consider shortening methods beyond about 30 LoC; avoid deep nesting, especially arrowhead-style code ✅
-- C. Keep methods under 100 lines; allow up to six levels of indentation
-- D. Method length does not matter; only nesting depth does
+- A. Keep methods under 10 lines and never nest one conditional inside another
+- B. Keep methods under 100 lines, and allow up to six levels of indentation
+- C. Consider shortening methods over about 30 LoC; avoid deep (arrowhead) nesting ✅
+- D. Method length does not matter as long as nesting stays below ten levels
 
-**Answer:** B
+**Answer:** C
 
 **Explanation:** Long methods hold more than a reader can process at once, so shortening should be considered beyond 30 lines of code. Deep nesting makes logic hard to track, and arrowhead-style code in particular is to be avoided.
 
@@ -2989,7 +2990,7 @@ return ((length < MAX_LENGTH) || (previousSize != length)) && (typeCode == URGEN
 
 - A. Remove the parentheses, since operator precedence makes them unnecessary
 - B. Add a comment explaining how the expression is evaluated
-- C. Compute intermediate booleans with meaningful names first, then return a simple expression ✅
+- C. Compute named intermediate booleans, then return a simple expression ✅
 - D. Rewrite it using nested ternary operators
 
 **Answer:** C
@@ -3018,13 +3019,13 @@ return ((length < MAX_LENGTH) || (previousSize != length)) && (typeCode == URGEN
 **Question:** Which practices follow the guideline "make the code as explicit as possible"? (Select all that apply.)
 
 - A. Using explicit type conversion instead of relying on implicit conversion ✅
-- B. Using parentheses or braces to show grouping even where they can be skipped ✅
+- B. Relying on operator precedence so that unneeded parentheses can be dropped
 - C. Using an enumeration when a variable can take only a small number of values ✅
 - D. Using an `int` with values 0, 1 and 2 to represent system states
 
-**Answer:** A, B, C
+**Answer:** A, C
 
-**Explanation:** Explicit conversions, explicit grouping and enumerations make intent obvious. Encoding states as bare integers hides their meaning; an enum such as `SystemState` is preferred.
+**Explanation:** Explicit conversions, explicit grouping and enumerations make intent obvious. Dropping parentheses that show grouping, or encoding states as bare integers, hides meaning; an enum such as `SystemState` is preferred.
 
 ### W5.4-06 · MRQ
 
@@ -3033,14 +3034,14 @@ return ((length < MAX_LENGTH) || (previousSize != length)) && (typeCode == URGEN
 **Question:** Which of these would make a reader go "huh?" according to the course? (Select all that apply.)
 
 - A. An unused parameter in a method signature ✅
-- B. Multiple statements on the same line ✅
+- B. Splitting a long method into well-named smaller methods
 - C. Assigning a value to a variable and then overwriting it before the value is used ✅
 - D. A header comment describing the purpose of a method
 - E. Different things that are made to look similar ✅
 
-**Answer:** A, B, C, E
+**Answer:** A, C, E
 
-**Explanation:** The course lists unused parameters, similar things that look different, different things that look similar, multiple statements per line and data flow anomalies. Header comments are encouraged.
+**Explanation:** The course lists unused parameters, similar things that look different, different things that look similar, multiple statements per line and data flow anomalies. Header comments and splitting long methods into smaller ones are encouraged.
 
 ### W5.4-07 · MCQ
 
@@ -3065,10 +3066,10 @@ return ((length < MAX_LENGTH) || (previousSize != length)) && (typeCode == URGEN
 
 - A. You may not know which parts are the real performance bottlenecks ✅
 - B. Optimizing can complicate the code ✅
-- C. Hand-optimized code can be harder for the compiler to optimize ✅
-- D. Optimized code can never be tested
+- C. Optimized code can never be tested
+- D. Compilers refuse to optimize code that has not been profiled first
 
-**Answer:** A, B, C
+**Answer:** A, B
 
 **Explanation:** The three stated drawbacks are not knowing the real bottlenecks, added complexity that affects correctness and readability, and making the compiler's job harder. Testability is not among them.
 
@@ -3078,12 +3079,12 @@ return ((length < MAX_LENGTH) || (previousSize != length)) && (typeCode == URGEN
 
 **Question:** What does "make it work, make it right, make it fast" imply?
 
-- A. Correctness takes priority over optimization, although optimizing is sometimes necessary ✅
-- B. Code should never be optimized
-- C. Performance should be addressed first so later work is not wasted
-- D. Optimization and correctness should be tackled in the same step
+- A. Code should never be optimized, since compilers do it better
+- B. Correctness comes before speed, though optimizing is sometimes needed ✅
+- C. Performance should be addressed first so that later work is not wasted
+- D. Optimization and correctness should often be tackled in the same step
 
-**Answer:** A
+**Answer:** B
 
 **Explanation:** Incorrect code has no value however fast it is, so correctness comes first. The course notes there are cases where optimizing takes priority (e.g. resource-constrained environments); the guideline is a caution to optimize only when needed.
 
@@ -3124,9 +3125,9 @@ return ((length < MAX_LENGTH) || (previousSize != length)) && (typeCode == URGEN
 **Question:** What is the effect of using guard clauses in a method?
 
 - A. The happy path becomes nested inside the checks for unusual cases
-- B. All error handling moves to the end of the method
-- C. The method no longer needs to handle unusual cases
-- D. Unusual cases are handled as soon as they are detected, leaving the happy path un-nested and prominent ✅
+- B. All error handling moves to the end of the method, after the main path
+- C. The method no longer needs to handle unusual cases at all
+- D. Unusual cases are dealt with at once, keeping the happy path un-nested ✅
 
 **Answer:** D
 
@@ -3138,10 +3139,10 @@ return ((length < MAX_LENGTH) || (previousSize != length)) && (typeCode == URGEN
 
 **Question:** A `switch` statement handles colours "red" and "blue", which are the only valid inputs. How should the `default` branch be used?
 
-- A. Use it to detect an error, such as raising an exception for unexpected input ✅
-- B. Use it to handle "blue", so one case label can be saved
-- C. Omit it, because every valid input already has a case
-- D. Use it to repeat the action for "red" as a safe fallback
+- A. Use it to detect errors, e.g. throw an exception for unexpected input ✅
+- B. Use it to handle "blue", so that one case label can be saved
+- C. Omit it, because every valid input already has its own `case` label
+- D. Use it to repeat the action for "red" as a safe fallback for typos
 
 **Answer:** A
 
@@ -3159,10 +3160,10 @@ double computeRectangleArea(double length, double width) {
 }
 ```
 
-- A. It uses a magic number
-- B. It reuses a formal parameter as a local variable for a different purpose ✅
-- C. It has an empty catch block
-- D. It violates SLAP
+- A. It uses a magic number instead of a named constant
+- B. It reuses a parameter as a local variable for another purpose ✅
+- C. It should return `int` because areas are whole numbers
+- D. It violates SLAP by mixing abstraction levels
 
 **Answer:** B
 
@@ -3190,9 +3191,9 @@ double computeRectangleArea(double length, double width) {
 
 **Question:** Which situation violates the DRY principle?
 
-- A. A method is called from ten different places
+- A. A utility method is called from ten different places in the code
 - B. Two classes each have a method named `toString`
-- C. A system-wide timeout value is defined separately in several files ✅
+- C. A system-wide timeout value is defined in several files ✅
 - D. A constant is declared once and imported where needed
 
 **Answer:** C
@@ -3220,10 +3221,10 @@ double computeRectangleArea(double length, double width) {
 
 **Question:** A method has the header comment "Removes all spaces from the input" but its body is `return input.trim();`. What does this illustrate?
 
-- A. A WHAT comment lets the reader compare the specification with the implementation and spot a bug ✅
+- A. A WHAT comment lets the reader spot that the code does not match the intent ✅
 - B. Comments that state WHAT are redundant and should be deleted
-- C. HOW comments are more useful than WHAT comments
-- D. The comment should be changed to describe trim() step by step
+- C. HOW comments are more useful than WHAT comments for spotting bugs
+- D. The comment should be changed to describe what `trim()` does step by step
 
 **Answer:** A
 
@@ -3235,9 +3236,9 @@ double computeRectangleArea(double length, double width) {
 
 **Question:** In AB3, `AddressBookParser#parseCommand` switches on the command word. What does its `default` branch do, and which guideline does that follow?
 
-- A. It runs `HelpCommand`, following "make the happy path prominent"
-- B. It throws a `ParseException` for an unknown command, following "use the default branch to detect errors" ✅
-- C. It runs the last command in the list, following KISS
+- A. It runs `HelpCommand` for any unknown word, following "make the happy path prominent"
+- B. It throws a `ParseException`, following "use the default branch to detect errors" ✅
+- C. It runs the last command in the list, following "keep it simple, stupid"
 - D. It returns `null`, following "avoid empty catch blocks"
 
 **Answer:** B
@@ -3250,9 +3251,9 @@ double computeRectangleArea(double length, double width) {
 
 **Question:** `DeleteCommand#execute` in AB3 begins by checking whether the target index is beyond the displayed list and, if so, throws a `CommandException`; only then does it fetch and delete the person. Which readability practice does this show?
 
-- A. Premature optimization
-- B. Arrowhead-style nesting
-- C. A guard clause that keeps the happy path prominent ✅
+- A. Premature optimization of the person lookup and deletion
+- B. Arrowhead-style nesting of the conditions
+- C. A guard clause, keeping the happy path prominent ✅
 - D. Recycling a parameter as a local variable
 
 **Answer:** C
@@ -3282,9 +3283,9 @@ double computeRectangleArea(double length, double width) {
 
 **Question:** Which activity is refactoring?
 
-- A. Renaming a method and extracting a helper, in small steps, without changing external behavior ✅
-- B. Fixing a defect that produces a wrong total
-- C. Adding an export feature while tidying nearby code
+- A. Renaming a method and extracting a helper without changing behavior ✅
+- B. Fixing a defect that produces a wrong total in the invoice
+- C. Adding an export feature while tidying the code around it
 - D. Discarding a poorly written module and writing it again from scratch
 
 **Answer:** A
@@ -3299,10 +3300,10 @@ double computeRectangleArea(double length, double width) {
 
 - A. It can make hidden bugs easier to spot ✅
 - B. It can improve performance ✅
-- C. It can change the number of methods or classes ✅
+- C. It always keeps the number of methods and classes the same
 - D. It removes the need for regression testing if done with an IDE
 
-**Answer:** A, B, C
+**Answer:** A, B
 
 **Explanation:** Refactoring has secondary benefits such as revealing bugs and sometimes better performance, and refactorings may add or remove methods and classes. Even IDE-aided refactoring can cause regressions, so each small refactoring should be followed by regression testing.
 
@@ -3314,12 +3315,12 @@ double computeRectangleArea(double length, double width) {
 
 - A. Extract Method
 - B. Consolidate Duplicate Conditional Fragments ✅
-- C. Inline Method
-- D. Split Loop
+- C. Replace Nested Conditional with Guard Clauses
+- D. Consolidate Conditional Expression
 
 **Answer:** B
 
-**Explanation:** Consolidate Duplicate Conditional Fragments applies when the same fragment is in all branches of a conditional: it is moved outside. Extract Method turns a groupable fragment into a method whose name explains its purpose.
+**Explanation:** Consolidate Duplicate Conditional Fragments applies when the same fragment is in all branches of a conditional: it is moved outside. Extract Method turns a groupable fragment into a method; Consolidate Conditional Expression merges conditions that lead to the same result; guard clauses flatten nested conditionals.
 
 ### W5.5-04 · MCQ
 
@@ -3327,10 +3328,10 @@ double computeRectangleArea(double length, double width) {
 
 **Question:** Which statement about code smells is correct?
 
-- A. A code smell is a compile-time warning
-- B. A code smell always indicates a bug
-- C. A code smell is a surface indication that usually, but not always, corresponds to a deeper problem ✅
-- D. A code smell can only be found by profiling
+- A. A code smell is a compile-time warning issued by the IDE
+- B. A code smell always indicates a bug, so it must be fixed at once
+- C. A surface sign that usually, though not always, points to a deeper problem ✅
+- D. A code smell can only be found by profiling the running program
 
 **Answer:** C
 
@@ -3357,7 +3358,7 @@ double computeRectangleArea(double length, double width) {
 
 **Question:** What does the course say about refactoring and technical debt?
 
-- A. Periodic refactoring is a good way to pay off technical debt a code base has accumulated ✅
+- A. Periodic refactoring is a good way to pay off technical debt ✅
 - B. Refactoring creates technical debt that is later repaid by adding features
 - C. Technical debt can only be removed by rewriting the system
 - D. Technical debt refers to the money owed to tool vendors
@@ -3389,10 +3390,10 @@ double computeRectangleArea(double length, double width) {
 
 **Question:** What are assertions used for?
 
-- A. To report invalid user input in a friendly way
-- B. To replace unit tests in production code
-- C. To define assumptions about the program state so that the runtime can verify them ✅
-- D. To recover from missing files at run time
+- A. To report invalid user input to the user in a friendly way
+- B. To replace unit tests by checking results in production code
+- C. To state assumptions about program state for the runtime to verify ✅
+- D. To recover from missing files and other problems at run time
 
 **Answer:** C
 
@@ -3404,12 +3405,12 @@ double computeRectangleArea(double length, double width) {
 
 **Question:** Why does the runtime typically take drastic action, such as terminating the program, when an assertion fails?
 
-- A. Because assertion failures are caused by invalid user input
-- B. Because assertions are expensive to evaluate
-- C. Because Java cannot continue after any error
-- D. Because the failure indicates a possible bug, and the sooner execution stops the safer ✅
+- A. Assertion failures are caused by invalid user input, which is rejected
+- B. Assertions are expensive to evaluate, so they are checked once
+- C. It signals a possible bug, and stopping early is safer ✅
+- D. Java cannot continue after any error, so it always terminates
 
-**Answer:** D
+**Answer:** C
 
 **Explanation:** An assertion failure means the code has reached a state that violates an assumption — a possible bug — so stopping early is the safer response.
 
@@ -3421,10 +3422,10 @@ double computeRectangleArea(double length, double width) {
 
 - A. Java disables assertions by default ✅
 - B. They can be enabled with the `-enableassertions` (or `-ea`) flag ✅
-- C. They can be disabled without modifying the code ✅
+- C. Disabling them requires removing the `assert` lines from the code
 - D. They are always enabled in production but disabled in tests
 
-**Answer:** A, B, C
+**Answer:** A, B
 
 **Explanation:** Java's `assert` is off by default and is switched on with `-ea`; it can be turned on or off without touching the code. The risk is believing assertions are being verified when they are not.
 
@@ -3434,12 +3435,12 @@ double computeRectangleArea(double length, double width) {
 
 **Question:** Which statement correctly contrasts Java `assert` with JUnit assertions?
 
-- A. Both check a condition, but JUnit assertions are more powerful, customized for testing, and not disabled by default ✅
-- B. Both are disabled by default
-- C. Java `assert` is for test code; JUnit assertions are for functional code
-- D. JUnit assertions are compiled into Java `assert` statements
+- A. Both are disabled by default and enabled with the same `-ea` flag
+- B. Java `assert` is for test code; JUnit assertions are for functional code
+- C. JUnit assertions are more powerful, made for testing and not disabled by default ✅
+- D. JUnit assertions are compiled into Java `assert` statements, so they behave alike
 
-**Answer:** A
+**Answer:** C
 
 **Explanation:** The course recommends JUnit assertions in test code and Java `assert` in functional code. JUnit assertions are more powerful and are not disabled by default.
 
@@ -3452,10 +3453,10 @@ double computeRectangleArea(double length, double width) {
 assert writeFile() : "File writing is supposed to return true";
 ```
 
-- A. The message after the colon is not allowed
-- B. The file will not be written when assertions are disabled ✅
-- C. `assert` cannot call a method
-- D. It will always throw an exception
+- A. The message after the colon is not allowed in an `assert`
+- B. `writeFile()` is never called when assertions are disabled ✅
+- C. `assert` cannot call a method that has side effects
+- D. It will always throw an exception when the file is written
 
 **Answer:** B
 
@@ -3468,8 +3469,8 @@ assert writeFile() : "File writing is supposed to return true";
 **Question:** A calculator app terminates with an 'assertion failure' message when a user asks for the square root of a negative number. What is the best assessment?
 
 - A. This is a correct use of assertions, since the input is invalid
-- B. Assertions must have been disabled
-- C. The program has a bug: invalid user input should have been handled with an exception, not left to an assertion ✅
+- B. Assertions must have been disabled when the app was built
+- C. A bug: invalid user input should have been handled with an exception ✅
 - D. The user should be prevented from typing negative numbers by the operating system
 
 **Answer:** C
@@ -3498,12 +3499,12 @@ assert writeFile() : "File writing is supposed to return true";
 
 **Question:** In AB3's `EditCommand`, `execute` throws a `CommandException` when the user supplies an out-of-range index, while the private method `createEditedPerson` starts with `assert personToEdit != null;`. Why is the split appropriate?
 
-- A. Both are user errors, so either mechanism would do
-- B. Exceptions cannot be thrown from private methods
-- C. Assertions are faster than exceptions, so they are used in private methods
-- D. A bad index is a user mistake (exception); a null `personToEdit` at that point could only be a programmer mistake (assertion) ✅
+- A. Both are user errors, so either mechanism would do; the choice is style
+- B. Exceptions cannot be thrown from private methods, so `assert` is used
+- C. A bad index is a user mistake; a null `personToEdit` there means a programmer mistake ✅
+- D. Assertions are faster than exceptions, so private methods should use them for checks
 
-**Answer:** D
+**Answer:** C
 
 **Explanation:** Exceptions handle unusual conditions created by the user or environment; assertions verify assumptions that hold unless the programmer has made an error. `createEditedPerson` is only reached after `execute` has validated the index.
 
@@ -3513,12 +3514,12 @@ assert writeFile() : "File writing is supposed to return true";
 
 **Question:** A user starts AB3 with plain `java -jar addressbook.jar` (no extra JVM flags). What happens to the `assert` statements in classes such as `EditCommand`?
 
-- A. They are not verified, because Java disables assertions unless `-ea` is passed ✅
-- B. They are converted to exceptions automatically
-- C. They are checked, because the JAR was built with Gradle
-- D. They cause the app to refuse to start
+- A. They are converted to exceptions automatically at run time
+- B. They are not verified, since assertions are off unless `-ea` is given ✅
+- C. They are checked, because the JAR was built with Gradle's `check` task
+- D. They make the app refuse to start until `-ea` is supplied
 
-**Answer:** A
+**Answer:** B
 
 **Explanation:** Java disables assertions by default; they are verified only when the JVM is started with `-enableassertions`/`-ea`. This is why assertions must not be relied on to do work.
 
@@ -3534,8 +3535,8 @@ assert writeFile() : "File writing is supposed to return true";
 
 **Question:** What do sequence diagrams model?
 
-- A. The classes in a system and the associations among them
-- B. The interactions between various entities in a system, in a specific scenario ✅
+- A. The classes in a system and the associations among them over time
+- B. The interactions between entities in one specific scenario ✅
 - C. The objects that exist at one moment and their links
 - D. The components of a system and where they are deployed
 
@@ -3563,10 +3564,10 @@ assert writeFile() : "File writing is supposed to return true";
 
 **Question:** In a sequence diagram, an arrow leaves the activation bar of a `Logic` object and loops back to the same `Logic` lifeline. What does this show?
 
-- A. `Logic` is running in a parallel thread
-- B. `Logic` creates another instance of `Logic`
-- C. One of the `Logic` object's methods is calling another of its own methods ✅
-- D. A loop that repeats the previous messages
+- A. `Logic` is running the call in a separate, parallel thread
+- B. `Logic` creates another instance of `Logic` to handle the call
+- C. A `Logic` method calling another method of the same object ✅
+- D. A loop that repeats all the previous messages to `Logic`
 
 **Answer:** C
 
@@ -3578,10 +3579,10 @@ assert writeFile() : "File writing is supposed to return true";
 
 **Question:** The AB3 Developer Guide includes a sequence diagram of the interactions within the Logic component for `execute("delete 1")`, involving `LogicManager`, `AddressBookParser`, `DeleteCommandParser`, `DeleteCommand` and `Model`. What is the role of this diagram?
 
-- A. To show the class structure of the Logic component
-- B. To show where the Logic component is deployed
-- C. To show every possible command the parser accepts
-- D. To show how objects interact in one specific scenario — executing a particular delete command ✅
+- A. To show the class structure of the Logic component and its parser
+- B. To show where the Logic component is deployed at run time
+- C. To show every possible command that the parser accepts
+- D. To trace how objects interact when one delete command runs ✅
 
 **Answer:** D
 
@@ -3596,9 +3597,9 @@ assert writeFile() : "File writing is supposed to return true";
 **Question:** How does the course define software architecture?
 
 - A. The set of significant decisions about a system's overall organization ✅
-- B. A diagram of boxes and arrows drawn before coding starts
-- C. The complete set of classes and methods in a system
-- D. The choice of programming language and IDE
+- B. A diagram of boxes and arrows that is drawn before coding starts
+- C. The complete set of classes and methods that make up a system
+- D. The choice of programming language, IDE and build tool for a project
 
 **Answer:** A
 
@@ -3643,12 +3644,12 @@ assert writeFile() : "File writing is supposed to return true";
 
 - A. Modifiability — how easily it can be changed ✅
 - B. Reliability — how well it keeps working when something fails ✅
-- C. Deployability — how easily a new version reaches users ✅
+- C. Deployability — how many machines it is spread across
 - D. Performance — how well it protects data and resists misuse
 
-**Answer:** A, B, C
+**Answer:** A, B
 
-**Explanation:** The listed attributes are modifiability, performance (how quickly it responds), reliability, security (protecting data and resisting misuse) and deployability.
+**Explanation:** The listed attributes are modifiability, performance (how quickly it responds), reliability, security (protecting data and resisting misuse) and deployability (how easily a new version reaches users).
 
 ### W6.2-05 · MCQ
 
@@ -3656,10 +3657,10 @@ assert writeFile() : "File writing is supposed to return true";
 
 **Question:** What does the course identify as the central difficulty of architecture?
 
-- A. Drawing diagrams in a standard notation
-- B. Choosing between UML tools
-- C. Quality attributes often conflict, so no architecture is best on every attribute ✅
-- D. Architecture cannot be changed after the first release
+- A. Drawing diagrams in a standard notation that all stakeholders understand
+- B. Choosing between UML tools, since each supports different diagrams
+- C. Quality attributes conflict, so no design is best on every attribute ✅
+- D. Architecture cannot be changed after the first release, so it must be perfect
 
 **Answer:** C
 
@@ -3671,10 +3672,10 @@ assert writeFile() : "File writing is supposed to return true";
 
 **Question:** An invoice manager has `Ui`, `Logic`, `Model` and `Storage` components. A new optional "priority" field is added to every invoice and all four components have to change. What does this indicate?
 
-- A. The architecture has failed and should be replaced
+- A. The architecture has failed and should be replaced before more changes
 - B. Dependencies between the components are in the wrong direction
-- C. The field should be stored in `Ui` only
-- D. Not necessarily a failure: some changes genuinely cross several responsibilities ✅
+- C. The field should be stored in `Ui` only, so one component changes
+- D. Not necessarily a failure: some changes cross several responsibilities ✅
 
 **Answer:** D
 
@@ -3686,10 +3687,10 @@ assert writeFile() : "File writing is supposed to return true";
 
 **Question:** Which statement about architectural concepts is correct?
 
-- A. An interface is the agreement stating how the rest of the system may use a component ✅
-- B. A dependency arrow always represents a method call
+- A. An interface states how the rest of the system may use a component ✅
+- B. A dependency arrow always represents a method call between components
 - C. A component is a Java construct declared with the `component` keyword
-- D. A component should be as small as a single class
+- D. A component should be as small as a single class, so it may be replaced easily
 
 **Answer:** A
 
@@ -3734,11 +3735,11 @@ assert writeFile() : "File writing is supposed to return true";
 - A. 4+1 describes a system using five standard views, the "+1" being scenarios ✅
 - B. C4 is a specific form of multi-level design views ✅
 - C. Each of them defines its own new diagram notation
-- D. Both are meant for large systems ✅
+- D. Both are meant only for small, single-team systems
 
-**Answer:** A, B, D
+**Answer:** A, B
 
-**Explanation:** Neither is a notation: 4+1 organizes different kinds of architectural information and C4 gives zoom levels for static structure, and both can use UML or informal boxes and arrows.
+**Explanation:** Neither is a notation: 4+1 organizes different kinds of architectural information and C4 gives zoom levels for static structure, and both can use UML or informal boxes and arrows. Both are meant for large systems.
 
 ### W6.2-11 · MCQ
 
@@ -3776,10 +3777,10 @@ assert writeFile() : "File writing is supposed to return true";
 
 **Question:** In AB3 the Logic component declares its API in `Logic.java` and implements it in `LogicManager`; other components use it through `Logic`. In architectural terms, what is `Logic.java`?
 
-- A. The Logic component's deployment view
-- B. The interface: the agreement on how the rest of the system may use the component ✅
-- C. A dependency of the Logic component on the UI
-- D. A detailed design decision private to the component
+- A. The Logic component's deployment view, showing where it runs
+- B. Its interface: the agreement on how other components may use it ✅
+- C. A dependency of the Logic component on the UI, which may call it
+- D. A detailed design decision that is private to the component
 
 **Answer:** B
 
@@ -3793,10 +3794,10 @@ assert writeFile() : "File writing is supposed to return true";
 
 **Question:** What is logging?
 
-- A. Displaying error messages to the user
-- B. Saving the user's data to a file
-- C. The deliberate recording of certain information during a program execution for future reference ✅
-- D. Stepping through a program with a debugger
+- A. Displaying error messages to the user as soon as they occur
+- B. Saving the user's data to a file so that it survives a restart
+- C. Recording information during execution for future reference ✅
+- D. Stepping through a program with a debugger, one line at a time
 
 **Answer:** C
 
@@ -3808,12 +3809,12 @@ assert writeFile() : "File writing is supposed to return true";
 
 **Question:** In what way is a log file like the black box of an airplane?
 
-- A. It is hidden from the users
-- B. It is hard to open without special tools
-- C. It records everything that happens
-- D. It does not prevent problems, but helps in understanding what went wrong after the fact ✅
+- A. It is hidden from the users, so they cannot tamper with it
+- B. It is hard to open without special tools, which protects it
+- C. It does not prevent problems; it explains them afterwards ✅
+- D. It records everything that happens, down to each variable
 
-**Answer:** D
+**Answer:** C
 
 **Explanation:** Logs can be used to find out how the system behaved before and during an incident, so that action can be taken to prevent a recurrence.
 
@@ -3826,10 +3827,10 @@ assert writeFile() : "File writing is supposed to return true";
 logger.log(Level.INFO, "going to start processing");
 ```
 
-- A. It is not written to the log file, because `INFO` is a lower level than `WARNING` ✅
+- A. It is never logged, as `INFO` is below `WARNING` ✅
 - B. It is written to the log file with a warning prefix
-- C. It throws an exception
-- D. It is written only to the console
+- C. It throws an exception because the level is too low
+- D. It is written only to the console, not to the file
 
 **Answer:** A
 
@@ -3841,10 +3842,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** AB3 classes obtain a logger with `LogsCenter.getLogger(Class)`, and `LogsCenter` holds a single logging level setting for the app. Which feature of logging systems does this make use of?
 
-- A. Logs can be read only by developers
-- B. Logging intensity can be changed easily, without editing every logging statement ✅
-- C. Log messages are shown to the user as errors
-- D. Logging removes the need for exceptions
+- A. Logs can be read only by developers who have the right permissions
+- B. Logging intensity can be changed without editing each logging call ✅
+- C. Log messages are shown to the user as error dialogs
+- D. Logging removes the need for exceptions in the components
 
 **Answer:** B
 
@@ -3858,10 +3859,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** What is debugging?
 
-- A. Testing a program to discover whether it has problems
-- B. Reviewing code to improve its style
-- C. The process of finding the cause of a known problem in a program, and fixing it ✅
-- D. Adding assertions to a program
+- A. Testing a program to discover whether it has any problems
+- B. Reviewing code to improve its style and naming
+- C. Finding the cause of a known problem in a program and fixing it ✅
+- D. Adding assertions to a program so that bugs are detected early
 
 **Answer:** C
 
@@ -3890,12 +3891,12 @@ logger.log(Level.INFO, "going to start processing");
 
 - A. The defect can be far from where the failure shows up ✅
 - B. You cannot inspect everything in a running program's state ✅
-- C. The wrong assumption that caused the bug can also create a blind spot while debugging ✅
+- C. Debuggers change the program's code when they pause it
 - D. Defects exist only in code, never in configuration or data
 
-**Answer:** A, B, C
+**Answer:** A, B
 
-**Explanation:** The crash site is not always the crime scene, state is too large to inspect fully, and wrong assumptions persist — which is why debugging must be driven by evidence from the running program. Defects can also lie in configuration, data, dependencies or requirements.
+**Explanation:** The crash site is not always the crime scene, state is too large to inspect fully, and wrong assumptions persist — which is why debugging must be driven by evidence from the running program. Defects can also lie in configuration, data, dependencies or requirements, and a debugger pauses a program without changing its code.
 
 ### W6.4-04 · MCQ
 
@@ -3903,10 +3904,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** A developer keeps changing whatever looks suspicious and re-running the program, hoping the failure goes away. What does the course call this, and what is wrong with it?
 
-- A. Shotgun debugging; it produces activity without producing useful information ✅
-- B. Delta debugging; it is too slow
-- C. Rubber duck debugging; it needs a second person
-- D. Backward slicing; it inspects too much code
+- A. Shotgun debugging; it creates activity but no useful information ✅
+- B. Delta debugging; it is far too slow for programs of a realistic size
+- C. Rubber duck debugging; it needs a second person to listen
+- D. Backward slicing; it inspects too much code to be practical
 
 **Answer:** A
 
@@ -3918,10 +3919,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** In the TRAFFIC mnemonic for systematic debugging, what do the letters stand for?
 
-- A. Test, Run, Analyse, Fix, Finish, Inspect, Commit
+- A. Test, Reproduce, Analyse, Fix, Finish, Inspect, Commit
 - B. Track, Reproduce, Automate and simplify, Find origins, Focus, Isolate, Correct ✅
-- C. Trace, Record, Assert, Fail fast, Fix, Integrate, Check
-- D. Track, Review, Automate, Find, Fix, Improve, Close
+- C. Trace, Record, Assert and simplify, Fail fast, Fix, Integrate, Check
+- D. Track, Review, Automate and simplify, Find origins, Fix, Improve, Close
 
 **Answer:** B
 
@@ -3934,9 +3935,9 @@ logger.log(Level.INFO, "going to start processing");
 **Question:** According to the course, what should the first step of debugging be?
 
 - A. Adding print statements around the error message
-- B. Trying the most likely fix
-- C. Stating what the correct behavior is, and why ✅
-- D. Running the full test suite
+- B. Trying the most likely fix and checking the result
+- C. Stating what the correct behavior is and why ✅
+- D. Running the full test suite to see what fails
 
 **Answer:** C
 
@@ -3951,7 +3952,7 @@ logger.log(Level.INFO, "going to start processing");
 - A. A reliable reproduction makes every experiment cheap and later confirms the fix worked ✅
 - B. Automating the reproduction as a test case early makes the hypothesis loop cheap ✅
 - C. The smaller the failing case, the smaller the search space ✅
-- D. Halving the input always finds the failing element
+- D. Halving the input reliably isolates the failing element
 - E. If a failure cannot be reproduced, it cannot be investigated
 
 **Answer:** A, B, C
@@ -3964,10 +3965,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** You have several candidate origins for a defect. Which ordering of suspicion does the course suggest as a starting bias?
 
-- A. The compiler first, then libraries, then your own code
-- B. Long-stable code before recently changed code
-- C. All candidates equally, checked in file order
-- D. Recently changed code before long-stable code, your code before library code, and library code before the compiler or OS ✅
+- A. The compiler and OS first, then libraries, then your own code, since they are the most complex
+- B. Long-stable code before recently changed code, as old code has had more time to decay
+- C. All candidates equally, checked in the order of the files in the project
+- D. Recent changes before stable code, own code before libraries, libraries before the compiler/OS ✅
 
 **Answer:** D
 
@@ -3979,10 +3980,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** A feature worked in last month's release but fails today, and the commit history between them is long. Which technique fits best?
 
-- A. Binary search over versions, e.g. with `git bisect` ✅
-- B. Binary search over the execution
-- C. A field watchpoint
-- D. Rubber duck debugging
+- A. Binary search over versions, e.g. `git bisect` ✅
+- B. Binary search over the execution of one run
+- C. A field watchpoint on the variable that is wrong
+- D. Rubber duck debugging with a teammate
 
 **Answer:** A
 
@@ -3994,12 +3995,12 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** While isolating a defect, a developer makes three changes at once, re-runs, and the failure disappears. What is the problem?
 
-- A. Nothing; the bug is fixed
-- B. The outcome does not tell which change produced it; change one thing at a time ✅
-- C. Too few changes were made
-- D. The failure should have been reproduced on another machine
+- A. Nothing; the bug is fixed, so the three changes can be committed
+- B. Too few changes were made to be sure that the bug is gone
+- C. It is unclear which change mattered; change one thing at a time ✅
+- D. The failure should have been reproduced on another machine first
 
-**Answer:** B
+**Answer:** C
 
 **Explanation:** Isolating means running one check, discarding what it rules out and repeating. Changing several things at once makes the result uninformative.
 
@@ -4010,14 +4011,14 @@ logger.log(Level.INFO, "going to start processing");
 **Question:** Which practices make bugs easier to find, according to the course? (Select all that apply.)
 
 - A. Failing fast, by checking preconditions and invariants on entry to a method ✅
-- B. Keeping scopes small ✅
-- C. Preferring immutability ✅
+- B. Reusing one variable for several unrelated purposes
+- C. Making all fields public so they are easy to inspect
 - D. Logging at component boundaries ✅
 - E. Catching all exceptions silently so the program keeps running
 
-**Answer:** A, B, C, D
+**Answer:** A, D
 
-**Explanation:** The cheapest bug to debug is the one that announces itself. Fail-fast checks, small scopes, immutability, incremental development, static checks and boundary logging all help; silently swallowing exceptions hides the infection.
+**Explanation:** The cheapest bug to debug is the one that announces itself. Fail-fast checks, small scopes, immutability, incremental development, static checks and boundary logging all help. Silently swallowing exceptions hides the infection, while public fields and variables reused for several purposes widen the scope in which state can be corrupted.
 
 ### W6.4-12 · MCQ
 
@@ -4042,12 +4043,12 @@ logger.log(Level.INFO, "going to start processing");
 
 - A. A debugger lets you pause a running program and inspect it without modifying its code ✅
 - B. It works from outside your program, as a separate process ✅
-- C. Breakpoints take effect only when the program is started through the debugger ✅
+- C. Breakpoints also pause the program when it is run normally, without the debugger
 - D. Setting a breakpoint adds a line to the source file
 
-**Answer:** A, B, C
+**Answer:** A, B
 
-**Explanation:** A debugger attaches to the program and asks the runtime to pause it; the code is untouched and the paused program keeps all its state, so further questions cost seconds.
+**Explanation:** A debugger attaches to the program and asks the runtime to pause it; the code is untouched and the paused program keeps all its state, so further questions cost seconds. Breakpoints take effect only when the program runs under the debugger.
 
 ### W6.4-14 · MCQ
 
@@ -4056,7 +4057,7 @@ logger.log(Level.INFO, "going to start processing");
 **Question:** A loop runs 10,000 times and the problem appears only when `i == 4137`. Which kind of breakpoint is most suitable?
 
 - A. Line breakpoint
-- B. Field watchpoint
+- B. Field watchpoint on `i`
 - C. Exception breakpoint
 - D. Conditional breakpoint ✅
 
@@ -4085,10 +4086,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** A cart's field `items` is assigned a list once, at declaration. Later, another method empties that same list through a second reference. Why would a field watchpoint on `items` not catch this?
 
-- A. Watchpoints work only on static fields
-- B. A watchpoint fires when the field is reassigned, not when the object it refers to is modified ✅
-- C. Watchpoints cannot be set on collections
-- D. Watchpoints fire only when an exception is thrown
+- A. Watchpoints work on static fields alone, and `items` is an instance field
+- B. Watchpoints fire only on reassigning the field, not on changing its object ✅
+- C. Watchpoints cannot be set on fields that hold collections
+- D. Watchpoints fire only when an exception is thrown in the method
 
 **Answer:** B
 
@@ -4116,11 +4117,11 @@ logger.log(Level.INFO, "going to start processing");
 **Question:** How should a suggestion from an AI assistant about the cause of a defect be treated?
 
 - A. As the diagnosis, since AI can analyse all the code at once
-- B. As useless, since AI cannot run the code
-- C. As a replacement for reproducing the failure
-- D. As a hypothesis to be made falsifiable and verified against the running program ✅
+- B. As useless, since AI cannot run the code or see its state
+- C. As a hypothesis to make falsifiable and test on the running program ✅
+- D. As a replacement for reproducing the failure yourself, saving time
 
-**Answer:** D
+**Answer:** C
 
 **Explanation:** AI assistants are useful for explaining error messages and proposing hypotheses, but unreliable at diagnosing defects in code they cannot run — they can be confident, fluent and incorrect.
 
@@ -4132,13 +4133,13 @@ logger.log(Level.INFO, "going to start processing");
 
 - A. Look for the defect's relatives, such as copy-pasted blocks ✅
 - B. Verify against the reproduction, then run the full test suite ✅
-- C. Add a regression test that fails before the fix and passes after ✅
+- C. Delete the reproduction steps once the failure has gone
 - D. Remove temporary probes such as stray print statements ✅
 - E. Bundle the fix with unrelated cleanup in one commit
 
-**Answer:** A, B, C, D
+**Answer:** A, B, D
 
-**Explanation:** The fix should be committed on its own, apart from unrelated cleanup, so that the history stays bisectable. Deliberately added assertions and logging can stay.
+**Explanation:** Keep the reproduction as a regression test that fails before the fix and passes after. The fix should be committed on its own, apart from unrelated cleanup, so that the history stays bisectable. Deliberately added assertions and logging can stay.
 
 ### W6.4-20 · MCQ
 
@@ -4146,12 +4147,12 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** A total is sometimes negative because of a defect elsewhere. A developer adds `if (total < 0) total = 0;` just before the total is displayed. What is the course's view of this?
 
-- A. It removes the symptom but leaves the cause; the fix should address the cause, not the infection or the failure ✅
-- B. It is a proper fix because the failure no longer appears
-- C. It is acceptable if a comment explains it
-- D. It is a design change rather than a code fix
+- A. It is a proper fix, because the failure no longer appears
+- B. It is acceptable as long as a comment explains it
+- C. It hides the symptom and leaves the cause in place ✅
+- D. It is a design change rather than a code fix, so it needs review
 
-**Answer:** A
+**Answer:** C
 
 **Explanation:** Special-casing a failing input or clamping a bad value hides the symptom. One should not settle on a fix until the whole failure can be explained.
 
@@ -4176,12 +4177,12 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** What does delta debugging automate?
 
-- A. Setting breakpoints at every line
+- A. Setting breakpoints at each line of the failing method
 - B. Recording every executed line for later examination
-- C. Simplifying the failing case by systematically removing parts of the input while it still fails ✅
-- D. Searching the commit history for the breaking change
+- C. Searching the commit history for the change that broke the build
+- D. Shrinking a failing input by removing parts while it still fails ✅
 
-**Answer:** C
+**Answer:** D
 
 **Explanation:** Delta debugging automates simplification and copes with cases where plain halving fails. Recording the execution is tracing, and searching versions is bisecting.
 
@@ -4200,7 +4201,7 @@ logger.log(Level.INFO, "going to start processing");
 - A. The internal steps the system takes to store data
 - B. The classes needed to implement a feature
 - C. A short statement of a feature from the user's perspective, with its benefit
-- D. An interaction between the user and the system for a specific functionality of the system ✅
+- D. An interaction between user and system for one specific functionality ✅
 
 **Answer:** D
 
@@ -4227,13 +4228,13 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** Which statements about actors in use cases are correct? (Select all that apply.)
 
-- A. An actor is a role played by an external entity, such as a human user or another system ✅
+- A. An actor is a role played by an external entity, such as a user or another system ✅
 - B. A use case can involve multiple actors ✅
-- C. A single person can play many roles ✅
+- C. An actor is a specific named person, such as a particular user
 - D. Many persons can play a single role ✅
 - E. An actor can be involved in only one use case
 
-**Answer:** A, B, C, D
+**Answer:** A, B, D
 
 **Explanation:** An actor is a role, not a person: one person may be a Student, a Guest and a Tutor, and many kinds of people may play Student. An actor can take part in many use cases, and actors can be other systems.
 
@@ -4243,10 +4244,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** Consider three use cases for a learning management system: (i) Conduct a survey, (ii) Take the survey, (iii) Answer survey question. Which statement is correct?
 
-- A. They are at the same level of detail
-- B. They are at different levels, with (i) the highest and (iii) the lowest ✅
-- C. Only (i) is a valid use case
-- D. Use cases must all be written at the lowest level
+- A. They are at the same level of detail, so they can be merged
+- B. They are at different levels: (i) highest, (iii) lowest ✅
+- C. Only (i) is valid, since a use case needs at least one extension
+- D. Use cases are written at the lowest level, so (iii) is preferred
 
 **Answer:** B
 
@@ -4273,10 +4274,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** What is the Main Success Scenario (MSS) of a use case?
 
-- A. The scenario most likely to fail
-- B. The list of all alternative flows
-- C. The set of preconditions for the use case
-- D. The most straightforward interaction, which assumes that nothing goes wrong ✅
+- A. The scenario most likely to fail, so it is tested first
+- B. The list of all alternative flows of the use case
+- C. The set of preconditions that must hold before the use case
+- D. The most straightforward flow, assuming nothing goes wrong ✅
 
 **Answer:** D
 
@@ -4288,9 +4289,9 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** In a use case, what does an extension numbered `*a` indicate, compared with one numbered `3a`?
 
-- A. `*a` can happen at any step; `3a` can happen just after step 3 ✅
-- B. `*a` happens before step 1; `3a` after step 3
-- C. `*a` is optional; `3a` is compulsory
+- A. `*a` can happen at any step; `3a` just after step 3 ✅
+- B. `*a` happens before step 1; `3a` can happen after step 3
+- C. `*a` is optional; `3a` is compulsory for every run
 - D. `*a` is an inclusion; `3a` is an extension
 
 **Answer:** A
@@ -4303,12 +4304,12 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** Which statements about preconditions and guarantees are correct? (Select all that apply.)
 
-- A. Preconditions specify the state the system is expected to be in before the use case starts ✅
+- A. Preconditions specify the state the system should be in before the use case starts ✅
 - B. Guarantees specify what the use case promises at the end of its operation ✅
-- C. Guarantees do for a use case what acceptance criteria do for a user story ✅
-- D. Preconditions are the first steps of the MSS
+- C. Guarantees list the steps the user must perform to finish the use case
+- D. Preconditions are the first steps of the MSS, performed by the user
 
-**Answer:** A, B, C
+**Answer:** A, B
 
 **Explanation:** "User is logged in" is a typical precondition. Guarantees state the observable result that decides whether the interaction did its job, as acceptance criteria do for user stories.
 
@@ -4319,9 +4320,9 @@ logger.log(Level.INFO, "going to start processing");
 **Question:** Should a use case list "the system crashes" or "power failure" as extensions?
 
 - A. Yes, as `*a` extensions, since they can happen at any step
-- B. No, because the system cannot function beyond such catastrophic failures ✅
-- C. Yes, but only in the preconditions
-- D. No, because extensions may only describe user errors
+- B. No, since the system cannot function after such failures ✅
+- C. Yes, but only in the preconditions of each use case
+- D. No, because extensions may only describe mistakes by the user
 
 **Answer:** B
 
@@ -4333,10 +4334,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** A system generates daily reports at midnight without any user involvement. What does the course recommend when writing use cases for it?
 
-- A. Write a use case with 'System' as the actor
-- B. Write it as an extension of every other use case
-- C. Do not use 'System' as an actor; limit use cases to behaviors that involve an external actor ✅
-- D. Model the clock as a class
+- A. Write a use case with 'System' as the actor and midnight as the trigger
+- B. Write it as an extension of every other use case in the system
+- C. Avoid 'System' as an actor; keep to behavior with an external actor ✅
+- D. Model the clock as a class and its ticks as use cases
 
 **Answer:** C
 
@@ -4348,14 +4349,14 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** Which are advantages of documenting requirements as use cases? (Select all that apply.)
 
-- A. They use a simple notation and plain English, so users can understand them and give feedback ✅
-- B. They decouple user intention from mechanism, leaving designers freedom over the UI ✅
+- A. They use a simple notation and plain English, so users can give feedback ✅
+- B. They specify the UI's screens and buttons in detail for each step
 - C. Identifying extensions encourages considering all situations ✅
 - D. They are well suited to capturing requirements that do not involve user interaction
 
-**Answer:** A, B, C
+**Answer:** A, C
 
-**Explanation:** The last statement is the main disadvantage: use cases are not good for requirements without a user interacting with the system, so they should not be the sole means of specifying requirements.
+**Explanation:** Use cases use plain English that users can give feedback on, and identifying extensions encourages considering all situations. They decouple user intention from mechanism rather than fixing UI details. Their main disadvantage is that they are not good for requirements without a user interacting with the system, so they should not be the sole means of specifying requirements.
 
 ### W7.1-12 · MCQ
 
@@ -4378,10 +4379,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** In the AB3 Developer Guide's "Delete a person" use case, the MSS has four steps, and one extension reads: "3a. The given index is invalid. 3a1. AddressBook shows an error message. Use case resumes at step 2." What does this extension describe?
 
-- A. An alternative flow that can occur just after step 3, after which the main flow continues from step 2 ✅
-- B. A precondition that must hold before step 3
-- C. A step that is always performed between steps 3 and 4
-- D. A guarantee of the use case
+- A. An alternative flow after step 3 that then resumes the MSS at step 2 ✅
+- B. A precondition to be checked before step 3 starts
+- C. A step that is performed between steps 3 and 4 in each run
+- D. A guarantee that the use case can give at its end
 
 **Answer:** A
 
@@ -4393,10 +4394,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** The first step of AB3's "Delete a person" use case is written as "User requests to list persons", not "User types `list` and presses Enter". Why is the first wording appropriate?
 
-- A. Because use cases must not mention the user
-- B. Because a step gives the intention of the actor, not the mechanics of the UI ✅
-- C. Because AB3 has no `list` command
-- D. Because use cases document internal system behavior
+- A. Use cases should not mention the user or what the user does
+- B. A step gives the actor's intention, not the UI mechanics ✅
+- C. AB3 has no `list` command, so the wording is approximate
+- D. Use cases document the internal behavior of the system
 
 **Answer:** B
 
@@ -4412,12 +4413,12 @@ logger.log(Level.INFO, "going to start processing");
 
 - A. User story — records one negotiable slice of user value ✅
 - B. Use case — makes one workflow, and what can go wrong, precise ✅
-- C. Glossary — settles what shared terms mean ✅
+- C. Glossary — lists the features planned for each release
 - D. Feature list — captures requirements that cut across all the other formats
 
-**Answer:** A, B, C
+**Answer:** A, B
 
-**Explanation:** Requirements are documented in different formats suited to different purposes. A feature list supports scope and delivery discussions; cross-cutting requirements go in supplementary requirements.
+**Explanation:** Requirements are documented in different formats suited to different purposes. A glossary settles what shared terms mean. A feature list supports scope and delivery discussions; cross-cutting requirements go in supplementary requirements.
 
 ### W7.2-02 · MCQ
 
@@ -4425,10 +4426,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** A team must agree requirements precisely with a customer under a contract that will be audited. Which single-document variant fits?
 
-- A. A product brief
-- B. A product requirements document (PRD)
+- A. A one-page product brief for the team
+- B. A product requirements document (PRD) for the team
 - C. A software requirements specification (SRS) ✅
-- D. A feature list
+- D. A feature list with priorities
 
 **Answer:** C
 
@@ -4440,10 +4441,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** Which statement is a software specification rather than a requirement?
 
-- A. A member should be able to renew a borrowed book.
-- B. Members need a convenient way to keep books longer.
-- C. The library wants fewer overdue books.
-- D. When a member selects Renew for an eligible loan, the system shall extend the due date by the configured loan period and display the new due date. ✅
+- A. A member should be able to renew a borrowed book when they need more time.
+- B. Members need a convenient way to keep books longer without visiting the library.
+- C. The library wants fewer overdue books and fewer fines to chase.
+- D. On Renew for an eligible loan, the system shall extend the due date by the loan period. ✅
 
 **Answer:** D
 
@@ -4455,12 +4456,12 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** What is specification-driven development?
 
-- A. An approach that relies heavily on a detailed specification to direct the implementation and to judge the work delivered ✅
-- B. Developing without written requirements
-- C. Writing the specification after the code, from the tests
-- D. A process in which only the customer may change the code
+- A. Developing without written requirements, letting the code be the spec
+- B. Using a detailed specification to direct the implementation and judge the result ✅
+- C. Writing the specification after the code, derived from the tests
+- D. A process in which only the customer may change the code or the spec
 
-**Answer:** A
+**Answer:** B
 
 **Explanation:** The detailed specification is the single source of truth for what to build; the approach is especially relevant when most of the work is done by AI agents.
 
@@ -4470,10 +4471,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** The "Appendix: Requirements" of the AB3 Developer Guide contains product scope, a user story table, use cases, non-functional requirements and a glossary. Which observation from the course does this reflect?
 
-- A. Requirements should be documented in one format only
-- B. Requirements are documented in different formats, each suited to a different purpose, and some teams keep them in a single document ✅
-- C. Use cases can replace all other formats
-- D. A glossary is needed only for formal SRS documents
+- A. Requirements should be documented in one format only, for consistency
+- B. Different formats suit different purposes, and may live in one document ✅
+- C. Use cases can replace all the other formats once they are complete
+- D. A glossary belongs in formal SRS documents rather than developer guides
 
 **Answer:** B
 
@@ -4502,10 +4503,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** "Top-down design is better than bottom-up design." What is the course's position?
 
-- A. True, in all cases
-- B. False; bottom-up is always better
-- C. True, except for small systems
-- D. False; it depends — top-down suits big, novel systems, while bottom-up can suit variations of existing systems or reuse of existing components ✅
+- A. True, in all cases, because design should start from the big picture
+- B. False; bottom-up is always better because it builds on working parts
+- C. True, except for small systems, where design may be skipped
+- D. False; it depends — top-down suits big new systems, bottom-up suits reuse ✅
 
 **Answer:** D
 
@@ -4532,10 +4533,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** AB3's User Guide documents each command's format and what it does for the user; the Developer Guide's Design section documents components and classes. Which pairing with the two aspects of design is right?
 
-- A. User Guide — product/external design; Developer Guide — implementation/internal design ✅
+- A. User Guide — external design; Developer Guide — internal design ✅
 - B. User Guide — internal design; Developer Guide — external design
-- C. Both describe internal design
-- D. Both describe external design
+- C. Both describe the internal design, at different levels of detail
+- D. Both describe the external design, for different readers
 
 **Answer:** A
 
@@ -4549,10 +4550,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** What is the guiding principle of abstraction?
 
-- A. Every detail should be visible at every level
-- B. Only details relevant to the current perspective or task at hand need to be considered ✅
-- C. Details should be hidden only from end users
-- D. Higher levels should repeat the details of lower levels
+- A. Every detail should be visible at every level of the design
+- B. Only consider details relevant to the current perspective or task ✅
+- C. Details should be hidden from end users but shown to all developers
+- D. Higher levels should repeat the details of lower levels for clarity
 
 **Answer:** B
 
@@ -4564,10 +4565,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** What is coupling?
 
-- A. A measure of how focused a component's responsibilities are
-- B. The number of classes in a component
-- C. A measure of the degree of dependence between components, classes, methods and so on ✅
-- D. The process of combining components into a whole
+- A. A measure of how focused and related a component's responsibilities are
+- B. The number of classes in a component, counted after compilation
+- C. A measure of how much components, classes or methods depend on each other ✅
+- D. The process of combining components into a whole at the end
 
 **Answer:** C
 
@@ -4625,7 +4626,7 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** Two modules both read and write the same global variable. Which type of coupling is this?
 
-- A. Common (global) coupling ✅
+- A. Common coupling ✅
 - B. Content coupling
 - C. Temporal coupling
 - D. Subclass coupling
@@ -4640,7 +4641,7 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** Two modules must both follow a file format defined by a government agency. Which type of coupling is this?
 
-- A. Data coupling
+- A. Temporal coupling
 - B. External coupling ✅
 - C. Common coupling
 - D. Control coupling
@@ -4656,9 +4657,9 @@ logger.log(Level.INFO, "going to start processing");
 **Question:** Which statement about cohesion is correct?
 
 - A. Lower cohesion is better, as it spreads responsibilities widely
-- B. Cohesion measures dependence between components
-- C. Higher cohesion is better: related functionality is kept together and unrelated things are kept out ✅
-- D. Cohesion applies only to methods, not to classes
+- B. Cohesion measures the dependence between different components
+- C. Higher is better: related functionality stays together ✅
+- D. Cohesion applies only to methods, not to classes or components
 
 **Answer:** C
 
@@ -4670,10 +4671,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** A `Payroll` class calculates salaries and writes them to the database. It also pops up an error dialog if the database cannot be reached. What is the design issue?
 
-- A. The class is too tightly coupled to its subclasses
-- B. The class violates encapsulation
-- C. The class has too many instances
-- D. The class is less cohesive, because it interacts with the user as well as doing payroll and database work ✅
+- A. It is too tightly coupled to its subclasses in the payroll module
+- B. It violates encapsulation by showing the database error
+- C. It has too many instances, one per employee being paid
+- D. It is less cohesive: it also interacts with the user ✅
 
 **Answer:** D
 
@@ -4686,11 +4687,11 @@ logger.log(Level.INFO, "going to start processing");
 **Question:** Cohesion can be present in several forms. Which of these are examples from the course? (Select all that apply.)
 
 - A. Code related to a single concept is kept together ✅
-- B. Code that is invoked close together in time is kept together, such as initialization code ✅
-- C. Code that manipulates the same data structure is kept together ✅
+- B. Code that is invoked close together in time is kept together ✅
+- C. Code that looks alike is merged, whatever it is for
 - D. Code written by the same developer is kept together
 
-**Answer:** A, B, C
+**Answer:** A, B
 
 **Explanation:** The three forms named are grouping by concept, by time of invocation and by the data structure manipulated.
 
@@ -4700,12 +4701,12 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** AB3's `LogicManager` constructor is `LogicManager(Model model, Storage storage)`, where `Model` and `Storage` are interfaces. What does this achieve in terms of coupling?
 
-- A. It keeps `LogicManager` from being coupled to the concrete implementations `ModelManager` and `StorageManager` ✅
-- B. It removes all dependence of Logic on Model and Storage
-- C. It makes `ModelManager` depend on `LogicManager`
-- D. It increases coupling, because two parameters are passed
+- A. It removes all dependence of Logic on the Model and Storage components
+- B. It avoids coupling to the concrete `ModelManager` and `StorageManager` ✅
+- C. It makes `ModelManager` depend on `LogicManager` instead
+- D. It increases coupling, because two parameters are passed in
 
-**Answer:** A
+**Answer:** B
 
 **Explanation:** Logic still depends on the Model and Storage APIs, but the Developer Guide notes that interacting through the interface rather than the concrete class prevents coupling to that component's implementation.
 
@@ -4731,9 +4732,9 @@ logger.log(Level.INFO, "going to start processing");
 **Question:** `DeleteCommand extends Command` in AB3, and `Command.java` makes no mention of `DeleteCommand`. Which statement about coupling is correct?
 
 - A. `Command` is coupled to `DeleteCommand` by subclass coupling
-- B. Neither is coupled to the other
-- C. `DeleteCommand` is coupled to `Command` by subclass coupling, but not the reverse ✅
-- D. They are coupled only by temporal coupling
+- B. Neither is coupled to the other, since `Command` is abstract
+- C. `DeleteCommand` is coupled to `Command`, not the reverse ✅
+- D. They are coupled only by temporal coupling, through `execute`
 
 **Answer:** C
 
@@ -4748,7 +4749,7 @@ logger.log(Level.INFO, "going to start processing");
 - A. Lower cohesion
 - B. Faster parsing
 - C. Higher coupling
-- D. Higher cohesion: each class keeps one focused, related set of responsibilities ✅
+- D. Higher cohesion ✅
 
 **Answer:** D
 
@@ -4762,12 +4763,12 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** Why is "late and one-time" integration not recommended?
 
-- A. It tends to reveal many incompatibilities near the end, causing major rework and delivery delays ✅
-- B. It prevents developers from working in parallel
-- C. It needs too many stubs
-- D. It makes each component smaller
+- A. It prevents developers from working in parallel on components
+- B. It needs too many stubs and drivers, which slows testing
+- C. Incompatibilities surface late, causing rework and delays ✅
+- D. It makes each component smaller, so features are harder to add
 
-**Answer:** A
+**Answer:** C
 
 **Explanation:** Waiting until all components are complete and integrating near the end surfaces incompatibilities late. Integrating early and frequently, in small steps, avoids this.
 
@@ -4780,7 +4781,7 @@ logger.log(Level.INFO, "going to start processing");
 - A. Late and one-time
 - B. Early and frequent ✅
 - C. Big-bang
-- D. Bottom-up only
+- D. Top-down, with stubs
 
 **Answer:** B
 
@@ -4792,10 +4793,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** What is the main drawback of big-bang integration?
 
-- A. It requires drivers for every component
-- B. It can be used only in sequential projects
-- C. It uncovers too many problems at the same time, making debugging and bug-fixing more complex ✅
-- D. It forces integration to happen too early
+- A. It requires a driver for each component in the system
+- B. It can be used only in sequential projects, not iterative ones
+- C. Too many problems surface at once, making debugging harder ✅
+- D. It forces integration to happen too early in the project
 
 **Answer:** C
 
@@ -4807,10 +4808,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** Which pairing is correct for incremental integration?
 
-- A. Top-down needs drivers; bottom-up needs stubs
-- B. Neither needs stubs or drivers
-- C. Both need only stubs
-- D. Top-down needs stubs for lower-level components; bottom-up may need drivers to exercise them ✅
+- A. Top-down needs drivers for higher levels; bottom-up needs stubs
+- B. Neither needs stubs or drivers, as components are integrated in order
+- C. Both need only stubs, since drivers may be replaced by the real UI
+- D. Top-down needs stubs for lower levels; bottom-up may need drivers ✅
 
 **Answer:** D
 
@@ -4822,8 +4823,8 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** What is sandwich integration?
 
-- A. A mix of top-down and bottom-up, so that the two 'meet' in the middle ✅
-- B. Integrating components in alphabetical order
+- A. A mix of top-down and bottom-up that meets in the middle ✅
+- B. Integrating components in alphabetical order of their names
 - C. Integrating all components at once after separate testing
 - D. Integrating the middle layer first, then both ends
 
@@ -4854,10 +4855,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** What is a milestone?
 
-- A. A task that takes more than a month
-- B. The final delivery date only
-- C. A marker of significant progress, often at the end of a stage ✅
-- D. A meeting to review task estimates
+- A. A task that often takes more than a month to finish
+- B. The final delivery date of the project, and nothing else
+- C. A marker of significant progress, often at a stage's end ✅
+- D. A meeting to review and adjust the task estimates
 
 **Answer:** C
 
@@ -4869,10 +4870,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** A team lead doubles every task estimate so that delays will not be noticed. What does the course advise instead?
 
-- A. Use no buffers, so that estimates stay honest
+- A. Use no buffers at all, so that every task estimate stays honest
 - B. Let each developer decide their own buffer privately
-- C. Add the buffer only to the last task
-- D. Keep explicit buffers rather than inflating task estimates into hidden ones ✅
+- C. Add the whole buffer to the last task in the schedule
+- D. Keep explicit buffers instead of hidden, inflated estimates ✅
 
 **Answer:** D
 
@@ -4885,7 +4886,7 @@ logger.log(Level.INFO, "going to start processing");
 **Question:** On a Kanban board, the "In progress" column holds many more cards than the others. What can this reveal?
 
 - A. A buildup of work that needs attention ✅
-- B. The cards are too large
+- B. The cards are too large and should be split
 - C. The project is ahead of schedule
 - D. The board has too few columns
 
@@ -4914,14 +4915,14 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** Which statements about a Work Breakdown Structure (WBS) are correct? (Select all that apply.)
 
-- A. It is a hierarchical decomposition of the project's total scope into smaller, manageable pieces of work ✅
+- A. It is a hierarchical decomposition of the project's scope into manageable pieces of work ✅
 - B. It may include effort estimates and prerequisite tasks ✅
-- C. Effort is traditionally measured in person hours, days or months ✅
+- C. Effort in it is measured only in lines of code to be written
 - D. It shows tasks as horizontal bars against time
 
-**Answer:** A, B, C
+**Answer:** A, B
 
-**Explanation:** A WBS breaks complex tasks into subtasks with estimates and prerequisites. Bars against time describe a Gantt chart.
+**Explanation:** A WBS breaks complex tasks into subtasks with estimates and prerequisites; effort is traditionally measured in person hours, days or months. Bars against time describe a Gantt chart.
 
 ### W7.7-06 · MCQ
 
@@ -4959,7 +4960,7 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** In which team structure is every member equal in responsibility and accountability, with decisions made by consensus?
 
-- A. Egoless (democratic) team ✅
+- A. Egoless team ✅
 - B. Strict hierarchy team
 - C. Chief programmer team
 - D. Surgical team
@@ -4974,10 +4975,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** What characterises a chief programmer team?
 
-- A. Every member reports to a different boss
-- B. A single authoritative figure makes the major decisions, assisted by specialists ✅
-- C. All members vote on the architecture
-- D. The team has no assigned roles
+- A. Every member reports to a different boss, by specialty
+- B. One authoritative figure makes the major decisions ✅
+- C. All members vote on the architecture and major decisions
+- D. The team has no assigned roles or fixed leader
 
 **Answer:** B
 
@@ -5010,10 +5011,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** Why are multiplicities omitted in object diagrams?
 
-- A. Objects cannot be linked to more than one class
-- B. Multiplicities apply only to inheritance
-- C. UML forbids numbers in object diagrams
-- D. Each association line in an object diagram connects to exactly one object, so the multiplicity is always 1 ✅
+- A. Objects cannot be linked to more than one class, so links need none
+- B. Multiplicities apply only to inheritance, which objects do not show
+- C. UML forbids numbers in object diagrams, apart from attribute values
+- D. Each link joins exactly one object at each end, so it is always 1 ✅
 
 **Answer:** D
 
@@ -5025,10 +5026,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** In an object diagram, when is it worth showing an association label or role on a link?
 
-- A. When it adds value, for example when there are multiple associations between the same two classes ✅
-- B. Never, because labels belong only in class diagrams
-- C. Always, because object diagrams must repeat everything in the class diagram
-- D. Only when the link has a multiplicity
+- A. When it adds value, e.g. with two associations between the same classes ✅
+- B. Rarely, because labels belong in class diagrams rather than object diagrams
+- C. Always, because an object diagram should repeat its class diagram
+- D. When the link also shows a multiplicity at each end
 
 **Answer:** A
 
@@ -5040,10 +5041,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** An object diagram shows one `Unit` object linked to one `Item` object. Class diagram X gives the `Unit`–`Item` association multiplicity `1` at the Item end; class diagram Y gives it `*`. Which class diagrams can the object diagram be an instance of?
 
-- A. Only X
+- A. X but not Y
 - B. Both X and Y ✅
-- C. Only Y
-- D. Neither
+- C. Y but not X
+- D. Neither of them
 
 **Answer:** B
 
@@ -5057,7 +5058,7 @@ logger.log(Level.INFO, "going to start processing");
 
 - A. As a dashed dependency arrow from `UniquePersonList` to `AddressBook`
 - B. As an inheritance triangle between the two classes
-- C. As an association from `AddressBook` to `UniquePersonList` with multiplicity 1 ✅
+- C. As an association to `UniquePersonList` with multiplicity 1 ✅
 - D. It does not appear, because fields are never drawn
 
 **Answer:** C
@@ -5075,7 +5076,7 @@ logger.log(Level.INFO, "going to start processing");
 - A. Draw it as a line between `Piece` and `Square`
 - B. Show it as an attribute `isOn: Square [0..1]` in `Piece`
 - C. Show it as an attribute with a default value of `null`
-- D. Show both the line and the attribute for this same association ✅
+- D. Show both the line and the attribute ✅
 
 **Answer:** D
 
@@ -5087,10 +5088,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** A UML note attached to the `Account` class contains the text `{balance >= 0}`. What is this?
 
-- A. A constraint, given inside a note within curly braces ✅
-- B. An association label
-- C. A stereotype
-- D. An attribute with a default value
+- A. A constraint, written in braces inside a note ✅
+- B. An association label attached to the class
+- C. A stereotype applied to the `Account` class
+- D. An attribute `balance` with a default value of 0
 
 **Answer:** A
 
@@ -5104,12 +5105,12 @@ logger.log(Level.INFO, "going to start processing");
 
 - A. Enumerations ✅
 - B. Abstract classes ✅
-- C. Interfaces ✅
+- C. Lifelines
 - D. Use cases
 
-**Answer:** A, B, C
+**Answer:** A, B
 
-**Explanation:** A class diagram can show enumerations, abstract classes and interfaces, and relationships such as inheritance, composition, aggregation and dependency. Use cases belong to use case diagrams.
+**Explanation:** A class diagram can show enumerations, abstract classes and interfaces, and relationships such as inheritance, composition, aggregation and dependency. Use cases belong to use case diagrams, and lifelines to sequence diagrams.
 
 ### W8.2-04 · MCQ
 
@@ -5132,10 +5133,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** `Man` and `Woman` are linked by a 'married to' association, and the date of the marriage must be recorded. Where does it belong?
 
-- A. As an attribute of `Man`
-- B. As an attribute of `Woman`
-- C. In an association class such as `Marriage`, because the date is information about the association itself ✅
-- D. In a note attached to the diagram
+- A. As an attribute of `Man`, since one date per man suffices
+- B. As an attribute of `Woman`, mirrored in `Man`
+- C. In an association class such as `Marriage` ✅
+- D. In a note attached to the association line
 
 **Answer:** C
 
@@ -5147,9 +5148,9 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** AB3's Model class diagram connects `AddressBook` to the `ReadOnlyAddressBook` interface with a dashed line ending in a triangle at `ReadOnlyAddressBook`. Which line of code does this correspond to?
 
-- A. `public class AddressBook extends ReadOnlyAddressBook`
+- A. `public abstract class AddressBook extends ReadOnlyAddressBook`
 - B. `import seedu.address.model.ReadOnlyAddressBook;`
-- C. `private ReadOnlyAddressBook addressBook;`
+- C. `private final ReadOnlyAddressBook addressBook;`
 - D. `public class AddressBook implements ReadOnlyAddressBook` ✅
 
 **Answer:** D
@@ -5164,10 +5165,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** What is a `ref` frame used for in a UML sequence diagram?
 
-- A. To omit a segment of the interaction and show it as a separate sequence diagram ✅
-- B. To show a segment that repeats
+- A. To leave out a segment, shown in a separate diagram ✅
+- B. To show a segment that repeats a given number of times
 - C. To show that two interactions run in parallel
-- D. To show that an object is deleted
+- D. To show that an object is deleted at that point
 
 **Answer:** A
 
@@ -5179,10 +5180,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** A sequence diagram shows `Logic` calling `CloudServer#poll()` and `LocalData#poll()` inside a `par` frame. What does this imply about a Java implementation?
 
-- A. The two calls are alternatives; only one is made
+- A. The two calls are alternatives, so only one may be made
 - B. The implementation is likely to be multi-threaded ✅
-- C. The second call is optional
-- D. The two calls are made in a loop
+- C. The second call is optional and may be skipped
+- D. The two calls are made in a loop until both succeed
 
 **Answer:** B
 
@@ -5194,10 +5195,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** The statement `new Quote().print();` appears inside `if (isFirstPage) { … }`. How should it be shown in a sequence diagram?
 
-- A. As one arrow labelled `new Quote().print()`
-- B. As a self-invocation on the caller
-- C. As two interactions inside an optional-path frame: creation of the `Quote` object, then a `print()` call on it ✅
-- D. As a `par` frame containing both calls
+- A. As one arrow labelled `new Quote().print()` from the caller
+- B. As a self-invocation on the caller, since no object is stored
+- C. In an `opt` frame: creating a `Quote`, then calling `print()` on it ✅
+- D. As a `par` frame containing both calls, run at the same time
 
 **Answer:** C
 
@@ -5209,9 +5210,9 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** AB3's delete sequence diagram shows `AddressBookParser` creating a `DeleteCommandParser`, calling `parse("1")` on it, and the parser's lifeline then being marked as destroyed. Which line in `AddressBookParser#parseCommand` does this correspond to?
 
-- A. `return new DeleteCommand(index);`
-- B. `DeleteCommandParser.parse(arguments);`
-- C. `private final DeleteCommandParser parser = new DeleteCommandParser();`
+- A. `return new DeleteCommand(Index.fromOneBased(1));`
+- B. `return DeleteCommandParser.parse(arguments).execute(model);`
+- C. `private final DeleteCommandParser deleteCommandParser = new DeleteCommandParser();`
 - D. `case DeleteCommand.COMMAND_WORD -> new DeleteCommandParser().parse(arguments);` ✅
 
 **Answer:** D
@@ -5226,12 +5227,12 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** What is integration testing meant to discover?
 
-- A. Bugs in the 'glue code' — how different parts of the software work together ✅
-- B. Whether the whole system meets the user requirements
-- C. Bugs inside a single method tested in isolation
-- D. Whether the code follows the coding standard
+- A. Whether the whole system meets the user requirements
+- B. Bugs in the 'glue code' that makes parts work together ✅
+- C. Bugs inside a single method that is tested in isolation
+- D. Whether the code follows the team's coding standard
 
-**Answer:** A
+**Answer:** B
 
 **Explanation:** Integration testing checks whether different parts integrate as expected; such bugs often come from a mismatch between what a part is assumed to do and what it actually does.
 
@@ -5241,10 +5242,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** `Car` depends on `Engine` and `Wheel`. After unit testing `Car` with stubs, a tester reruns exactly the same test cases with the real `Engine` and `Wheel` and calls it integration testing. What does the course say?
 
-- A. That is all integration testing requires
-- B. Integration testing is not simply repeating unit test cases with the actual dependencies; it adds test cases that focus on the interactions between the parts ✅
-- C. Integration tests must always use stubs
-- D. Unit tests should be deleted once integration tests exist
+- A. That is all integration testing requires, once the stubs are removed
+- B. It is more than rerunning unit tests; it adds cases for the interactions ✅
+- C. Integration tests must keep using stubs, or they are system tests
+- D. The unit tests can now be deleted, as the integration tests cover them
 
 **Answer:** B
 
@@ -5256,10 +5257,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** In the hybrid unit+integration approach for `Car`, `Engine` and `Wheel`, what is given up compared with the pure approach?
 
-- A. `Engine` and `Wheel` are never unit tested
-- B. No integration test cases are written
+- A. `Engine` and `Wheel` are no longer unit tested on their own
+- B. No integration test cases are written for `Car` at all
 - C. `Car` is never tested in isolation from its dependencies ✅
-- D. Stubs must be written for every class
+- D. Stubs must be written for every class, including `Car`
 
 **Answer:** C
 
@@ -5272,13 +5273,13 @@ logger.log(Level.INFO, "going to start processing");
 **Question:** Which statements about system testing are correct? (Select all that apply.)
 
 - A. It takes the whole system and tests it against the system specification ✅
-- B. Its test cases are based on the specified external behavior of the system ✅
+- B. Its test cases are based on the code's internal structure
 - C. It includes testing against non-functional requirements ✅
 - D. It is done on individual classes with stubs for the rest
 
-**Answer:** A, B, C
+**Answer:** A, C
 
-**Explanation:** System testing is whole-system testing against the system specification, typically by a QA team, and covers non-functional aspects such as performance, load, security, compatibility, usability and portability.
+**Explanation:** System testing is whole-system testing against the system specification, typically by a QA team, with test cases based on the specified external behavior rather than the code's structure. It covers non-functional aspects such as performance, load, security, compatibility, usability and portability.
 
 ### W8.4-05 · MCQ
 
@@ -5289,11 +5290,11 @@ logger.log(Level.INFO, "going to start processing");
 - A. Usability testing
 - B. Portability testing
 - C. Compatibility testing
-- D. Load testing (also called stress or scalability testing) ✅
+- D. Load testing ✅
 
 **Answer:** D
 
-**Explanation:** Load testing checks behavior under heavy load. Usability testing looks at ease of use, portability at different platforms and compatibility at working with other systems.
+**Explanation:** Load testing (also called stress or scalability testing) checks behavior under heavy load. Usability testing looks at ease of use, portability at different platforms and compatibility at working with other systems.
 
 ### W8.4-06 · MRQ
 
@@ -5317,9 +5318,9 @@ logger.log(Level.INFO, "going to start processing");
 **Question:** What is acceptance testing, also known as user acceptance testing (UAT)?
 
 - A. Testing the system to ensure it meets the user requirements ✅
-- B. Testing individual units before integration
+- B. Testing individual units before they are integrated
 - C. Testing done by developers using their own product daily
-- D. Testing whether the code is accepted by the compiler
+- D. Testing whether the code is accepted by the compiler and linter
 
 **Answer:** A
 
@@ -5333,11 +5334,11 @@ logger.log(Level.INFO, "going to start processing");
 
 - A. Both involve testing the whole system ✅
 - B. System testing is done against the system specification; acceptance testing against the requirements specification ✅
-- C. Acceptance testing typically has more user involvement ✅
+- C. System testing is done by the customer's team at the deployment site
 - D. If system testing is done adequately, acceptance testing is unnecessary
 - E. Acceptance testing focuses more on positive test cases ✅
 
-**Answer:** A, B, C, E
+**Answer:** A, B, E
 
 **Explanation:** System testing is done by the project's testers on a test bed with positive and negative cases; acceptance testing by a team representing the customer, at or near the deployment site. Passing system tests does not necessarily mean passing acceptance testing.
 
@@ -5347,10 +5348,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** A system passes all its system tests. Why might it still fail acceptance testing?
 
-- A. Acceptance tests use stubs, which behave differently
-- B. It may conform to the system specification yet fail to solve the user's problem, or behave differently in the deployment environment ✅
-- C. System tests cover only non-functional requirements
-- D. Acceptance tests are run before system tests
+- A. Acceptance tests use stubs, which may behave differently from real parts
+- B. It may meet the specification yet not solve the user's problem ✅
+- C. System tests cover only the non-functional requirements
+- D. Acceptance tests are run before system tests, on older code
 
 **Answer:** B
 
@@ -5379,8 +5380,8 @@ logger.log(Level.INFO, "going to start processing");
 
 - A. It is automated, while regular testing is manual
 - B. It is done by a testing team under controlled conditions
-- C. It tests only non-functional requirements
-- D. The creators become end users of their own product, rather than pretending to be end users ✅
+- C. It tests only the non-functional requirements of the product
+- D. The creators become real end users of their own product ✅
 
 **Answer:** D
 
@@ -5392,12 +5393,12 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** "Scripted testing means the tests are written in a scripting language, and manual testing is called exploratory testing." Is this correct?
 
-- A. No: scripted means a predetermined set of test cases, which need not be executable; exploratory means devising test cases on the fly from earlier results ✅
-- B. Partly: the first half is right
-- C. Yes
-- D. No: both terms refer to automated testing
+- A. Partly: scripted tests use a scripting language, but exploratory is not manual
+- B. Yes: scripted tests are code, and exploratory tests are the manual ones
+- C. No: both terms refer to automated testing with different tools
+- D. No: scripted means predefined test cases; exploratory means designing them on the fly ✅
 
-**Answer:** A
+**Answer:** D
 
 **Explanation:** In scripted testing, test cases are written first from the expected behavior and then performed. Exploratory testing is simultaneous learning, test design and test execution; it is usually, but not by definition, manual.
 
@@ -5415,7 +5416,7 @@ logger.log(Level.INFO, "going to start processing");
 
 **Answer:** A, B, C, D
 
-**Explanation:** The first four are all names for exploratory testing. Regression testing is re-testing to detect unintended effects of changes.
+**Explanation:** Reactive testing, error guessing, attack-based testing and bug hunting are all names for exploratory testing. Regression testing is re-testing to detect unintended effects of changes.
 
 ### W8.4-14 · MCQ
 
@@ -5423,10 +5424,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** Which statement reflects the course's view on scripted and exploratory testing?
 
-- A. Scripted testing is always better
-- B. A mix is better: scripted testing is more systematic, while exploratory testing depends on the tester's experience and intuition and can reach some bugs sooner ✅
-- C. Exploratory testing is always better
-- D. Neither is useful for critical systems
+- A. Scripted testing is better, as it can be automated
+- B. A mix is best: each finds some bugs the other may miss ✅
+- C. Exploratory testing is better, as it finds bugs sooner
+- D. Neither is useful for critical systems, which need formal proofs
 
 **Answer:** B
 
@@ -5438,9 +5439,9 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** AB3's Testing guide describes three types of tests: unit tests, integration tests, and hybrid tests that "combine unit and integration testing", such as `LogicManagerTest`. Which practice from the course does the third type reflect?
 
-- A. Exploratory testing
-- B. Acceptance testing
-- C. The hybrid unit+integration approach, used in practice to minimise the need for stubs ✅
+- A. Exploratory testing of the Logic component
+- B. Acceptance testing by the users
+- C. The hybrid unit+integration approach ✅
 - D. Alpha testing
 
 **Answer:** C
@@ -5453,10 +5454,10 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** In AB3, `MainWindow#executeCommand` simply calls `logic.execute(commandText)` and displays the result, while parsing and command execution live in the Logic component and are tested by tests such as `LogicManagerTest` that call `logic.execute(...)` directly. Which GUI-testing advice does this design follow?
 
-- A. Automate GUI tests with record-and-replay tools
-- B. Test only through the GUI, as end users would
+- A. Automate the GUI tests with record-and-replay tools such as TestFX
+- B. Test only through the GUI, as end users would, for realism
 - C. Avoid testing the Logic component, since the GUI covers it
-- D. Move as much logic as possible out of the GUI, so most behavior can be tested through the API ✅
+- D. Move logic out of the GUI so most behavior is tested via the API ✅
 
 **Answer:** D
 
@@ -5470,7 +5471,7 @@ logger.log(Level.INFO, "going to start processing");
 
 **Question:** What is dependency injection?
 
-- A. 'Injecting' objects to replace current dependencies with a different object, such as a stub ✅
+- A. Replacing a dependency with another object, such as a stub ✅
 - B. Downloading third-party libraries during the build
 - C. Adding more dependencies to a class to make it more capable
 - D. Calling a dependency's private methods from a test
@@ -5502,7 +5503,7 @@ logger.log(Level.INFO, "going to start processing");
 
 - A. `getGreeting()` that reads the system clock itself, because it has no parameters
 - B. Both are equally testable
-- C. `getGreeting(int hour)`, because a test can pass any hour and check the result at any time of day ✅
+- C. `getGreeting(int hour)`, as a test can supply any hour ✅
 - D. Neither can be tested automatically
 
 **Answer:** C
@@ -5583,12 +5584,12 @@ int findRate(int input) {
 
 **Question:** How can coverage analysis improve the quality of testing?
 
-- A. By showing what the tests miss, so that test cases can be added — for example to cover missed branches ✅
-- B. By removing the need for regression testing
-- C. By proving the code has no bugs once coverage is 100%
-- D. By generating the missing tests automatically
+- A. By removing the need for regression testing after changes
+- B. By proving the code has no bugs once coverage reaches 100%
+- C. By showing what the tests miss, such as unexecuted branches ✅
+- D. By generating the missing tests automatically from the gaps
 
-**Answer:** A
+**Answer:** C
 
 **Explanation:** Coverage is usually measured with coverage analysis tools, and gaps in coverage point to where more test cases are needed.
 
@@ -5614,8 +5615,8 @@ int findRate(int input) {
 
 **Question:** In AB3, `AddCommand#execute(Model model)` receives its `Model` as a parameter. `AddCommandTest` passes in a `ModelStubWithPerson` (which implements `Model`) instead of a `ModelManager`. What is this an example of?
 
-- A. Test-driven development
-- B. Dependency injection of a stub, made possible by polymorphism ✅
+- A. Test-driven development of `AddCommand`
+- B. Dependency injection of a stub ✅
 - C. Path coverage
 - D. Exploratory testing
 
@@ -5629,9 +5630,9 @@ int findRate(int input) {
 
 **Question:** AB3's `build.gradle` applies the `jacoco` plugin and produces a coverage report after the tests run. What does this give the developers?
 
-- A. A guarantee that every bug is found
-- B. Automatic generation of unit tests
-- C. A measure of how much of the code the tests exercise, which helps to find untested parts ✅
+- A. A guarantee that every bug has been found
+- B. Automatic generation of unit tests for uncovered code
+- C. A measure of how much code the tests exercise ✅
 - D. A check that the code follows the coding standard
 
 **Answer:** C
@@ -5650,10 +5651,10 @@ int findRate(int input) {
 
 **Question:** What is domain modeling?
 
-- A. Modeling the classes of the software solution
-- B. Modeling the user interface
-- C. Modeling the deployment of the system
-- D. Modeling the problem domain, i.e. how things actually work in the real world ✅
+- A. Modeling the classes of the software solution and their methods
+- B. Modeling the user interface screens and their navigation
+- C. Modeling the deployment of the system on servers
+- D. Modeling the problem domain: how things work in the real world ✅
 
 **Answer:** D
 
@@ -5665,10 +5666,10 @@ int findRate(int input) {
 
 **Question:** What is the main difference between a conceptual class diagram (CCD) and a class diagram of the software?
 
-- A. A CCD models the class structure of the problem domain; a class diagram models the solution domain ✅
-- B. A CCD has fewer classes
-- C. A CCD is not a UML diagram
-- D. A CCD shows behavior; a class diagram shows structure
+- A. A CCD models the problem domain; a class diagram models the solution ✅
+- B. A CCD has fewer classes, since it omits all the private ones
+- C. A CCD is not a UML diagram and uses its own boxes and lines
+- D. A CCD shows the domain's behavior; a class diagram shows its structure
 
 **Answer:** A
 
@@ -5682,10 +5683,10 @@ int findRate(int input) {
 
 - A. Their notation is a subset of the class diagram notation ✅
 - B. They omit methods ✅
-- C. They omit navigability ✅
+- C. They show navigability on every association
 - D. They show the behavior of the problem domain
 
-**Answer:** A, B, C
+**Answer:** A, B
 
 **Explanation:** CCDs represent the class structure of the problem domain, with methods and navigability left out. To show behavior, other diagrams such as sequence diagrams are used.
 
@@ -5695,10 +5696,10 @@ int findRate(int input) {
 
 **Question:** AB3's Model class diagram contains `Person`, `Name`, `Phone` and `Tag`, and also `ModelManager`, `UniquePersonList`, `UserPrefs` and directed association arrows. Why is it a class diagram of the solution rather than a conceptual class diagram?
 
-- A. Because it has more than five classes
-- B. Because it includes solution-specific classes and shows navigability, which CCDs do not ✅
-- C. Because it is drawn with PlantUML
-- D. Because it models people, who are not part of a problem domain
+- A. It has more than five classes, which is too many for a CCD
+- B. It has solution-specific classes and shows navigability ✅
+- C. It is drawn with PlantUML instead of by hand
+- D. It models people, who are not part of a problem domain
 
 **Answer:** B
 
@@ -5713,8 +5714,8 @@ int findRate(int input) {
 **Question:** What are activity diagrams used to model?
 
 - A. The class structure of the problem domain
-- B. The interactions between specific objects in one scenario
-- C. Workflows: the flow in which a process or set of tasks is executed ✅
+- B. The interactions between specific objects in one particular scenario
+- C. Workflows: the flow in which a process or tasks are executed ✅
 - D. The components of a system and their dependencies
 
 **Answer:** C
@@ -5727,10 +5728,10 @@ int findRate(int input) {
 
 **Question:** In a burger shop workflow, three workers prepare the drinks, burgers and desserts at the same time, and the customer collects the food only when all three are ready. How is this modelled in an activity diagram?
 
-- A. As alternate paths, of which exactly one is taken
-- B. As three separate activity diagrams
-- C. As a loop repeated three times
-- D. As parallel paths, all of which must complete before the flow continues ✅
+- A. As alternate paths, of which exactly one is taken on each order
+- B. As three separate activity diagrams, one per worker
+- C. As a loop that is repeated three times, once per item
+- D. As parallel paths that must all finish before the flow goes on ✅
 
 **Answer:** D
 
@@ -5759,10 +5760,10 @@ int findRate(int input) {
 
 **Question:** What can models be used for before coding starts, according to the course?
 
-- A. Only to document decisions already made
-- B. To analyze and design the software, e.g. checking whether a class structure can produce the desired behavior ✅
-- C. To replace the need for requirements
-- D. To measure code quality
+- A. Only to document decisions that have already been made in code
+- B. To check a design, e.g. whether its classes give the needed behavior ✅
+- C. To replace the need for gathering requirements from the users later
+- D. To measure code quality before any code exists
 
 **Answer:** B
 
@@ -5774,10 +5775,10 @@ int findRate(int input) {
 
 **Question:** A designer draws sequence diagrams of a player issuing `newgame` and `clear x y` to a `TextUi`, then of what `TextUi` needs from `Logic`. What is the main thing this technique produces?
 
-- A. The final code of `Logic`
-- B. A list of test cases
-- C. The operations each class's API needs, such as `Logic#clearCellAt(x, y)` ✅
-- D. The multiplicities of associations
+- A. The final code of `Logic`, generated from the diagram
+- B. A list of test cases for the `TextUi` class
+- C. The operations each class's API needs, e.g. `clearCellAt` ✅
+- D. The multiplicities of associations between the classes
 
 **Answer:** C
 
@@ -5790,11 +5791,11 @@ int findRate(int input) {
 **Question:** What does the course say about the level of detail of UML diagrams used while designing components?
 
 - A. Every design must be captured in complete, formal UML diagrams
-- B. Sequence diagrams must be drawn for every method
-- C. Diagrams should be drawn only after the code is finished
-- D. Rough sketches are fine; draw sequence diagrams when unsure which operations are needed or to verify the class structure ✅
+- B. Sequence diagrams should be drawn for each method, as they can expose bugs
+- C. Rough sketches suffice; draw sequence diagrams only where they help ✅
+- D. Diagrams should be drawn after the code is finished, to document it
 
-**Answer:** D
+**Answer:** C
 
 **Explanation:** It is not necessary to draw elaborate diagrams capturing all details of the design.
 
@@ -5821,12 +5822,12 @@ int findRate(int input) {
 
 **Question:** Which is the better name for the component that persists data, and why?
 
-- A. `Storage`, because it stays accurate even if the implementation later changes to a database ✅
-- B. `JsonFileHandler`, because it says exactly how data is stored
-- C. `Data`, because it is shortest
-- D. `FileSystem`, because it names the technology
+- A. `JsonFileHandler`, because it says exactly how the data is stored
+- B. `Data`, because it is the shortest name that still fits
+- C. `Storage`, as it stays accurate if the data moves to a database ✅
+- D. `FileSystem`, because it names the technology being used
 
-**Answer:** A
+**Answer:** C
 
 **Explanation:** A name based on responsibility survives implementation changes; a name based on the current implementation becomes inaccurate.
 
@@ -5836,12 +5837,12 @@ int findRate(int input) {
 
 **Question:** A draft architecture diagram shows thirty boxes. What does the course say this indicates?
 
-- A. The system is well modularised
-- B. It has slipped to a lower level of abstraction than an architecture diagram should have ✅
-- C. The diagram needs more arrows
-- D. It should be redrawn as a sequence diagram
+- A. The system is well modularised and ready to be implemented
+- B. The diagram needs more arrows to show the dependencies
+- C. It has slipped below the abstraction level of an architecture diagram ✅
+- D. It should be redrawn as a sequence diagram of the components
 
-**Answer:** B
+**Answer:** C
 
 **Explanation:** An architecture diagram should show only what is architecturally relevant, which is usually a handful of components.
 
@@ -5851,10 +5852,10 @@ int findRate(int input) {
 
 **Question:** The components in AB3's architecture diagram are called `UI`, `Logic`, `Model`, `Storage`, `Main` and `Commons`, although storage is implemented with JSON files. Which guideline does this naming follow?
 
-- A. Use familiar symbols
-- B. Avoid double-headed arrows
-- C. Name each component by its responsibility, not its current implementation ✅
-- D. Show every class in the diagram
+- A. Use familiar symbols and explain them in a legend
+- B. Avoid double-headed arrows between related components
+- C. Name components by responsibility, not implementation ✅
+- D. Show every class of the system inside its component
 
 **Answer:** C
 
@@ -5868,10 +5869,10 @@ int findRate(int input) {
 
 **Question:** What does the separation of concerns (SoC) principle say?
 
-- A. Each developer should work on a separate file
-- B. Separate testing from development
-- C. Keep data and behavior in separate classes
-- D. Separate the code into distinct sections such that each section addresses a separate concern ✅
+- A. Each developer should work on a separate file to avoid conflicts
+- B. Separate testing from development by using a separate team
+- C. Keep data and behavior in separate classes, as in a database
+- D. Split the code into sections that each address a separate concern ✅
 
 **Answer:** D
 
@@ -5883,10 +5884,10 @@ int findRate(int input) {
 
 **Question:** A `TextUi` class both parses user commands and displays output to the user. Which principle does it violate, and why?
 
-- A. SRP, because it has more than one reason to change — a change in UI formatting or a change in command syntax ✅
-- B. LSP, because it has no subclasses
-- C. OCP, because it cannot be extended
-- D. DIP, because it depends on low-level classes
+- A. SRP: UI formatting and command syntax both force it to change ✅
+- B. LSP: it has no subclasses that could substitute for it
+- C. OCP: it cannot be extended without changing its code
+- D. DIP: it depends directly on low-level classes such as `Scanner`
 
 **Answer:** A
 
@@ -5898,10 +5899,10 @@ int findRate(int input) {
 
 **Question:** `Staff#adjustMySalary(int percent)` is specified to work for all positive percentages. `Academic`, a subclass, overrides it to accept only values from 1 to 100. What is the issue?
 
-- A. None; subclasses may narrow what they accept
-- B. It violates LSP: the subclass is more restrictive than the behavior specified by the superclass ✅
-- C. It violates OCP: the superclass was modified
-- D. It violates ISP: the method is unused
+- A. None; subclasses may narrow what their overridden methods accept
+- B. It violates LSP: the subclass is more restrictive than specified ✅
+- C. It violates OCP, because the superclass method was modified
+- D. It violates ISP, because the method is unused by some clients
 
 **Answer:** B
 
@@ -5915,8 +5916,8 @@ int findRate(int input) {
 
 - A. A module should be open for modification but closed for extension
 - B. A module should stay open to modification for as long as possible
-- C. It should be possible to change a module's behavior by extending it, without modifying its code ✅
-- D. A module should be closed once it has been tested
+- C. A module's behavior can be extended without modifying its code ✅
+- D. A module can be closed once it has been fully tested
 
 **Answer:** C
 
@@ -5960,8 +5961,8 @@ int findRate(int input) {
 
 - A. Interface segregation principle ✅
 - B. Liskov substitution principle
-- C. Open-closed principle
-- D. YAGNI
+- C. Dependency inversion principle
+- D. Single responsibility principle
 
 **Answer:** A
 
@@ -6018,10 +6019,10 @@ int findRate(int input) {
 
 **Question:** The same discount calculation is implemented in two places, using two different algorithms that give the same results. Does this violate the DRY principle?
 
-- A. No, because the code is not copy-pasted
-- B. No, because the results are the same
-- C. Yes, but only if both are in the same class
-- D. Yes, because one piece of knowledge has two representations ✅
+- A. No, because the code is not copy-pasted from one place
+- B. No, because both give the same results for the same input
+- C. Yes, but only if both versions are in the same class
+- D. Yes, as one piece of knowledge has two representations ✅
 
 **Answer:** D
 
@@ -6033,10 +6034,10 @@ int findRate(int input) {
 
 **Question:** A project is running late and the manager proposes adding three developers. What does Brooks' law predict, and why?
 
-- A. The project will become even later, because the added communication and learning overhead outweighs the extra manpower ✅
-- B. The project will finish on time, because effort is spread
-- C. Nothing changes
-- D. Quality will improve but the schedule will not
+- A. It will be later still, as new people need training and coordination ✅
+- B. The project will finish on time, because the effort is spread out
+- C. Nothing changes, as new developers start at full speed
+- D. Quality will improve, but the schedule will stay the same
 
 **Answer:** A
 
@@ -6049,9 +6050,9 @@ int findRate(int input) {
 **Question:** Suppose a new `RemarkCommand extends Command` is added to AB3. `LogicManager#execute`, which calls `command.execute(model)`, needs no change, but a new case must be added to the `switch` in `AddressBookParser#parseCommand`. What does this say about the open-closed principle in AB3?
 
 - A. Both classes are closed for modification with respect to new commands
-- B. `LogicManager` is open for extension and closed for modification with respect to new commands; `AddressBookParser` is not ✅
-- C. Neither class follows OCP in this respect
-- D. OCP does not apply to commands
+- B. `LogicManager` follows OCP for new commands; `AddressBookParser` does not ✅
+- C. Neither class follows OCP here, since both depend on `Command`
+- D. OCP does not apply to commands, only to the model classes
 
 **Answer:** B
 
@@ -6064,9 +6065,9 @@ int findRate(int input) {
 **Question:** AB3's `LogicManager` declares `private final Model model;` and `private final Storage storage;`, both interfaces, and `ModelManager` and `StorageManager` implement those interfaces. Which principle does this arrangement illustrate?
 
 - A. Law of Demeter
-- B. YAGNI
-- C. Dependency inversion: the high-level module and the implementations both depend on abstractions ✅
-- D. Brooks' law
+- B. Liskov substitution principle
+- C. Dependency inversion principle ✅
+- D. Single responsibility principle
 
 **Answer:** C
 
@@ -6078,10 +6079,10 @@ int findRate(int input) {
 
 **Question:** AB3's `ReadOnlyAddressBook` interface declares only `getPersonList()`, and `Storage#saveAddressBook` takes a `ReadOnlyAddressBook` rather than an `AddressBook`. Which principle does this best illustrate?
 
-- A. YAGNI
-- B. Liskov substitution
-- C. Single responsibility of `AddressBook`
-- D. Interface segregation: the client is not forced to depend on the mutating methods it does not use ✅
+- A. Liskov substitution principle
+- B. Single responsibility of `AddressBook`
+- C. Dependency inversion principle
+- D. Interface segregation principle ✅
 
 **Answer:** D
 
@@ -6093,10 +6094,10 @@ int findRate(int input) {
 
 **Question:** In AB3, `AddCommandParser` only turns the user's argument string into an `AddCommand`, and `AddCommand#execute` only carries out the addition on the model. A change in command syntax affects the first class; a change in what adding means affects the second. Which principles does this split reflect?
 
-- A. Separation of concerns and the single responsibility principle ✅
+- A. Separation of concerns and single responsibility ✅
 - B. Brooks' law and YAGNI
-- C. Liskov substitution and interface segregation
-- D. Law of Demeter only
+- C. Liskov substitution and interface segregation principles
+- D. The Law of Demeter and dependency inversion
 
 **Answer:** A
 
@@ -6110,10 +6111,10 @@ int findRate(int input) {
 
 **Question:** "The sequential model and the waterfall model are the two most basic process models." Is this correct?
 
-- A. Yes
-- B. No: they are the same model; the two basic ones are the sequential (waterfall) model and the iterative model ✅
-- C. No: the two basic ones are Scrum and XP
-- D. No: the waterfall model is a kind of iterative model
+- A. Yes, they differ in whether stages can overlap
+- B. No: they are the same model, contrasted with the iterative model ✅
+- C. No: the two basic ones are Scrum and Extreme Programming (XP)
+- D. No: the waterfall model is a kind of iterative model with one cycle
 
 **Answer:** B
 
@@ -6127,10 +6128,10 @@ int findRate(int input) {
 
 - A. A sequential project is organized by activities ✅
 - B. An iterative project is organized into bounded cycles ✅
-- C. The iterative model can be breadth-first or depth-first ✅
+- C. The iterative model is breadth-first, while sequential is depth-first
 - D. The iterative model is always the better choice
 
-**Answer:** A, B, C
+**Answer:** A, B
 
 **Explanation:** Neither model is definitively better; the iterative model typically adapts better to changing requirements, while the sequential model can work well for well-understood problems.
 
@@ -6140,9 +6141,9 @@ int findRate(int input) {
 
 **Question:** Which model carries the higher risk of having nothing to deliver at a fixed deadline, and why?
 
-- A. Iterative, because the plan keeps changing
-- B. Both equally
-- C. Sequential, because there is no intermediate working version to fall back on ✅
+- A. Iterative, because the plan keeps changing every iteration
+- B. Both equally, since deadlines are set by effort, not process
+- C. Sequential, as it has no working version to fall back on ✅
 - D. Neither, since deadlines are independent of the process
 
 **Answer:** C
@@ -6155,10 +6156,10 @@ int findRate(int input) {
 
 **Question:** Besides progress, what should an iteration ideally produce?
 
-- A. A complete requirements document
-- B. A signed-off design
-- C. A new team structure
-- D. New knowledge — decided in advance by stating what would show the iteration succeeded and what decision the answer will drive ✅
+- A. A complete requirements document for the next release
+- B. A signed-off design that later iterations must follow
+- C. A new team structure, chosen from the previous results
+- D. New knowledge, from a question set before it starts ✅
 
 **Answer:** D
 
@@ -6170,12 +6171,12 @@ int findRate(int input) {
 
 **Question:** Which statement about the time after software reaches its users matches the course?
 
-- A. Deployment, operation and maintenance are lifecycle activities, and what happens then feeds back into development ✅
-- B. Only defect fixing counts as a lifecycle activity
-- C. The SDLC is over; later changes are a separate project
-- D. Process models all name and divide these activities in the same way
+- A. Only defect fixing counts as a lifecycle activity after release
+- B. They are part of the lifecycle and feed back into development ✅
+- C. The SDLC is over; later changes form a separate project
+- D. Process models all name and divide these activities the same way
 
-**Answer:** A
+**Answer:** B
 
 **Explanation:** Defect reports, actual usage and requests for new capability become inputs to later work. Process models differ in how they partition and name these activities.
 
@@ -6189,12 +6190,12 @@ int findRate(int input) {
 
 - A. Individuals and interactions (over processes and tools) ✅
 - B. Working software (over comprehensive documentation) ✅
-- C. Customer collaboration (over contract negotiation) ✅
+- C. Contract negotiation (over customer collaboration)
 - D. Following a plan (over responding to change)
 
-**Answer:** A, B, C
+**Answer:** A, B
 
-**Explanation:** The manifesto values responding to change over following a plan. The items on the right still have value; the items on the left are valued more.
+**Explanation:** The manifesto values individuals and interactions, working software, customer collaboration and responding to change over processes and tools, comprehensive documentation, contract negotiation and following a plan. The latter still have value; the former are valued more.
 
 ### W9.7-02 · MRQ
 
@@ -6204,10 +6205,10 @@ int findRate(int input) {
 
 - A. Requirements are prioritized by user need ✅
 - B. Planning and design stay light and keep evolving ✅
-- C. XP and Scrum are two well-known agile processes ✅
+- C. They require detailed upfront documentation before any coding
 - D. They suit every project, including fixed-price contracts with a signed-off scope
 
-**Answer:** A, B, C
+**Answer:** A, B
 
 **Explanation:** Agile approaches depend on conditions such as a customer who can give continuous feedback and the ability to ship changes cheaply; without these they are not a good fit.
 
@@ -6233,13 +6234,13 @@ int findRate(int input) {
 **Question:** Which statements about Scrum Sprints are correct? (Select all that apply.)
 
 - A. A Sprint is a short, time-boxed iteration of one month or less ✅
-- B. Every Sprint in a project has the same length ✅
+- B. Sprint length changes each time to fit the planned work
 - C. Each Sprint aims to create a potentially deliverable Increment ✅
 - D. A Sprint is extended when the planned work is not finished
 
-**Answer:** A, B, C
+**Answer:** A, C
 
-**Explanation:** The Sprint must end on time; incomplete work returns to the Product Backlog. The next Sprint begins immediately after the previous one.
+**Explanation:** Sprints are time-boxed and keep the same length. The Sprint must end on time, and incomplete work returns to the Product Backlog; the next Sprint begins immediately after the previous one.
 
 ### W9.7-05 · MCQ
 
@@ -6262,10 +6263,10 @@ int findRate(int input) {
 
 **Question:** Midway through a Sprint, the team learns that one planned item is harder than expected. What does Scrum allow?
 
-- A. Changing the Sprint Goal to match what can be finished
-- B. Extending the Sprint by a week
-- C. Nothing; the plan is frozen
-- D. Updating the Sprint Backlog and renegotiating scope with the Product Owner, as long as the Sprint Goal survives ✅
+- A. Changing the Sprint Goal to match what can actually be finished
+- B. Extending the Sprint by a week so that the item can be completed
+- C. Nothing; the Sprint Backlog is frozen once the Sprint starts
+- D. Renegotiating scope with the Product Owner, keeping the Sprint Goal ✅
 
 **Answer:** D
 
@@ -6277,10 +6278,10 @@ int findRate(int input) {
 
 **Question:** A Sprint ends with two distinct meetings. Which pairing is correct?
 
-- A. Sprint Review — team and stakeholders inspect the Increment; Sprint Retrospective — the team inspects how it worked and chooses improvements ✅
-- B. Sprint Review — the team inspects how it worked; Sprint Retrospective — stakeholders inspect the Increment
-- C. Both inspect the Increment
-- D. Both are optional
+- A. Review — stakeholders inspect the Increment; Retrospective — the team inspects its way of working ✅
+- B. Review — the team inspects its way of working; Retrospective — stakeholders inspect the Increment
+- C. Both inspect the Increment, first with the team and then with stakeholders
+- D. Both are optional, and the team may skip either if time is short
 
 **Answer:** A
 
@@ -6293,9 +6294,9 @@ int findRate(int input) {
 **Question:** What is the Daily Scrum for?
 
 - A. Solving the technical problems team members have run into
-- B. Developers synchronizing their plans and surfacing what is blocking them; it is not a problem-solving meeting ✅
-- C. Reporting progress to the Product Owner
-- D. Reviewing the Increment with stakeholders
+- B. Syncing plans and surfacing blockers, not solving problems ✅
+- C. Reporting progress to the Product Owner, task by task
+- D. Reviewing the Increment with stakeholders, every day
 
 **Answer:** B
 
@@ -6323,9 +6324,9 @@ int findRate(int input) {
 
 **Question:** What makes Extreme Programming 'extreme'?
 
-- A. It uses unusual practices that no other process uses
-- B. It has no planning at all
-- C. Not the practices it uses but how often it uses them — pushing good practices to happen continuously ✅
+- A. It uses unusual practices that other processes usually avoid
+- B. It has no planning at all, only coding
+- C. How often it uses good practices: continuously ✅
 - D. It requires programmers to work extreme hours
 
 **Answer:** C
@@ -6340,13 +6341,13 @@ int findRate(int input) {
 
 - A. It was developed by the Three Amigos, the creators of UML ✅
 - B. It has four phases: inception, elaboration, construction and transition ✅
-- C. It is a customizable framework rather than a single fixed process ✅
-- D. It requires the use of UML
+- C. It is one fixed process that must be followed without changes
+- D. It requires the use of UML diagrams in its documents
 - E. A UP project can be phased and iterative at the same time ✅
 
-**Answer:** A, B, C, E
+**Answer:** A, B, E
 
-**Explanation:** Phases and iterations are different things: a phase says where the project is in its overall arc, while an iteration is one pass of work through several workflows. UP does not require UML.
+**Explanation:** UP is a customizable framework, not a single fixed process, and it does not require UML. Phases and iterations are different things: a phase says where the project is in its overall arc, while an iteration is one pass of work through several workflows.
 
 ### W9.7-12 · MCQ
 
@@ -6385,7 +6386,7 @@ int findRate(int input) {
 
 **Question:** Which project leans most clearly towards a largely sequential approach?
 
-- A. Braking software for a car, with regulation-prescribed requirements and stage-by-stage evidence required ✅
+- A. Car braking software with prescribed requirements and staged evidence ✅
 - B. A prototype of a game for a hackathon
 - C. A new feature for a social media app, where it is unknown which version users will prefer
 - D. An internal tool whose users sit next to the developers
@@ -6400,10 +6401,10 @@ int findRate(int input) {
 
 **Question:** What is CMMI?
 
-- A. An agile process similar to Scrum
-- B. A framework for assessing and improving an organization's process, defining five maturity levels ✅
-- C. A UML diagram type
-- D. A tool for continuous integration
+- A. An agile process similar to Scrum, with five-week sprints
+- B. A framework for assessing and improving process maturity ✅
+- C. A UML diagram type for showing process workflows
+- D. A tool for continuous integration from Carnegie Mellon
 
 **Answer:** B
 
@@ -6433,8 +6434,8 @@ int findRate(int input) {
 **Question:** Documentation that explains how a system is designed, implemented and tested, so that others can evolve the code, is for which audience?
 
 - A. Developer-as-user
-- B. Customer
-- C. End user
+- B. Customer or sponsor
+- C. End user of the product
 - D. Developer-as-maintainer ✅
 
 **Answer:** D
@@ -6448,13 +6449,13 @@ int findRate(int input) {
 **Question:** Which pairings of documentation type and orientation are correct? (Select all that apply.)
 
 - A. Tutorials — learning-oriented ✅
-- B. How-to guides — goal-oriented ✅
-- C. Explanation — understanding-oriented ✅
+- B. How-to guides — understanding-oriented
+- C. Explanation — goal-oriented
 - D. Reference — information-oriented ✅
 
-**Answer:** A, B, C, D
+**Answer:** A, D
 
-**Explanation:** These four have different purposes and need different approaches: a lesson, a series of steps, background and context, and an accurate and complete description.
+**Explanation:** Tutorials are learning-oriented, how-to guides goal-oriented, explanation understanding-oriented and reference information-oriented: a lesson, a series of steps, background and context, and an accurate and complete description.
 
 ### W9.8-03 · MCQ
 
@@ -6462,10 +6463,10 @@ int findRate(int input) {
 
 **Question:** Why is software documentation best kept in a text format such as Markdown?
 
-- A. For ease of version tracking, and a writer-friendly format lets non-programmers edit it ✅
-- B. Text files load faster in browsers
-- C. Binary formats cannot hold diagrams
-- D. Text formats need no tools
+- A. It is easy to track in version control and easy for writers to edit ✅
+- B. Text files load faster in browsers than other formats
+- C. Binary formats cannot hold diagrams or tables, so text is required
+- D. Text formats need no tools, so anyone can read them anywhere
 
 **Answer:** A
 
@@ -6479,13 +6480,13 @@ int findRate(int input) {
 
 - A. Using plenty of diagrams ✅
 - B. Using plenty of examples ✅
-- C. Using simple and direct explanations ✅
+- C. Repeating key points in every section so none is missed
 - D. Removing statements that add no value ✅
 - E. Having a separate section for each type of diagram
 
-**Answer:** A, B, C, D
+**Answer:** A, B, D
 
-**Explanation:** Accuracy and comprehensiveness are not enough. Diagrams should appear where they explain something; separate sections per artifact type signal a misunderstanding of the documentation's purpose.
+**Explanation:** Accuracy and comprehensiveness are not enough. Diagrams should appear where they explain something; separate sections per artifact type signal a misunderstanding of the documentation's purpose, and repetition adds no value.
 
 ### W9.8-05 · MCQ
 
@@ -6493,10 +6494,10 @@ int findRate(int input) {
 
 **Question:** Why is a top-down, breadth-first explanation recommended for project documents?
 
-- A. It is shorter than a bottom-up one
-- B. Readers can follow the path that interests them down to the component they want to study in depth ✅
-- C. It forces readers to read the entire document
-- D. It avoids the need for diagrams
+- A. It is shorter than a bottom-up one, so it can be read faster
+- B. Readers can go down only the paths that interest them ✅
+- C. It forces readers to read the entire document in order
+- D. It avoids the need for diagrams in the document
 
 **Answer:** B
 
@@ -6538,10 +6539,10 @@ int findRate(int input) {
 
 **Question:** The AB3 Developer Guide describes parsing using placeholder names such as `XYZCommandParser` and `XYZCommand` instead of writing a separate description for `AddCommandParser`, `DeleteCommandParser` and so on. Which guideline does this apply?
 
-- A. Use plenty of examples
-- B. Describe top-down
-- C. Keep documentation in a text format
-- D. Describe the similarities in one place rather than duplicating text for each similar item ✅
+- A. Use plenty of examples, one per command
+- B. Describe the design top-down, breadth-first
+- C. Keep documentation in a text format such as Markdown
+- D. Describe similarities once instead of repeating them ✅
 
 **Answer:** D
 
@@ -6559,12 +6560,12 @@ int findRate(int input) {
 
 **Question:** Which description fits the concept of a software design pattern best?
 
-- A. An elegant reusable solution to a commonly recurring problem within a given context in software design ✅
-- B. An architectural style for the whole system
-- C. A design that appears repeatedly in a code base
-- D. A good design technique invented by the Gang of Four
+- A. An architectural style applied to the whole system at once
+- B. A design that appears repeatedly in one particular code base
+- C. An elegant, reusable solution to a recurring problem in a given context ✅
+- D. A good design technique invented by the Gang of Four, and only by them
 
-**Answer:** A
+**Answer:** C
 
 **Explanation:** Design patterns are refined solutions to recurring design problems; the term was popularised by the book by the "Gang of Four", but the concept is not limited to techniques they proposed.
 
@@ -6607,10 +6608,10 @@ int findRate(int input) {
 
 - A. A `private` constructor ✅
 - B. A `private` class-level variable holding the single instance ✅
-- C. A `public` class-level method such as `getInstance()` that returns the single instance ✅
+- C. A `public` instance variable that other classes check before creating one
 - D. A `public` constructor that throws an exception on the second call
 
-**Answer:** A, B, C
+**Answer:** A, B
 
 **Explanation:** The constructor is private so others cannot instantiate the class at will; the instance is kept in a private static variable and reached through a public static method, which creates it on first use.
 
@@ -6620,14 +6621,14 @@ int findRate(int input) {
 
 **Question:** Which are drawbacks of the Singleton pattern noted by the course? (Select all that apply.)
 
-- A. The singleton object acts like a global variable, increasing coupling across the code base ✅
+- A. The singleton object acts like a global variable, increasing coupling ✅
 - B. In testing, it is difficult to replace singleton objects with stubs ✅
-- C. In testing, singleton objects carry data from one test to another ✅
+- C. It makes the code run noticeably slower on every access
 - D. It is difficult to apply and needs a lot of extra code
 
-**Answer:** A, B, C
+**Answer:** A, B
 
-**Explanation:** Singleton is easy to apply and effective, but it has significant cons. The course suggests using it only when multiple instances could be created by mistake and that would have real negative consequences.
+**Explanation:** Singleton is easy to apply and effective, but it has significant cons: global-variable-like coupling, objects that are hard to replace with stubs, and data carried from one test to another. Speed is not among them. The course suggests using it only when multiple instances could be created by mistake and that would have real negative consequences.
 
 ### W10.1-06 · MCQ
 
@@ -6650,10 +6651,10 @@ int findRate(int input) {
 
 **Question:** What is the essential element of the Command pattern?
 
-- A. Each command is implemented as a static method
-- B. Commands that can be created only once
-- C. A single class with a large `switch` over command names
-- D. A general Command type whose objects can be passed around, stored and executed without knowing the specific type of command ✅
+- A. Each command is implemented as a static method of one utility class
+- B. Commands that can be created only once and are then reused
+- C. A single class with a large `switch` over all the command names
+- D. A general Command type, executed without knowing the concrete command ✅
 
 **Answer:** D
 
@@ -6681,7 +6682,7 @@ int findRate(int input) {
 **Question:** A library holds many copies of each book title. Copies share the title, author and ISBN but each has its own barcode and purchase date. What does the Abstraction Occurrence pattern prescribe?
 
 - A. One `Book` class holding all the fields, with the shared data repeated in every object
-- B. Two classes, such as `BookTitle` for the shared information and `BookCopy` for the unique information ✅
+- B. Two classes: `BookTitle` for shared data, `BookCopy` for per-copy data ✅
 - C. A separate subclass for each book title, with the shared data hard-coded
 - D. A singleton `Library` that stores all data in maps
 
@@ -6710,10 +6711,10 @@ int findRate(int input) {
 
 **Question:** In AB3, `AddressBookParser` creates an `AddCommand`, `DeleteCommand` or other command object and returns it typed as `Command`; `LogicManager` then calls `command.execute(model)`. Which design pattern is this, and what is `LogicManager`'s role in it?
 
-- A. Facade; the facade class
-- B. Singleton; the single instance
-- C. Command; the invoker that executes commands without knowing their concrete type ✅
-- D. Abstraction Occurrence; the abstraction
+- A. Facade; the class through which the UI reaches Logic
+- B. Singleton; the only instance that may run commands
+- C. Command; the invoker that runs commands of any type ✅
+- D. Abstraction Occurrence; the abstraction of each command
 
 **Answer:** C
 
@@ -6728,7 +6729,7 @@ int findRate(int input) {
 - A. Singleton
 - B. Abstraction Occurrence
 - C. Command
-- D. Facade: access to the component goes through one class without exposing its internals ✅
+- D. Facade ✅
 
 **Answer:** D
 
@@ -6740,10 +6741,10 @@ int findRate(int input) {
 
 **Question:** AB3 needs only one `Model` and one `Logic` object. `MainApp#init` creates them once and passes them on through constructors, e.g. `new LogicManager(model, storage)`, rather than making them Singletons with `getInstance()`. Which Singleton drawback does this avoid?
 
-- A. Singletons act like global variables and are hard to replace with stubs in tests ✅
-- B. Singletons cannot have instance methods
-- C. Singletons cannot implement interfaces
-- D. Singletons need more memory
+- A. They act like global variables and are hard to replace with stubs ✅
+- B. Singletons cannot have instance methods, only static ones
+- C. Singletons are unable to implement interfaces such as `Model`
+- D. Singletons need more memory than objects passed around
 
 **Answer:** A
 
@@ -6757,10 +6758,10 @@ int findRate(int input) {
 
 **Question:** Under which assumption does a defensive programmer write code?
 
-- A. Callers always respect preconditions
+- A. Callers can be trusted to respect every precondition
 - B. "If you leave room for things to go wrong, they will go wrong" ✅
-- C. Performance matters more than correctness
-- D. Errors should be handled only at the user interface
+- C. Performance matters more than correctness in most code
+- D. Errors should be handled at the user interface, not deeper down
 
 **Answer:** B
 
@@ -6772,10 +6773,10 @@ int findRate(int input) {
 
 **Question:** `getConfig()` currently returns the object's internal `config` field directly. Why would a defensive programmer return `config.copy()` instead?
 
-- A. Copies are faster to access
-- B. Because Java cannot return fields directly
-- C. So that a caller who modifies the returned object cannot affect the internal `config` ✅
-- D. To reduce memory use
+- A. Copies are faster to access than the original field in the heap
+- B. Java cannot return a private field directly to callers
+- C. So callers that change the returned object cannot affect the field ✅
+- D. To reduce memory use by sharing one copy among callers
 
 **Answer:** C
 
@@ -6790,10 +6791,10 @@ int findRate(int input) {
 void setGuarantor(Guarantor g) { guarantor = g; }
 ```
 
-- A. Yes, because the field can only be set through a method
+- A. Yes, because the field can be set only through this method
 - B. Yes, because the multiplicity is shown in the class diagram
-- C. No, because setters are never allowed
-- D. No, because `setGuarantor(null)` would leave an Account with no Guarantor ✅
+- C. No, because setters are not allowed for compulsory associations
+- D. No: `setGuarantor(null)` would leave an Account with no Guarantor ✅
 
 **Answer:** D
 
@@ -6805,10 +6806,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** `james.setGirlfriend(jean)` is called, and later `jean.setBoyfriend(yong)`, with simple setters that set only their own field. What problem results?
 
-- A. A referential integrity violation: James's girlfriend is Jean, but Jean's boyfriend is not James ✅
-- B. A compile error
-- C. A multiplicity violation in `Man`
-- D. Nothing; the two links are independent
+- A. Referential integrity is violated: Jean's boyfriend is not James ✅
+- B. A compile error, since `Woman` has no `setGirlfriend` method
+- C. A multiplicity violation in `Man`, which allows only one link
+- D. The two links are independent, so no problem results
 
 **Answer:** A
 
@@ -6835,10 +6836,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** How does the design-by-contract (DbC) approach differ from the defensive approach in its treatment of preconditions?
 
-- A. DbC checks preconditions inside the operation and throws exceptions
-- B. DbC assumes the caller is responsible for meeting preconditions; if they are not met, the operation's behavior is unspecified ✅
-- C. DbC has no preconditions
-- D. DbC requires every method to be static
+- A. DbC checks preconditions inside the operation and throws exceptions if unmet
+- B. DbC makes the caller responsible; unmet preconditions mean unspecified behavior ✅
+- C. DbC has no preconditions, only postconditions and invariants
+- D. DbC requires each method to be static so it can be verified
 
 **Answer:** B
 
@@ -6853,11 +6854,11 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 - A. It is not natively supported by Java and C++ ✅
 - B. In Java, assertions can be used to confirm preconditions ✅
 - C. It is an alternative to OOP
-- D. Eiffel supports it natively ✅
+- D. It can be used only in languages with built-in support
 
-**Answer:** A, B, D
+**Answer:** A, B
 
-**Explanation:** DbC is an approach to specifying interfaces and can be used within an OOP solution. Languages without built-in support can use assertions.
+**Explanation:** DbC is an approach to specifying interfaces and can be used within an OOP solution. Eiffel supports it natively; languages without built-in support, such as Java and C++, can use assertions.
 
 ### W10.2-08 · MCQ · AB3
 
@@ -6865,10 +6866,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** AB3's `Person` constructor starts with `requireAllNonNull(name, phone, email, address, tags)`, the fields are `private final`, and there are no setters. How does this relate to enforcing associations defensively?
 
-- A. It leaves the `Person`–`Name` association optional
-- B. It is design by contract, since nothing is checked
-- C. It enforces compulsory, immutable associations: the links must exist at construction and cannot be changed afterwards ✅
-- D. It enforces referential integrity of a bidirectional link
+- A. It leaves the `Person`–`Name` association optional for callers
+- B. It is design by contract, since the caller is trusted with nulls
+- C. It enforces compulsory links that cannot change after construction ✅
+- D. It enforces referential integrity of a bidirectional link to `Tag`
 
 **Answer:** C
 
@@ -6881,9 +6882,9 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 **Question:** AB3's `ArgumentMultimap#getAllValues` returns `new ArrayList<>(argMultimap.get(prefix))` rather than the internal list itself. What is this?
 
 - A. A singleton accessor
-- B. A stub
+- B. A stub for tests
 - C. An equivalence partition
-- D. A defensive copy, so that changes to the returned list do not affect the internal data ✅
+- D. A defensive copy ✅
 
 **Answer:** D
 
@@ -6895,7 +6896,7 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** The Javadoc of AB3's `Model#deletePerson` says "The person must exist in the address book", and `DeleteCommand#execute` takes the person from the model's displayed list before calling it. In design-by-contract terms, what is the Javadoc sentence?
 
-- A. A precondition that the caller is responsible for meeting ✅
+- A. A precondition the caller must ensure ✅
 - B. A postcondition guaranteed by `deletePerson`
 - C. A class invariant of `DeleteCommand`
 - D. An exception specification
@@ -6912,10 +6913,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** Why is exhaustive testing not practical, except for trivial SUTs?
 
-- A. Because test cases cannot be automated
-- B. Because it often requires a massive or infinite number of test cases ✅
-- C. Because it finds too many bugs
-- D. Because specifications are always incomplete
+- A. Test cases for it cannot be automated by current tools
+- B. It often needs a massive or infinite number of test cases ✅
+- C. It finds too many bugs for the team to fix in time
+- D. Specifications are often too incomplete to derive all tests
 
 **Answer:** B
 
@@ -6943,9 +6944,9 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 **Question:** What should each new test case do for testing to be effective and efficient?
 
 - A. Repeat an existing test with slightly different data
-- B. Use inputs chosen at random
-- C. Cover as many lines of code as possible
-- D. Target a potential fault that is not already targeted by existing test cases ✅
+- B. Use inputs chosen at random from the whole input space
+- C. Cover as many lines of code as possible in a single test
+- D. Target a potential fault no existing test case targets ✅
 
 **Answer:** D
 
@@ -6972,14 +6973,14 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** Which pairings are correct? (Select all that apply.)
 
-- A. Black-box — test cases designed exclusively from the SUT's specified external behavior ✅
-- B. White-box (glass-box) — test cases designed from what is known about the implementation ✅
-- C. Gray-box — test case design uses some important information about the implementation ✅
+- A. Black-box — test cases designed from the SUT's specified external behavior ✅
+- B. White-box — test cases designed from knowledge of the implementation ✅
+- C. Gray-box — test cases chosen at random, without any specification
 - D. Black-box — also known as structured or implementation-based
 
-**Answer:** A, B, C
+**Answer:** A, B
 
-**Explanation:** Black-box is also called specification-based or responsibility-based; white-box is also called glass-box, structured or implementation-based.
+**Explanation:** Black-box is also called specification-based or responsibility-based; white-box is also called glass-box, structured or implementation-based. Gray-box design uses some important information about the implementation.
 
 ### W10.3-06 · MCQ
 
@@ -7002,10 +7003,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** How can use cases be used in testing?
 
-- A. Only for unit testing individual methods
-- B. Only to decide the order of integration
-- C. For system and acceptance testing, e.g. the MSS as one test case and each variation due to extensions as another ✅
-- D. They cannot, since they contain no code
+- A. For unit testing individual methods, one test per step
+- B. To decide the order of integration, one component per use case
+- C. For system and acceptance tests: the MSS and each extension as test cases ✅
+- D. They cannot, since they contain no code or input data
 
 **Answer:** C
 
@@ -7018,9 +7019,9 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 **Question:** The class comment of AB3's `DeleteCommandParserTest` explains that inputs "1" and "1 abc" take the same path through the `DeleteCommand` code, so only one of them is tested there. Which test design approach does this reasoning reflect?
 
 - A. Black-box, because it relies only on the user guide
-- B. Acceptance testing
+- B. Acceptance testing, done by users against the requirements
 - C. Exploratory, because tests are devised on the fly
-- D. White-box, because test cases are chosen from knowledge of the implementation ✅
+- D. White-box, as cases are chosen from knowledge of the code ✅
 
 **Answer:** D
 
@@ -7034,9 +7035,9 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** On what observation is equivalence partitioning based?
 
-- A. Most SUTs process all possible inputs in a small number of distinct ways ✅
-- B. Bugs are evenly spread over all inputs
-- C. Every input is processed by the SUT in a unique way
+- A. Most SUTs process inputs in a small number of distinct ways ✅
+- B. Bugs are evenly spread over all the possible inputs of a SUT
+- C. Every input is processed by the SUT in its own unique way
 - D. Inputs near the middle of a range are the most likely to fail
 
 **Answer:** A
@@ -7049,10 +7050,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** By dividing possible inputs into equivalence partitions, a tester can do which of the following? (Select all that apply.)
 
-- A. Avoid testing too many inputs from one partition, which improves efficiency ✅
+- A. Avoid testing too many inputs from one partition, improving efficiency ✅
 - B. Ensure all partitions are tested, which improves effectiveness ✅
-- C. Prove that the SUT has no bugs
-- D. Avoid reading the specification
+- C. Prove that the SUT has no bugs once every partition passes
+- D. Skip the specification, since partitions come from the code alone
 
 **Answer:** A, B
 
@@ -7064,10 +7065,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** `isValidMonth(int m)` returns true if `m` is in the range 1 to 12. Which set of equivalence partitions is reasonable?
 
-- A. [1..6], [7..12]
+- A. [MIN_INT..6], [7..MAX_INT]
 - B. [MIN_INT..0], [1..12], [13..MAX_INT] ✅
 - C. [1], [2], [3], … , [12]
-- D. [even numbers], [odd numbers]
+- D. [negative], [even numbers], [odd numbers]
 
 **Answer:** B
 
@@ -7079,10 +7080,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** `isValidName(String s)` returns true if `s` is not null and not longer than 50 characters. You can afford only three of these four test inputs: a 50-character string, a 51-character string, a 40-character string, and `null`. Which one is the best to drop?
 
-- A. `null`
-- B. The 51-character string
-- C. Either the 50-character or the 40-character string, since both are in the same partition ✅
-- D. None; all four are in different partitions
+- A. `null`, since a null name is unlikely to be passed in
+- B. The 51-character string, since it is invalid anyway
+- C. The 50- or the 40-character one, as both are in the same partition ✅
+- D. None; all four are in different partitions, so all are needed
 
 **Answer:** C
 
@@ -7095,9 +7096,9 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 **Question:** Which statement about equivalence partitions is correct?
 
 - A. A partition must be a continuous range of values
-- B. Partitions can be found only by reading the code
-- C. Each input value is always its own partition
-- D. A partition need not consist of adjacent values, e.g. prime and non-prime numbers for `isPrime` ✅
+- B. Partitions are found by reading the code rather than the spec
+- C. Each input value is its own partition, as in an enum
+- D. A partition need not be contiguous, e.g. primes for `isPrime` ✅
 
 **Answer:** D
 
@@ -7124,10 +7125,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** In AB3's `StringUtilTest`, the test for `isNonZeroUnsignedInteger` is organised under comments such as `// EP: empty strings`, `// EP: not a number`, `// EP: zero` and `// EP: signed numbers`, with one or two inputs under each. What is the tester doing?
 
-- A. Choosing a few representative inputs from each equivalence partition ✅
-- B. Exhaustive testing of all strings
-- C. Measuring path coverage
-- D. Exploratory testing
+- A. Picking a few inputs from each equivalence partition ✅
+- B. Exhaustive testing of all possible strings, in a loop
+- C. Measuring path coverage of `isNonZeroUnsignedInteger`
+- D. Exploratory testing, guided by intuition
 
 **Answer:** A
 
@@ -7142,9 +7143,9 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 **Question:** On what observation is boundary value analysis (BVA) based?
 
 - A. Bugs are usually found in the middle of an equivalence partition
-- B. Bugs often result from incorrect handling of the boundaries of equivalence partitions ✅
-- C. Boundaries are the only inputs users ever enter
-- D. Every partition has exactly two boundaries
+- B. Bugs often come from mishandling the boundaries of partitions ✅
+- C. Boundaries are the inputs that users enter most often
+- D. Each partition has exactly two boundaries to be tested
 
 **Answer:** B
 
@@ -7156,12 +7157,12 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** "BVA recommends testing only the values that lie on the boundary of an equivalence partition." Is this correct?
 
-- A. Yes
-- B. No: BVA recommends avoiding boundary values
-- C. No: test both boundary and non-boundary values, giving priority to boundary values ✅
-- D. No: BVA applies only to strings
+- A. Yes: values inside a partition behave alike, so they need no tests
+- B. No: BVA recommends avoiding boundary values, which are rarely wrong
+- C. No: BVA applies only to strings, not to numbers
+- D. No: test non-boundary values too, but give boundaries priority ✅
 
-**Answer:** C
+**Answer:** D
 
 **Explanation:** BVA merely suggests that values on and around a boundary are more likely to cause errors. You should still test non-boundary values.
 
@@ -7171,9 +7172,9 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** For the partition [1..12] of valid months, which set of test values does the course's example use?
 
-- A. 1, 6, 12
+- A. 1, 4, 6, 9, 12
 - B. 0, 1, 2, 11, 12, 13 ✅
-- C. -1, 0, 13, 14
+- C. -1, 0, 6, 13, 14
 - D. 1 and 12 only
 
 **Answer:** B
@@ -7186,10 +7187,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** For the partition "any non-null String", where length is what matters, which inputs are the boundary values?
 
-- A. A string of average length
+- A. A string of average length, such as a typical name
 - B. There are no boundary values for strings
-- C. Strings containing digits
-- D. The empty string and a string of the maximum possible length ✅
+- C. Strings containing digits or spaces
+- D. The empty string and a longest-possible string ✅
 
 **Answer:** D
 
@@ -7201,12 +7202,12 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** AB3's `Phone` accepts numbers that are at least 3 digits long. `PhoneTest#isValidPhone` checks that "91" is invalid and that "911" is valid. Why are these two inputs well chosen?
 
-- A. They sit on either side of the boundary between the invalid and valid partitions, where bugs are most likely ✅
-- B. They are the most common phone numbers
-- C. They cover every equivalence partition
-- D. They are the only inputs the regular expression can reject or accept
+- A. They are the most common phone numbers that users enter
+- B. They cover every equivalence partition of phone numbers
+- C. They straddle the invalid–valid boundary, where bugs are likely ✅
+- D. They are short, so the regular expression can check them quickly
 
-**Answer:** A
+**Answer:** C
 
 **Explanation:** BVA suggests picking values at and next to partition boundaries; a 2-digit and a 3-digit number probe the minimum-length boundary directly.
 
@@ -7222,10 +7223,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** What does the MVC pattern do?
 
-- A. It ensures a class has only one instance
-- B. It decouples data, presentation and control logic by separating them into Model, View and Controller components ✅
+- A. It ensures a class has only one instance, shared by all components
+- B. It separates data, presentation and control logic to reduce coupling ✅
 - C. It lets one object notify others through a shared interface
-- D. It hides a component's internals behind one class
+- D. It hides a component's internals behind a single class, and routes calls
 
 **Answer:** B
 
@@ -7239,10 +7240,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 - A. Model
 - B. View
-- C. Controller ✅
-- D. Observer
+- C. Event dispatcher
+- D. Controller ✅
 
-**Answer:** C
+**Answer:** D
 
 **Explanation:** The Model maintains the application state and operations on it; the View presents information and UI elements; the Controller interprets input and invokes operations on the model or updates to the view. The UI is typically the View plus the Controller.
 
@@ -7252,10 +7253,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** `StudentListUi` and `StudentStatsUi` must refresh whenever `StudentList` changes, but `StudentList` should not depend on these UI classes. Which pattern fits, and what is its solution?
 
-- A. Facade — route all access through one class
-- B. Singleton — keep one instance of `StudentList`
-- C. Command — wrap each change in an object
-- D. Observer — force the communication through an interface known to both parties ✅
+- A. Facade — route all access to `StudentList` through one class
+- B. Singleton — keep one instance of `StudentList` for both UIs
+- C. Command — wrap each change to the list in an object
+- D. Observer — make both depend on an interface known to both ✅
 
 **Answer:** D
 
@@ -7269,10 +7270,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 - A. The Observable keeps a list of Observers and offers an operation to add one ✅
 - B. `notifyObservers()` calls `update()` on every Observer in the list ✅
-- C. Polymorphism lets each concrete observer respond to `update()` in its own way ✅
+- C. Each Observer polls the Observable at fixed intervals to detect changes
 - D. The Observable must know the concrete class of each observer
 
-**Answer:** A, B, C
+**Answer:** A, B
 
 **Explanation:** The Observable is unaware of the exact nature of its observers; it deals with them only through the Observer interface, and any number can subscribe.
 
@@ -7314,12 +7315,12 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 - A. They provide a high-level vocabulary for talking about design ✅
 - B. Knowing more patterns is a way to become more 'experienced' ✅
-- C. Patterns should not be overused, since they bring overhead such as more classes or levels of abstraction ✅
+- C. Using more patterns always makes a design better, whatever the overhead
 - D. A pattern should be applied wherever it can be made to fit
 
-**Answer:** A, B, C
+**Answer:** A, B
 
-**Explanation:** Before applying a pattern, check that it gives a substantial improvement and that the trade-offs are acceptable; a pattern can be overkill.
+**Explanation:** Patterns bring overhead such as more classes or levels of abstraction, so they should not be overused. Before applying one, check that it gives a substantial improvement and that the trade-offs are acceptable; a pattern can be overkill.
 
 ### W11.1-08 · MCQ
 
@@ -7327,10 +7328,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** Which statement about design patterns in a real design is correct?
 
-- A. Only one pattern should be used per system
-- B. They are usually embedded in a larger design and sometimes applied in combination with other patterns ✅
-- C. Patterns replace the need for an architecture
-- D. Each pattern must be implemented in its own package
+- A. Only one pattern should be used per system, to keep it simple
+- B. They are usually part of a larger design, sometimes combined with others ✅
+- C. Patterns usually replace the need for an architecture
+- D. Each pattern should be implemented in its own package
 
 **Answer:** B
 
@@ -7342,10 +7343,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** Compared with design patterns, design principles are…
 
-- A. more specific, with narrower applicability
-- B. identical in scope
-- C. more general, with wider applicability and greater overlap among them ✅
-- D. always expressed as formal rules
+- A. more specific, with narrower applicability and less overlap
+- B. identical in scope, differing just in their names
+- C. more general, with wider applicability and more overlap ✅
+- D. always expressed as formal rules that can be checked
 
 **Answer:** C
 
@@ -7391,8 +7392,8 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 - A. Because styles are interchangeable names for the same structure
 - B. Because different styles describe different aspects of a system ✅
-- C. Because each component must use a different style
-- D. Because styles apply only to diagrams, not to the system
+- C. Because each component has to use a different style
+- D. Because styles apply to diagrams rather than to the system
 
 **Answer:** B
 
@@ -7405,11 +7406,11 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 **Question:** Which statements about the layered style are correct? (Select all that apply.)
 
 - A. Dependencies all point downward: higher layers use lower ones ✅
-- B. In strict (closed) layering, a layer may use only the layer immediately below it ✅
+- B. In strict layering, a layer may also use layers above it when needed
 - C. In relaxed layering, a layer may use any lower layer ✅
 - D. Layering requires the layers to be deployed on different machines
 
-**Answer:** A, B, C
+**Answer:** A, C
 
 **Explanation:** Layering does not require distribution and does not imply it. In both strict and relaxed layering, dependencies never point back up.
 
@@ -7419,9 +7420,9 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** What is the difference between a layer and a tier?
 
-- A. They are synonyms
-- B. A layer is a physical machine; a tier is a package
-- C. A layer is a logical division inside the software; a tier is a part that is deployed separately ✅
+- A. They are synonyms for the same logical division
+- B. A layer is a physical machine; a tier is a package of classes
+- C. A layer is a logical division; a tier is deployed separately ✅
 - D. A tier is a kind of layer that contains the user interface
 
 **Answer:** C
@@ -7465,9 +7466,9 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 **Question:** What characterises the event-driven style?
 
 - A. Work is triggered by events rather than by direct calls ✅
-- B. All components run on separate servers
-- C. Each component calls the next in a fixed sequence
-- D. Data flows through a series of filters
+- B. All components run on separate servers in the cloud
+- C. Each component calls the next in a fixed, predefined sequence
+- D. Data flows through a series of filters connected by pipes
 
 **Answer:** A
 
@@ -7479,10 +7480,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** What is the main trade-off of event-driven architecture?
 
-- A. Higher coupling in exchange for better performance
+- A. Higher coupling in exchange for better run-time performance
 - B. Reduced coupling at the cost of reduced traceability ✅
-- C. Simpler deployment at the cost of security
-- D. Fewer components at the cost of more code
+- C. Simpler deployment at the cost of weaker security
+- D. Fewer components at the cost of more code in each
 
 **Answer:** B
 
@@ -7494,10 +7495,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** In a distributed event-driven system using publish-subscribe, how does an event reach its consumers?
 
-- A. The emitter calls each consumer directly
-- B. Consumers poll the emitter's database
-- C. The emitter publishes the event to a message broker, which delivers it to the subscribers ✅
-- D. The event is written to a shared file
+- A. The emitter calls each consumer directly, in a fixed order
+- B. Consumers poll the emitter's database, which stores all events
+- C. It is published to a message broker, which delivers it to subscribers ✅
+- D. The event is written to a shared file that consumers read
 
 **Answer:** C
 
@@ -7509,10 +7510,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** On which aspect does the client-server style focus?
 
-- A. How code inside a program is organized
-- B. How the system is packaged
-- C. What triggers work
-- D. Which parts request capabilities and which parts provide them ✅
+- A. How code inside a program is organized into layers
+- B. How the system is packaged and deployed
+- C. What triggers work in the system, such as events
+- D. Who requests capabilities and who provides them ✅
 
 **Answer:** D
 
@@ -7526,12 +7527,12 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 - A. Requests take far longer, and less predictably ✅
 - B. Failures can be partial ✅
-- C. Versions must stay compatible ✅
-- D. Security becomes prominent ✅
+- C. Methods can no longer return values
+- D. Code must be written in a different language
 
-**Answer:** A, B, C, D
+**Answer:** A, B
 
-**Explanation:** A timeout does not reveal whether the server failed before or after doing the work, a new server may receive requests from an old client, and the server must decide who may read or change shared data.
+**Explanation:** A network boundary adds latency, partial failure, version compatibility and security concerns: a timeout does not reveal whether the server failed before or after doing the work, a new server may receive requests from an old client, and the server must decide who may read or change shared data. Remote calls still return results, and both sides may use the same language.
 
 ### W11.2-11 · MCQ
 
@@ -7539,10 +7540,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** What defines the microservice style?
 
-- A. One product is built as a collection of independently deployable services, each focused on a capability ✅
-- B. All services share a single database
-- C. Each service is at most a few hundred lines of code
-- D. Each service runs without any server
+- A. Independently deployable services, each focused on one capability ✅
+- B. All services share a single database, which keeps their data consistent
+- C. Each service is at most a few hundred lines of code long
+- D. Each service runs without any server, billed per call
 
 **Answer:** A
 
@@ -7555,11 +7556,11 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 **Question:** Which rows of a comparison between a modular monolith and microservices are correct? (Select all that apply.)
 
 - A. Deployment: one unit released together vs many units each released on its own ✅
-- B. Communication: mostly calls within one process vs requests or messages across a network ✅
+- B. Communication: requests across a network vs calls within one process
 - C. Best fit: one team releasing one product vs several teams needing independent releases ✅
 - D. Testing and debugging: harder in the monolith, simpler with microservices
 
-**Answer:** A, B, C
+**Answer:** A, C
 
 **Explanation:** Microservices trade operational simplicity for team and deployment independence. With a monolith you build and inspect one thing; with microservices you must start and coordinate many.
 
@@ -7569,12 +7570,12 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** Which statement about containers and serverless computing is correct?
 
-- A. Both are architectural styles required for microservices
-- B. A container packages a program with the runtime, libraries and configuration it needs; serverless lets you deploy code without managing the servers that run it ✅
-- C. A container is a function billed per execution
-- D. Serverless means the code runs on the user's machine
+- A. Both are architectural styles that microservices are required to use
+- B. A container is a function that is billed per execution by the provider
+- C. Serverless means the code runs on the user's own machine, not a server
+- D. Containers bundle a program with what it needs; serverless hides the servers ✅
 
-**Answer:** B
+**Answer:** D
 
 **Explanation:** Both are deployment approaches, not architectural styles, and neither is required for microservices. Docker is a well-known container tool; AWS Lambda is a well-known serverless service.
 
@@ -7614,10 +7615,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** In AB3, `UI` depends on `Logic` and on `Model`, and `Logic` depends on `Model` and `Storage`; neither `Model` nor `Storage` depends on `UI` or `Logic`. If these are seen as layers with UI at the top, which kind of layering is it?
 
-- A. Relaxed layering, because a higher layer may use more than just the layer immediately below it ✅
+- A. Relaxed layering, as a higher layer may skip the layer below it ✅
 - B. Strict (closed) layering, because each layer uses only the one immediately below
 - C. Not layering at all, because there are more than three components
-- D. Tiered, because each component is deployed separately
+- D. Tiered, because each component may be deployed separately
 
 **Answer:** A
 
@@ -7664,7 +7665,7 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 - A. 8
 - B. 9
 - C. 18 ✅
-- D. 3
+- D. 12
 
 **Answer:** C
 
@@ -7692,13 +7693,13 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 **Question:** Which statements about the all pairs strategy are correct? (Select all that apply.)
 
 - A. For any given pair of inputs, all combinations between them are tested ✅
-- B. It rests on the observation that a bug is rarely the result of more than two interacting factors ✅
-- C. It yields fewer test cases than all combinations and more than at least once ✅
+- B. It rests on the observation that bugs rarely involve more than two interacting factors ✅
+- C. It yields more test cases than all combinations, to be safe
 - D. It tests every combination of all inputs
 
-**Answer:** A, B, C
+**Answer:** A, B
 
-**Explanation:** All pairs is a middle ground between all combinations and at least once.
+**Explanation:** All pairs is a middle ground between all combinations and at least once: it yields fewer test cases than all combinations and more than at least once.
 
 ### W11.3-05 · MCQ
 
@@ -7707,11 +7708,11 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 **Question:** What does the random strategy do?
 
 - A. Generates random input values without regard to partitions
-- B. Picks one random value per input
-- C. Runs the test cases in random order
-- D. Generates test cases using one of the other strategies and then picks a subset randomly ✅
+- B. Picks a random subset of the cases another strategy generates ✅
+- C. Picks one random value per input and tests it on its own
+- D. Runs the existing test cases in a random order each time
 
-**Answer:** D
+**Answer:** B
 
 **Explanation:** It is used when the set produced by another strategy is too big to run in full.
 
@@ -7721,12 +7722,12 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** `printLabel(fruitName, unitPrice)` prints a square label for "Cherry". The only test case that uses "Cherry" pairs it with the invalid price 0 and expects an error. What is the problem?
 
-- A. It cannot confirm that square labels are printed, because "Cherry" never appears in a positive test case ✅
-- B. The test case has too few inputs
-- C. None; "Cherry" has been tested
-- D. "Cherry" should be tested only with invalid prices
+- A. The test case has too few inputs to be a combination test
+- B. There is no problem; "Cherry" has already been tested
+- C. "Cherry" never appears in a positive test, so its label is unchecked ✅
+- D. "Cherry" should be tested with invalid prices only
 
-**Answer:** A
+**Answer:** C
 
 **Explanation:** The heuristic is that each valid input must appear at least once in a positive test case. A case with Cherry and a valid price is needed.
 
@@ -7736,10 +7737,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** A test case calls `printLabel("Dog", -1)`, where both arguments are invalid, and the SUT reports "invalid fruit". Why is this test case weak?
 
-- A. It has too many inputs
-- B. It cannot confirm that each invalid input is handled correctly, since the SUT may stop at the first one it detects ✅
-- C. Negative numbers cannot be tested
-- D. It should expect two error messages
+- A. It has too many inputs for a single test case
+- B. The SUT may stop at the first invalid input it finds ✅
+- C. Negative numbers cannot be tested, as prices may not be negative
+- D. It should expect two error messages, one for each input
 
 **Answer:** B
 
@@ -7751,10 +7752,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** "By applying the combination heuristics, we can determine the precise number of test cases required." Is this correct?
 
-- A. Yes
-- B. Yes, but only for boolean inputs
-- C. No; the heuristics are speculative and cannot give a precise number ✅
-- D. No; they always give the all-combinations count
+- A. Yes, as the heuristics fix exactly which test cases to write
+- B. Yes, but only when all the inputs are boolean values
+- C. No; the heuristics are speculative and give no precise number ✅
+- D. No; they give the same count as all combinations would
 
 **Answer:** C
 
@@ -7766,10 +7767,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** In `calculateGrade(participation, projectGrade, isAbsent, examScore)`, an absent student can only have an exam score of 0. How should this dependency be reflected in the test cases?
 
-- A. Ignore it; inputs are always independent
-- B. Remove `isAbsent` from all test cases
-- C. Test `isAbsent` true with every exam score
-- D. Add a case with `isAbsent` true and a non-zero score expecting an error, and keep `isAbsent` false in the cases that test other exam scores ✅
+- A. Ignore it, since inputs are independent of each other in tests
+- B. Remove `isAbsent` from all test cases to avoid the dependency
+- C. Test `isAbsent` true with every exam score, expecting a pass
+- D. Treat `isAbsent` true with a non-zero score as one invalid case ✅
 
 **Answer:** D
 
@@ -7798,10 +7799,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** What is software quality assurance (QA)?
 
-- A. Another name for testing
-- B. The process of ensuring that the software being built has the required levels of quality ✅
-- C. The final phase of a project, after coding
-- D. A tool that measures code coverage
+- A. Another name for testing, done by a separate QA team
+- B. Ensuring the software has the required levels of quality ✅
+- C. The final phase of a project, carried out after coding
+- D. A tool that measures the code coverage of the test suite
 
 **Answer:** B
 
@@ -7830,12 +7831,12 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 - A. Both must be done, since requirements can be wrong too ✅
 - B. Developer testing is more about verification ✅
-- C. Acceptance testing is more about validation ✅
+- C. Acceptance testing is mostly about verification
 - D. It is very important to classify every QA activity as one or the other
 
-**Answer:** A, B, C
+**Answer:** A, B
 
-**Explanation:** Which category an activity falls into is not that important; what matters is that both are done. A system crash is more likely a verification failure.
+**Explanation:** Developer testing is more about verification and acceptance testing more about validation, but which category an activity falls into is not that important; what matters is that both are done. A system crash is more likely a verification failure.
 
 ### W11.4-04 · MRQ
 
@@ -7861,7 +7862,7 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 - A. It is validation, because it checks that the requirements are right
 - B. It is formal verification, because it proves the absence of errors
 - C. It replaces the need for code reviews
-- D. It combines testing with static analysis, and is mainly verification ✅
+- D. It combines testing with static analysis; mostly verification ✅
 
 **Answer:** D
 
@@ -7875,10 +7876,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** What does 'secure by design' mean?
 
-- A. Security is part of software engineering throughout, not a specialist activity added after the software is finished ✅
-- B. Security features are sold as a separate product
-- C. Security experts review the software after it is finished
-- D. The design is kept secret
+- A. Security is built in throughout, not added once the software is done ✅
+- B. Security features are designed separately and sold as an add-on product
+- C. Security experts review the software once it is finished
+- D. The design is kept secret so attackers cannot study it
 
 **Answer:** A
 
@@ -7890,10 +7891,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** What is the security mindset?
 
-- A. The belief that every user is malicious
-- B. Questioning assumptions and considering how a feature could be deliberately misused ✅
-- C. Keeping all information secret
-- D. Adding as many security features as possible
+- A. The belief that every user is malicious and could attack
+- B. Questioning assumptions and asking how a feature could be misused ✅
+- C. Keeping all information secret from all users
+- D. Adding as many security features as possible to each screen
 
 **Answer:** B
 
@@ -7922,13 +7923,13 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 - A. Threat — a possible way an asset could be harmed ✅
 - B. Vulnerability — a weakness that allows a threat to be realized ✅
-- C. Attack — an attempt to exploit a vulnerability ✅
+- C. Attack — a weakness in the code that has not been fixed
 - D. Risk — an asset that is worth protecting
 - E. Control — something that reduces the likelihood or impact of a threat ✅
 
-**Answer:** A, B, C, E
+**Answer:** A, B, E
 
-**Explanation:** An asset is something worth protecting. Risk is the likelihood of a threat combined with the seriousness of its impact.
+**Explanation:** An attack is an attempt to exploit a vulnerability. An asset is something worth protecting, and risk is the likelihood of a threat combined with the seriousness of its impact.
 
 ### W11.5-05 · MCQ
 
@@ -7936,10 +7937,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** A signed-in attendee sends a request to download the attendee list of an event they do not organize. Which check should stop this?
 
-- A. Authentication, because the identity is unknown
-- B. Input validation of the event name
-- C. Encryption of the list
-- D. Authorization, because the identity is known but may not perform this action on this resource ✅
+- A. Authentication, because the user's identity may be unknown
+- B. Input validation of the event name in the request
+- C. Encryption of the list, so it may be sent safely
+- D. Authorization: the identity is known but may not do this ✅
 
 **Answer:** D
 
@@ -7951,10 +7952,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** Which statement about privacy and security is correct?
 
-- A. Privacy also asks whether collecting, using, retaining or sharing personal information is appropriate in the first place ✅
-- B. Privacy is a part of availability
-- C. They are the same thing
-- D. Strong access control justifies collecting any data
+- A. Privacy also asks whether collecting the data is appropriate at all ✅
+- B. Privacy is a part of availability, one of the three security goals
+- C. They are the same thing, described from different viewpoints
+- D. Strong access control justifies collecting any personal data
 
 **Answer:** A
 
@@ -7966,10 +7967,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** Which statement about the limits of security matches the course?
 
-- A. A system is secure once it passes a security scan
-- B. Perfect security is not achievable; secure engineering is risk management, and security also has costs ✅
-- C. Security should be maximised regardless of cost
-- D. Only web applications need security
+- A. A system is secure once it passes an automated security scan
+- B. Perfect security is unachievable; it is risk management with costs ✅
+- C. Security should be maximised, regardless of the cost to users or speed
+- D. Only web applications need security, as they face the internet
 
 **Answer:** B
 
@@ -7996,14 +7997,14 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** Which statements about threat modeling are correct? (Select all that apply.)
 
-- A. It is a structured way to ask what needs protection, what could go wrong and what should be done about it ✅
-- B. It starts with what matters — assets and stakeholders — not with a list of attacks ✅
-- C. A trust boundary is a place where data or control passes between parts with different levels of trust ✅
-- D. Its value lies mainly in using the correct diagram format
+- A. It is a structured way to ask what needs protection and what could go wrong ✅
+- B. It starts from a list of known attacks, not from assets
+- C. A trust boundary is where data passes between parts with different trust ✅
+- D. Its value lies mainly in using the correct diagram format for the system
 
-**Answer:** A, B, C
+**Answer:** A, C
 
-**Explanation:** The value comes from the questions, not the format. Trust should be earned at each boundary rather than inherited from where data was first seen.
+**Explanation:** The value comes from the questions, not the format, and it starts with what matters — assets and stakeholders — rather than a list of attacks. Trust should be earned at each boundary rather than inherited from where data was first seen.
 
 ### W11.5-10 · MCQ
 
@@ -8011,10 +8012,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** How should a team decide where to spend its security effort?
 
-- A. On the most technically interesting attacks
-- B. Equally on every conceivable threat
-- C. Only on threats that have already occurred
-- D. Where plausible threats could cause serious harm, rating likelihood and impact by a rule agreed in advance ✅
+- A. On the attacks that are most technically interesting to the team
+- B. Equally on every conceivable threat, however unlikely it may be
+- C. On threats that have already occurred elsewhere in the industry
+- D. Where plausible threats could do serious harm, by an agreed rating rule ✅
 
 **Answer:** D
 
@@ -8026,14 +8027,14 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** Which statement about responding to an identified risk is correct?
 
-- A. A risk can be reduced with a control, removed by dropping the feature or data, or accepted — acceptance being legitimate only when recorded with a reason, an owner and a date to reconsider ✅
-- B. Every risk must get a control
-- C. Accepted risks need not be recorded
-- D. A control is proven effective once it is implemented
+- A. Every risk must get a control before the software is released
+- B. Accepting a risk is legitimate only if recorded with an owner and reason ✅
+- C. Accepted risks need not be recorded, as nothing is being done
+- D. A control is proven effective as soon as it is implemented
 
-**Answer:** A
+**Answer:** B
 
-**Explanation:** Not every risk gets a control. And a control is only a claim until it has been reviewed or tested.
+**Explanation:** A risk can be reduced with a control, removed by dropping the feature or data, or accepted — and acceptance is legitimate only when recorded with a reason, an owner and a date to reconsider. Not every risk gets a control, and a control is only a claim until it has been reviewed or tested.
 
 ### W11.5-12 · MRQ
 
@@ -8042,13 +8043,13 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 **Question:** Which pairings of principle and meaning are correct? (Select all that apply.)
 
 - A. Least privilege — give each user, component and process only the permissions it needs for its current job ✅
-- B. Deny by default — access is refused unless a rule explicitly permits it ✅
+- B. Deny by default — access is granted unless a rule explicitly forbids it
 - C. Defense in depth — protect an important asset with several independent controls ✅
 - D. Minimizing the attack surface — add more interfaces so attacks are spread out
 
-**Answer:** A, B, C
+**Answer:** A, C
 
-**Explanation:** Minimizing the attack surface means reducing the features, interfaces, data, permissions and dependencies available to be attacked.
+**Explanation:** Deny by default refuses access unless a rule explicitly permits it. Minimizing the attack surface means reducing the features, interfaces, data, permissions and dependencies available to be attacked.
 
 ### W11.5-13 · MCQ
 
@@ -8073,7 +8074,7 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 - A. Write it in-house so attackers do not know the design
 - B. Store passwords with a fast hash such as SHA-256
-- C. Prefer established mechanisms that many people have already reviewed and attacked ✅
+- C. Prefer established mechanisms that many have already reviewed ✅
 - D. Keep passwords in reversible encryption so they can be recovered
 
 **Answer:** C
@@ -8101,10 +8102,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** A web form checks in the browser that a quantity is positive. Is that enough to protect server-side data?
 
-- A. Yes, because invalid values cannot be submitted
-- B. Yes, if the check is written in JavaScript
-- C. No; validation should happen only in the database
-- D. No; validation that protects server-side assets must also occur on the trusted side of the boundary ✅
+- A. Yes, because invalid values cannot be submitted through the form
+- B. Yes, as long as the check is written in JavaScript
+- C. No; validation should happen only inside the database
+- D. No; it must also be checked on the trusted (server) side ✅
 
 **Answer:** D
 
@@ -8116,10 +8117,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** Which practice does the course recommend to prevent untrusted input from being executed as part of a database command?
 
-- A. Using parameterized queries rather than concatenating untrusted strings into commands ✅
-- B. Limiting inputs to 20 characters
-- C. Removing the word "DROP" from inputs
-- D. Encoding the output as HTML
+- A. Using parameterized queries instead of string concatenation ✅
+- B. Limiting all inputs to at most 20 characters
+- C. Removing dangerous words such as "DROP" and "DELETE" from inputs
+- D. Encoding the output as HTML before it reaches the database
 
 **Answer:** A
 
@@ -8131,10 +8132,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** A request includes the field `isAdmin = true`, set by the client. How should the server treat it?
 
-- A. As proof that the requester is an administrator
-- B. As a claim under the user's control; identity must come from an authentication mechanism the trusted side can verify ✅
-- C. As trustworthy if the request used HTTPS
-- D. As trustworthy once the user has signed in
+- A. As proof that the requester is an administrator, so no check is needed
+- B. As a user-controlled claim; identity must come from authentication ✅
+- C. As trustworthy if the request was sent over HTTPS
+- D. As trustworthy once the user has signed in successfully
 
 **Answer:** B
 
@@ -8147,14 +8148,14 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 **Question:** Which practices does the course recommend? (Select all that apply.)
 
 - A. Keep secrets out of source code and version control ✅
-- B. Keep a secret in a store built for the purpose and let the deployment supply it ✅
-- C. Commit the ecosystem's lock file, which records the exact resolved versions ✅
+- B. Keep secrets in a configuration file committed with the code
+- C. Leave the lock file out of version control so versions stay current
 - D. Check resolved dependency versions against published advisories using a maintained scanner ✅
 - E. Treat a clean scan as proof that the software is secure
 
-**Answer:** A, B, C, D
+**Answer:** A, D
 
-**Explanation:** Reused code runs with the permissions of your software and so becomes part of its security. A clean scan does not prove security; verification needs both tools and human reasoning.
+**Explanation:** Secrets belong in a store built for the purpose and are supplied by the deployment, not committed with the code. The ecosystem's lock file, which records the exact resolved versions, should be committed. Reused code runs with the permissions of your software and so becomes part of its security. A clean scan does not prove security; verification needs both tools and human reasoning.
 
 ### W11.5-20 · MCQ
 
@@ -8162,10 +8163,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** Why should security work accompany every stage of development?
 
-- A. Because security tools are slow
-- B. Because security requirements never change
-- C. Because a late safeguard cannot reliably repair an insecure assumption made earlier ✅
-- D. Because regulators require a security section in every document
+- A. Security tools are slow, so they need to run for weeks
+- B. Security requirements never change once they are written
+- C. A late safeguard cannot reliably fix an insecure early assumption ✅
+- D. Regulators require a security section in each document
 
 **Answer:** C
 
@@ -8192,14 +8193,14 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** Which statements about securing AI-assisted code are correct? (Select all that apply.)
 
-- A. Responsibility for AI-assisted code remains with the engineer and team that accept and deploy it ✅
-- B. Fluency, speed, compilation or generated tests are not evidence of security ✅
-- C. Instructions found in files, web pages or issue text that the tool reads should be treated as untrusted data ✅
+- A. Responsibility for AI-assisted code remains with the engineer and team that deploy it ✅
+- B. Code that passes its generated tests can be treated as secure
+- C. Instructions found in files or web pages the tool reads are untrusted data ✅
 - D. Code that is cheap to generate is also cheap to verify
 
-**Answer:** A, B, C
+**Answer:** A, C
 
-**Explanation:** AI-generated code must earn its place through understanding, review and verification, and the more a tool can act, the more least privilege and explicit approval matter.
+**Explanation:** AI-generated code must earn its place through understanding, review and verification; fluency, speed, compilation or generated tests are not evidence of security. The more a tool can act, the more least privilege and explicit approval matter.
 
 ### W11.5-23 · MCQ
 
@@ -8208,9 +8209,9 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 **Question:** After an AI assistant generates an endpoint, a developer asks the same assistant "Is this code secure?" and it answers yes. What is the weakness of this check?
 
 - A. None; the assistant wrote the code and knows it best
-- B. The assistant should have been asked twice
+- B. The assistant should have been asked twice, to be sure
 - C. The question should have been asked before generating the code
-- D. An AI assistant cannot establish that its own answer is complete or correct, so this is not an independent check ✅
+- D. The assistant cannot independently check its own answer ✅
 
 **Answer:** D
 
@@ -8222,14 +8223,14 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** In AB3, `ParserUtil#parseName` trims the user's text, checks it with `Name.isValidName` — a regular expression describing what an acceptable name looks like — and throws a `ParseException` otherwise. Which secure-coding practice does this correspond to?
 
-- A. Validation: checking that data is acceptable for its intended purpose as early as practical ✅
+- A. Input validation ✅
 - B. Parameterized queries
 - C. Output encoding
 - D. Least privilege
 
 **Answer:** A
 
-**Explanation:** The check sits at the point where user input enters the application, and it describes what is allowed rather than listing what is forbidden.
+**Explanation:** Validation checks that data is acceptable for its intended purpose as early as practical. The check sits at the point where user input enters the application, and it describes what is allowed rather than listing what is forbidden.
 
 ### W11.5-25 · MCQ · AB3
 
@@ -8237,10 +8238,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** When AB3 loads `addressbook.json`, `JsonAdaptedPerson#toModelType` checks each field again (for example `Name.isValidName(name)`) and throws `IllegalValueException` if a value is missing or invalid, even though the app normally writes that file itself. Which idea from threat modeling does this reflect?
 
-- A. Deny by default
-- B. A file is a trust boundary: trust should be earned at each boundary, not inherited from where the data was first seen ✅
-- C. Defense in depth through encryption
-- D. Minimizing the attack surface by removing features
+- A. Deny by default, applied to every field of the file
+- B. The file is a trust boundary, so trust must be re-earned there ✅
+- C. Defense in depth through encryption of the stored file
+- D. Minimizing the attack surface by removing features, so less can fail
 
 **Answer:** B
 
@@ -8254,10 +8255,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** What is the benefit of reusing tried-and-tested components?
 
-- A. It guarantees the system has no bugs
-- B. It removes the need for testing
-- C. It can enhance the robustness of a new system while reducing the manpower and time required ✅
-- D. It makes the system smaller
+- A. It guarantees the system has no bugs in the reused parts
+- B. It removes the need for testing the reused components
+- C. It can make a system more robust while saving time and effort ✅
+- D. It can make the system smaller and faster to download
 
 **Answer:** C
 
@@ -8271,13 +8272,13 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 - A. It may be overkill, increasing size or degrading performance ✅
 - B. It may not be mature or stable enough ✅
-- C. It may stop being maintained ✅
+- C. It always makes the system less secure than in-house code
 - D. Its licence may restrict how you can use or develop your software ✅
-- E. Malicious code can sneak in through compromised dependencies ✅
+- E. It forces the whole team to switch programming languages
 
-**Answer:** A, B, C, D, E
+**Answer:** A, B, D
 
-**Explanation:** A reused component may also have bugs, missing features or security vulnerabilities that matter to you but are not a priority for its maintainers.
+**Explanation:** Other risks are that the component may stop being maintained or that malicious code sneaks in through compromised dependencies, and it may have bugs, missing features or vulnerabilities that are not a priority for its maintainers. Reuse is not automatically less secure than in-house code, and it does not force a change of language.
 
 ### W11.6-03 · MRQ
 
@@ -8285,14 +8286,14 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** Which statements about APIs are correct? (Select all that apply.)
 
-- A. An API specifies the interface through which other programs can interact with a software component ✅
+- A. An API specifies the interface through which other programs interact with a component ✅
 - B. It is a contract between the component and its clients ✅
-- C. Defining component APIs early lets a team develop components in parallel ✅
+- C. An API is the component's source code, shared with its clients
 - D. Every method of a class, including private ones, is part of its API
 
-**Answer:** A, B, C
+**Answer:** A, B
 
-**Explanation:** Private methods are not part of a class's API. APIs can be code-level, like the `String` API, or web-based, like the GitHub API.
+**Explanation:** Private methods are not part of a class's API, and an API is an interface rather than the source code. Defining APIs early lets a team develop components in parallel. APIs can be code-level, like the `String` API, or web-based, like the GitHub API.
 
 ### W11.6-04 · MCQ
 
@@ -8300,9 +8301,9 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** In a precise API definition of an operation, what does a postcondition describe?
 
-- A. What must be true before the operation is called
-- B. What happens while the operation is running
-- C. The parameters of the operation
+- A. What must be true before the operation may be called
+- B. What happens step by step while the operation is running
+- C. The parameters and return type of the operation
 - D. The state of the system after the operation completes ✅
 
 **Answer:** D
@@ -8316,8 +8317,8 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 **Question:** Before reusing a library in a product, which check does the course mention besides confirming that its functionality fits?
 
 - A. That its licence allows your intended reuse ✅
-- B. That it is written in the same IDE
-- C. That it has more than a thousand users
+- B. That it is written in the same IDE as your project
+- C. That it has more than a thousand users on GitHub
 - D. That it contains no private methods
 
 **Answer:** A
@@ -8330,10 +8331,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** What is a software framework?
 
-- A. A collection of unrelated utility functions
-- B. A reusable implementation of software, or part of it, providing generic functionality that can be selectively customized to produce a specific application ✅
-- C. A document describing coding rules
-- D. A runtime environment for applications
+- A. A collection of unrelated utility functions that your code calls as needed
+- B. A reusable implementation offering generic functionality to customize ✅
+- C. A document describing the coding rules a team should follow
+- D. A runtime environment that applications are deployed onto
 
 **Answer:** B
 
@@ -8345,9 +8346,9 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** Which statement captures the key difference between a library and a framework?
 
-- A. A framework is always bigger than a library
+- A. A framework is always bigger than a library, by definition
 - B. A library can be customized, but a framework is used as is
-- C. Your code calls the library code, while the framework code calls your code ✅
+- C. Your code calls a library; a framework calls your code ✅
 - D. Libraries are for testing; frameworks are for GUIs
 
 **Answer:** C
@@ -8360,10 +8361,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** What is the defining characteristic of a platform?
 
-- A. It is bundled with many libraries
-- B. It is open source
+- A. It is bundled with many libraries and tools
+- B. It is open source and free to use
 - C. It follows the Hollywood principle
-- D. It provides a runtime environment for applications ✅
+- D. It provides a runtime environment for apps ✅
 
 **Answer:** D
 
@@ -8375,10 +8376,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** AB3's test classes, such as `NameTest`, contain methods annotated `@Test` that no AB3 code ever calls; JUnit finds and runs them. What does this show about JUnit?
 
-- A. It is a framework, using inversion of control: the framework calls your code ✅
-- B. It is a library, because AB3 calls it
-- C. It is a platform, because it provides the JVM
-- D. It is a design pattern
+- A. A framework: it calls your code (inversion of control) ✅
+- B. A library, because AB3 calls JUnit's assertion methods
+- C. A platform, because it provides the JVM that runs the tests
+- D. A design pattern for organizing test classes
 
 **Answer:** A
 
@@ -8390,10 +8391,10 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** AB3's `build.gradle` names the Jackson libraries in its `dependencies` block and Maven Central under `repositories`. Which step of using a library does this take care of?
 
-- A. Checking the library's licence
-- B. Making the library accessible to the project by configuring a dependency management tool ✅
-- C. Reading the library's documentation
-- D. Calling the library's API
+- A. Checking that the library's licence allows reuse
+- B. Making the library accessible through dependency management ✅
+- C. Reading the library's documentation to confirm it fits the need
+- D. Calling the library's API from the storage code
 
 **Answer:** B
 
@@ -8407,7 +8408,7 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 **Question:** What is cloud computing?
 
-- A. Running software only on the user's own machine
+- A. Running software only on the user's own machine, offline
 - B. A kind of peer-to-peer file sharing
 - C. The delivery of computing as a service over the network ✅
 - D. A programming language for servers
@@ -8424,12 +8425,12 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 
 - A. Infrastructure as a service (IaaS)
 - B. Platform as a service (PaaS)
-- C. None of these
+- C. Function as a service (FaaS)
 - D. Software as a service (SaaS) ✅
 
 **Answer:** D
 
-**Explanation:** SaaS lets applications be accessed over the network. IaaS delivers infrastructure such as virtual servers; PaaS provides a platform on which developers build applications.
+**Explanation:** SaaS lets applications be accessed over the network. IaaS delivers infrastructure such as virtual servers, PaaS provides a platform on which developers build applications, and FaaS runs individual functions on demand.
 
 ## [W11.8] Other UML Models : OPTIONAL
 
@@ -8440,9 +8441,9 @@ void setGuarantor(Guarantor g) { guarantor = g; }
 **Question:** Which UML diagram models state-dependent behavior over an object's full life cycle?
 
 - A. State machine diagram ✅
-- B. Deployment diagram
+- B. Communication diagram
 - C. Sequence diagram
-- D. Package diagram
+- D. Interaction overview diagram
 
 **Answer:** A
 

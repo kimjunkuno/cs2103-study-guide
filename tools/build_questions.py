@@ -7,12 +7,20 @@ page loads. It refuses to write anything if a single question is malformed.
 
     python3 tools/build_questions.py          # write site/questions-data.js
     python3 tools/build_questions.py --check  # fail if the data file is stale
+    python3 tools/build_questions.py --cues   # print the answer-cue rates
+
+Besides the format, the build checks that options give no test-taking cues
+(longest key, hedged or absolute wording, "all of the above", lopsided MRQ
+keys); see tools/question_cues.py for the rules and limits.
 """
 import json
 import re
 import sys
 from collections import Counter
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import question_cues  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 BANK = ROOT / 'QUESTION_BANK.md'
@@ -279,6 +287,9 @@ def build(text=None):
     text = BANK.read_text(encoding='utf-8') if text is None else text
     questions, stub_groups = parse(text)
     errors = _summary_errors(text, questions)
+    for q in questions:
+        errors.extend(f'{q["id"]}: answer cue: {problem}' for problem in question_cues.question_cues(q))
+    errors.extend(f'answer cue: {problem}' for problem in question_cues.bank_cues(questions))
     catalog = {topic['id']: topic for topic in json.loads(SOURCES.read_text(encoding='utf-8'))['topics']}
     ab3_files = set(AB3_FILES.read_text(encoding='utf-8').split('\n')) - {''}
     groups = {topic['group'] for topic in catalog.values()}
@@ -323,7 +334,22 @@ def _id_order(source):
     return int(week), int(number), rest[len(number):]
 
 
+def report_cues(text=None):
+    """Print the bank-wide cue rates and every question that breaks a cue rule."""
+    questions, _ = parse(BANK.read_text(encoding='utf-8') if text is None else text)
+    for name, value in question_cues.bank_metrics(questions).items():
+        print(f'{name:22} {value:.2f}')
+    for options, counts in sorted(question_cues.mrq_key_counts(questions).items()):
+        print(f'{options}-option MRQs by number of keys: {dict(sorted(counts.items()))}')
+    problems = [f'{q["id"]}: {p}' for q in questions for p in question_cues.question_cues(q)]
+    problems += question_cues.bank_cues(questions)
+    print('\n'.join(problems) if problems else 'No answer cues found.')
+    return 1 if problems else 0
+
+
 def main(argv):
+    if '--cues' in argv:
+        return report_cues()
     try:
         output = build()
     except BankError as error:

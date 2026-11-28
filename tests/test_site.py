@@ -278,6 +278,38 @@ class QuestionBankTests(unittest.TestCase):
   for text in [bad_answer,bad_mcq,bad_letter,bad_id]:
    self.assertNotEqual(text,good)
    with self.assertRaises(self.builder.BankError):self.builder.build(text)
+ def test_answer_cue_rules_catch_common_tricks(self):
+  cues=self.builder.question_cues
+  def q(kind,*options):
+   return {'type':kind,'options':[{'key':'ABCDE'[i],'text':t.rstrip('*'),'correct':t.endswith('*')} for i,t in enumerate(options)]}
+  def found(question,words):return any(words in p for p in cues.question_cues(question))
+  clean=q('MCQ','It records events for later review*','It shows errors to the user','It saves user data to disk','It steps through the code')
+  self.assertEqual(cues.question_cues(clean),[])
+  self.assertTrue(found(q('MCQ','It keeps a copy of data close to where it is used for fast reads*','A queue','A stack','A tree'),'much longer'))
+  self.assertTrue(found(q('MCQ','It is fast, cheap, safe, and simple, so teams like it*','It is slow to run','It is hard to read','It is old'),'more clauses'))
+  self.assertTrue(found(q('MCQ','Tests can reveal bugs*','Tests prove there are no bugs','Tests replace code review','Tests run at compile time'),'only the key is hedged'))
+  self.assertTrue(found(q('MCQ','Tests reveal some bugs*','Tests always prove correctness','Tests must replace code review','Tests run at compile time'),'absolute words'))
+  self.assertTrue(found(q('MCQ','Stubs*','Drivers','All of the above','Mocks'),'refers to other options'))
+  self.assertTrue(found(q('MRQ','Cohesion*','Coupling*','Abstraction*'),'every option is correct'))
+  self.assertTrue(found(q('MRQ','A detailed and fully correct statement about testing*','Another detailed and correct statement on testing*','Short wrong one'),'every key is much longer'))
+  self.assertTrue(found(q('MRQ','Reviews find style issues*','Reviews check incomplete code*','Reviews always find every bug','Reviews never need people'),'absolute words mark every distractor'))
+ def test_bank_has_no_answer_cues(self):
+  cues=self.builder.question_cues
+  self.assertEqual([(q['id'],p) for q in self.bank for p in cues.question_cues(q)],[])
+  self.assertEqual(cues.bank_cues(self.bank),[])
+  m=cues.bank_metrics(self.bank)
+  self.assertLessEqual(m['mcq_key_longest'],0.30);self.assertLessEqual(m['mcq_key_shortest'],0.30)
+  self.assertLessEqual(m['mrq_all_but_one'],0.60)
+  self.assertFalse([q['id'] for q in self.bank if all(o['correct'] for o in q['options'])])
+ def test_answer_cue_regressions_are_refused(self):
+  good=(SITE.parent/'QUESTION_BANK.md').read_text(encoding='utf-8')
+  key='- A. Haskell — functional programming ✅'
+  self.assertIn(key,good)
+  long_key=good.replace(key,'- A. Haskell — functional programming, as the course explains in its list of paradigms and languages ✅',1)
+  above=good.replace('- D. Java — logic programming','- D. None of the above',1)
+  for text in [long_key,above]:
+   self.assertNotEqual(text,good)
+   with self.assertRaises(self.builder.BankError):self.builder.build(text)
  def test_questions_page_is_local_and_has_no_inline_code(self):
   html=(SITE/'questions.html').read_text();scan=Scan(html)
   self.assertIn('Content-Security-Policy',html);self.assertNotIn('unsafe-inline',html);self.assertNotIn('unsafe-eval',html)

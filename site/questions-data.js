@@ -1139,18 +1139,18 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "It guides how programmers structure a solution",
-          "correct": true
-        },
-        {
-          "key": "C",
-          "text": "It is a programming language",
+          "text": "It is a programming language, like Java or Python",
           "correct": false
         },
         {
-          "key": "D",
+          "key": "C",
           "text": "Some languages support it alongside other paradigms",
           "correct": true
+        },
+        {
+          "key": "D",
+          "text": "Each language has to pick exactly one paradigm, such as OOP",
+          "correct": false
         }
       ],
       "explanation": "OOP is a programming paradigm — a way of analysing problems and structuring solutions — not a language. Languages such as Java, Python and JavaScript support multiple paradigms.",
@@ -1177,7 +1177,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "Prolog — procedural programming",
+          "text": "Prolog — procedural (imperative) programming",
           "correct": false
         },
         {
@@ -1253,12 +1253,12 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "An OOP solution tries to create a similar object network in the computer's memory",
+          "text": "An OOP solution builds a similar network of objects in memory",
           "correct": true
         },
         {
           "key": "C",
-          "text": "The virtual object network must match the real-world one exactly",
+          "text": "The virtual network copies the real-world objects one for one",
           "correct": false
         },
         {
@@ -1286,7 +1286,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "its state is to its behavior",
+          "text": "its stored state is to the behavior it offers",
           "correct": false
         },
         {
@@ -1301,7 +1301,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "its messages are to its responses",
+          "text": "its incoming messages are to its outgoing responses",
           "correct": false
         }
       ],
@@ -1444,7 +1444,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "A constructor does not declare a return type",
+          "text": "A constructor never declares a return type, not even `void`",
           "correct": true
         },
         {
@@ -1477,22 +1477,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "It creates a second `Time` object and discards it",
+          "text": "It creates a second `Time` object with all fields set to 0 and discards it",
           "correct": false
         },
         {
           "key": "B",
-          "text": "It calls another constructor of the same class, `Time(int, int, int)`",
+          "text": "It calls the constructor `Time(int, int, int)` of the same class",
           "correct": true
         },
         {
           "key": "C",
-          "text": "It calls the constructor of the superclass",
+          "text": "It calls the superclass constructor with three zero arguments",
           "correct": false
         },
         {
           "key": "D",
-          "text": "It assigns 0 to three local variables",
+          "text": "It assigns 0 to three new local variables of the constructor",
           "correct": false
         }
       ],
@@ -1515,22 +1515,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Because instance variables can only be assigned through `this`",
+          "text": "Because Java needs `this` to assign any instance variable inside a constructor",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Because `hour` is a class-level variable",
+          "text": "Because `hour` is a class-level variable shared by all `Time` objects",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Because the parameter `hour` shadows the instance variable of the same name",
+          "text": "Because the parameter `hour` shadows the instance variable `hour`",
           "correct": true
         },
         {
           "key": "D",
-          "text": "Because constructors cannot access parameters directly",
+          "text": "Because a constructor's parameters are read-only until `this` is used",
           "correct": false
         }
       ],
@@ -1553,22 +1553,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "`Player.totalScore` — the score of a player",
+          "text": "`Player.totalScore` — the total score that one player has earned",
           "correct": false
         },
         {
           "key": "B",
-          "text": "`Course.totalStudents` — the students in a course",
+          "text": "`Course.totalStudents` — the number of students enrolled in one course",
           "correct": false
         },
         {
           "key": "C",
-          "text": "`ArrayList.total` — the number of items in a list",
+          "text": "`ArrayList.total` — the number of items stored in one particular list",
           "correct": false
         },
         {
           "key": "D",
-          "text": "`Task.totalPendingTasks` — the number of pending tasks across all Task objects",
+          "text": "`Task.totalPendingTasks` — the count of pending tasks among all tasks",
           "correct": true
         }
       ],
@@ -1597,13 +1597,13 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "Class-level members should be accessed using the class name rather than an instance",
+          "text": "Class-level members should be accessed using the class name",
           "correct": true
         },
         {
           "key": "C",
-          "text": "`static` combined with `final` is used to define constants",
-          "correct": true
+          "text": "Each object gets its own copy of a static variable when it is constructed",
+          "correct": false
         },
         {
           "key": "D",
@@ -1630,22 +1630,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "`out` is a class-level attribute of `System` and `println` is an instance-level method of the `out` object",
+          "text": "`out` is a class-level attribute of `System`, and `println` is an instance method of the `out` object",
           "correct": true
         },
         {
           "key": "B",
-          "text": "`out` is an instance-level attribute and `println` is a class-level method",
+          "text": "`out` is an instance-level attribute of `System`, and `println` is a class-level method of `PrintStream`",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Both `out` and `println` are class-level members of `System`",
+          "text": "Both `out` and `println` are class-level members, accessed through the class name `System`",
           "correct": false
         },
         {
           "key": "D",
-          "text": "`System` is an object and `out` is its method",
+          "text": "`System` is an object, `out` is one of its methods and `println` is a method of the result",
           "correct": false
         }
       ],
@@ -1668,22 +1668,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Enumerations use less memory than integers",
+          "text": "Enumerations take less memory than an `int`, so tasks load faster",
           "correct": false
         },
         {
           "key": "B",
-          "text": "The variable can no longer be assigned an invalid value, because the compiler catches it",
+          "text": "The compiler rejects values outside the set, such as a stray 9",
           "correct": true
         },
         {
           "key": "C",
-          "text": "Enumerations can be compared faster than integers",
+          "text": "Enumerations are compared faster than integers in `if` statements",
           "correct": false
         },
         {
           "key": "D",
-          "text": "The priority can then be changed at run time by the user",
+          "text": "Users can then add new priority levels while the program runs",
           "correct": false
         }
       ],
@@ -1716,8 +1716,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "They can have behaviors (methods) too",
-          "correct": true
+          "text": "They cannot declare methods; they only list constants",
+          "correct": false
         },
         {
           "key": "D",
@@ -1747,22 +1747,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Because static methods run faster than instance methods",
+          "text": "Because static methods run faster than instance methods, and parsing is time-critical",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Because `Name` objects are immutable",
+          "text": "Because `Name` objects are immutable, so they cannot have instance methods",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Because validity is a question about the class of names in general, asked before any specific `Name` object exists",
+          "text": "Because the check concerns names in general and runs before any `Name` object exists",
           "correct": true
         },
         {
           "key": "D",
-          "text": "Because Java requires validation methods to be static",
+          "text": "Because Java requires validation methods in model classes to be `static`",
           "correct": false
         }
       ],
@@ -1788,22 +1788,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "The packaging aspect only",
+          "text": "Only the packaging aspect: data and behavior are bundled together",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Multiple inheritance",
+          "text": "Multiple inheritance: `Person` combines the behavior of several classes",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Abstraction over control flow",
+          "text": "Abstraction over control flow: callers need not know the order of steps",
           "correct": false
         },
         {
           "key": "D",
-          "text": "The information hiding aspect: the data is reachable only through the object's interface",
+          "text": "Information hiding: outsiders reach the data only through its methods",
           "correct": true
         }
       ],
@@ -1864,22 +1864,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "It means a class has several subclasses",
+          "text": "It means one class has several direct subclasses that each extend it",
           "correct": false
         },
         {
           "key": "B",
-          "text": "It is when a class inherits directly from multiple classes, which Java does not allow among classes",
+          "text": "A class inherits directly from several classes, which Java does not allow",
           "correct": true
         },
         {
           "key": "C",
-          "text": "It is allowed among classes in Java and C#",
+          "text": "It is allowed among classes in both Java and C#, though Python and C++ forbid it",
           "correct": false
         },
         {
           "key": "D",
-          "text": "It is another name for an inheritance hierarchy",
+          "text": "It is another name for an inheritance hierarchy several levels deep",
           "correct": false
         }
       ],
@@ -1988,7 +1988,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Constructors are inherited by subclasses",
+          "text": "Constructors are inherited by subclasses, just like public methods are",
           "correct": false
         },
         {
@@ -1998,8 +1998,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "E",
-          "text": "A class with no explicit superclass is implicitly a subclass of `Object`",
-          "correct": true
+          "text": "A class with no `extends` clause has no superclass at all, not even `Object`",
+          "correct": false
         }
       ],
       "explanation": "Java has single inheritance among classes, rooted at `Object`. Constructors are not members and so are not inherited, but they can be invoked from the subclass with `super`.",
@@ -2059,22 +2059,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "A compile-time error, because the compiler inserts a call to a no-argument superclass constructor that does not exist",
+          "text": "Compilation fails, as the implicit `super()` call has no matching `Bicycle()` constructor",
           "correct": true
         },
         {
           "key": "B",
-          "text": "The `Bicycle` part of the object is left uninitialised at run time",
+          "text": "It compiles, but the `Bicycle` fields are left uninitialised when the object is created",
           "correct": false
         },
         {
           "key": "C",
-          "text": "The compiler inserts a call to `Bicycle(0, 0)`",
+          "text": "The compiler inserts a call to `Bicycle(0, 0)`, using default values for both arguments",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Nothing; superclass constructors are optional",
+          "text": "It compiles and runs, because calling a superclass constructor is optional in Java",
           "correct": false
         }
       ],
@@ -2101,7 +2101,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "`Command` is more specialized than `DeleteCommand`",
+          "text": "`Command` is more specialized than `DeleteCommand`, which is the general one",
           "correct": false
         },
         {
@@ -2111,12 +2111,12 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Each command class has several direct superclasses",
+          "text": "Each command class has several direct superclasses, one per feature",
           "correct": false
         },
         {
           "key": "D",
-          "text": "`Command` inherits the `execute` method from its subclasses",
+          "text": "`Command` inherits `execute` from its subclasses, so it can run them all",
           "correct": false
         }
       ],
@@ -2141,22 +2141,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Because exception classes cannot have fields",
+          "text": "Exception classes cannot have fields, so the message has to live in the superclass",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Because `super` is required in every Java method",
+          "text": "Java requires a `super` call as the first statement of every method, not just constructors",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Because constructors are not inherited, so the subclass declares one and passes the message up to the superclass constructor",
+          "text": "Constructors are not inherited, so it must declare one and pass the message to `super`",
           "correct": true
         },
         {
           "key": "D",
-          "text": "Because `IllegalValueException` is abstract",
+          "text": "`IllegalValueException` is abstract, so each subclass has to supply its own message",
           "correct": false
         }
       ],
@@ -2179,22 +2179,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Give several methods in one class the same name",
+          "text": "Give several methods in one class the same name but different parameter lists",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Hide an object's data behind its interface",
+          "text": "Hide an object's data behind its interface so that other objects cannot change it",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Create several objects from the same class",
+          "text": "Create many objects from one class, each with its own values for the same set of fields",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Write code targeting superclass objects, use it on subclass objects, and get possibly different results depending on the actual class",
+          "text": "Write code for superclass objects that works, possibly differently, on subclass objects",
           "correct": true
         }
       ],
@@ -2222,8 +2222,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "It is simpler",
-          "correct": true
+          "text": "It runs faster, since only one loop executes",
+          "correct": false
         },
         {
           "key": "C",
@@ -2236,7 +2236,7 @@ globalThis.COURSE_QUESTIONS = {
           "correct": false
         }
       ],
-      "explanation": "Polymorphic code targeting the superclass is shorter, simpler and more flexible. It relies on the subclasses overriding `speak()` to give different results.",
+      "explanation": "Polymorphic code targeting the superclass is shorter, simpler and more flexible; the course does not claim it is faster. It relies on the subclasses overriding `speak()` to give different results.",
       "optional": false
     },
     {
@@ -2261,8 +2261,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "An abstract class can be used as a reference type",
-          "correct": true
+          "text": "An abstract class cannot be used as the declared type of a variable",
+          "correct": false
         },
         {
           "key": "C",
@@ -2337,22 +2337,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "A class whose methods are all private",
+          "text": "A class whose methods are all private and hidden from other classes",
           "correct": false
         },
         {
           "key": "B",
-          "text": "A behavior specification: a collection of method specifications a class can commit to support",
+          "text": "A behavior specification: method specifications that a class commits to support",
           "correct": true
         },
         {
           "key": "C",
-          "text": "A class that cannot have subclasses",
+          "text": "A class that cannot have subclasses, used to stop further inheritance",
           "correct": false
         },
         {
           "key": "D",
-          "text": "The graphical part of an application",
+          "text": "The graphical part of an application that users can click and type into",
           "correct": false
         }
       ],
@@ -2385,8 +2385,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "An interface can inherit from several other interfaces",
-          "correct": true
+          "text": "An interface can extend at most one other interface",
+          "correct": false
         },
         {
           "key": "D",
@@ -2395,8 +2395,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "E",
-          "text": "An interface can contain constants and static methods",
-          "correct": true
+          "text": "An interface can declare instance fields that each implementing object stores",
+          "correct": false
         }
       ],
       "explanation": "Interfaces can only be implemented by classes (or extended by other interfaces), can serve as types, allow multiple inheritance among themselves, and may hold constants and static methods. A class can implement multiple interfaces while extending one class.",
@@ -2461,17 +2461,17 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "Neither assignment is allowed",
+          "text": "Neither assignment compiles, since the types differ",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Both assignments are allowed",
+          "text": "Both assignments are allowed, since the classes are related",
           "correct": false
         },
         {
           "key": "D",
-          "text": "`Staff s = new AcademicStaff();` is allowed, because every `AcademicStaff` instance is a `Staff` instance",
+          "text": "`Staff s = new AcademicStaff();` is allowed, as every `AcademicStaff` is a `Staff`",
           "correct": true
         }
       ],
@@ -2494,22 +2494,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Overridden methods are resolved at runtime using the object's actual type; overloaded methods are resolved at compile time",
+          "text": "Overridden methods bind at runtime by the object's type; overloaded ones bind at compile time",
           "correct": true
         },
         {
           "key": "B",
-          "text": "Both overloaded and overridden methods are resolved at compile time",
+          "text": "Both overloaded and overridden methods are bound at compile time from the declared type",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Overloaded methods are resolved at runtime; overridden methods at compile time",
+          "text": "Overloaded methods bind at runtime by the object's type; overridden ones bind at compile time",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Both overloaded and overridden methods are resolved at runtime",
+          "text": "Both overloaded and overridden methods are bound at runtime, by the object's actual type",
           "correct": false
         }
       ],
@@ -2542,7 +2542,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Dynamic binding",
+          "text": "Dynamic (late) binding",
           "correct": false
         },
         {
@@ -2573,22 +2573,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Static binding chooses the method from the declared type `Command`",
+          "text": "Static binding picks `execute` from the declared type `Command` at compile time",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Method overloading of `execute` in `Command`",
+          "text": "Overloading: `Command` declares one `execute` overload per command type",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Dynamic binding resolves the overridden `execute` to the implementation in the object's actual class",
+          "text": "Dynamic binding runs the `execute` override of the object's actual class",
           "correct": true
         },
         {
           "key": "D",
-          "text": "`LogicManager` copies the code of each command at compile time",
+          "text": "`LogicManager` copies each command's `execute` code into itself at compile time",
           "correct": false
         }
       ],
@@ -2619,17 +2619,17 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "Subclasses may not add other methods",
+          "text": "Subclasses may not add methods beyond the inherited `execute` method",
           "correct": false
         },
         {
           "key": "C",
-          "text": "`Command` cannot be used as a variable type",
+          "text": "`Command` cannot be used as the declared type of a variable",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Every concrete subclass such as `ListCommand` must provide an implementation of `execute`",
+          "text": "Every concrete subclass such as `ListCommand` must implement `execute`",
           "correct": true
         }
       ],
@@ -2656,22 +2656,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "An interface can be used as a type, and an implementing class object is-a instance of that type",
+          "text": "An interface can serve as a type for objects of any class that implements it",
           "correct": true
         },
         {
           "key": "B",
-          "text": "An interface can be instantiated when it has a single implementation",
+          "text": "An interface can be instantiated when it has only one implementing class",
           "correct": false
         },
         {
           "key": "C",
-          "text": "A class can extend an interface",
+          "text": "A class can extend an interface the same way it extends a superclass",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Interfaces cannot declare methods",
+          "text": "An interface declares constants such as `logic`, not methods",
           "correct": false
         }
       ],
@@ -2770,12 +2770,12 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "`List` is an implementation of the `ArrayList` interface",
+          "text": "`List` is a class, and `ArrayList` is an interface that `List` implements",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Both are interfaces",
+          "text": "Both are interfaces, and `ArrayList` extends `List`",
           "correct": false
         },
         {
@@ -2808,17 +2808,17 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "It can contain duplicate keys but not duplicate values",
+          "text": "It may contain duplicate keys, but each value must be unique",
           "correct": false
         },
         {
           "key": "B",
-          "text": "It gives access to elements by integer index",
+          "text": "It gives access to its elements by a zero-based integer index",
           "correct": false
         },
         {
           "key": "C",
-          "text": "It holds elements in the order they are to be processed",
+          "text": "It holds elements in the order in which they are to be processed",
           "correct": false
         },
         {
@@ -2964,22 +2964,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "`Map` and `HashMap` are two names for the same class",
+          "text": "`Map` and `HashMap` are two names for the same class, so either one can be used here",
           "correct": false
         },
         {
           "key": "B",
-          "text": "`HashMap` is an interface that `Map` implements",
+          "text": "`HashMap` is an interface, and `Map` is the class that implements it here",
           "correct": false
         },
         {
           "key": "C",
-          "text": "A `Map` can contain duplicate keys when its values are lists",
+          "text": "A `Map` may hold duplicate keys as long as its values are lists of strings",
           "correct": false
         },
         {
           "key": "D",
-          "text": "The variable is typed with the interface (`Map`) while the object is a concrete implementation (`HashMap`)",
+          "text": "The variable has the interface type `Map`; the object is the implementation `HashMap`",
           "correct": true
         }
       ],
@@ -3007,17 +3007,17 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "The normal, most common path of execution",
+          "text": "The normal, most common path of execution through a method",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Situations that can never happen in a correct program",
+          "text": "Situations that can never happen in a correct, well-tested program",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Compile-time syntax errors",
+          "text": "Compile-time syntax errors such as a missing semicolon",
           "correct": false
         }
       ],
@@ -3040,12 +3040,12 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "A runtime exception, because it happens at run time",
+          "text": "A runtime exception, because it is thrown while the program is running",
           "correct": false
         },
         {
           "key": "B",
-          "text": "A checked exception, because a well-written application should anticipate and recover from it",
+          "text": "A checked exception, as a good program should anticipate it and recover",
           "correct": true
         },
         {
@@ -3055,7 +3055,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "An unchecked exception, because the compiler cannot predict it",
+          "text": "An unchecked exception, because the compiler cannot predict user input",
           "correct": false
         }
       ],
@@ -3121,22 +3121,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Terminates the program immediately",
+          "text": "Terminates the program at once and prints the stack trace",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Restarts the method from its first statement",
+          "text": "Restarts the method from its first statement with the same arguments",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Searches the call stack, in reverse order of the calls, for a handler whose type matches",
+          "text": "Searches back through the call stack for a handler of a matching type",
           "correct": true
         },
         {
           "key": "D",
-          "text": "Returns `null` to the caller and continues",
+          "text": "Returns `null` to the caller and continues from the next statement",
           "correct": false
         }
       ],
@@ -3230,22 +3230,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "The method must either enclose the code in a `try` with a matching handler or list the exception in its `throws` clause",
+          "text": "Handle it with `try`/`catch` or declare it in a `throws` clause",
           "correct": true
         },
         {
           "key": "B",
-          "text": "The method must both catch the exception and list it in a `throws` clause",
+          "text": "Both catch the exception in a `try` block and also list it in `throws`",
           "correct": false
         },
         {
           "key": "C",
-          "text": "The exception must be converted to a runtime exception",
+          "text": "Wrap it in a runtime exception so the compiler no longer checks it",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Nothing; the requirement applies only to unchecked exceptions",
+          "text": "Nothing, since the requirement applies only to unchecked exceptions",
           "correct": false
         }
       ],
@@ -3309,22 +3309,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Both must be declared in `throws` clauses",
+          "text": "Both are checked, so every method that throws either must declare it",
           "correct": false
         },
         {
           "key": "B",
-          "text": "`DuplicatePersonException` is checked and `CommandException` is unchecked",
+          "text": "`DuplicatePersonException` is checked; `CommandException` is unchecked and need not be declared",
           "correct": false
         },
         {
           "key": "C",
-          "text": "`CommandException` is checked, so `Command#execute` declares `throws CommandException`; `DuplicatePersonException` is unchecked and need not be declared",
+          "text": "`CommandException` is checked and must be declared; `DuplicatePersonException` need not be",
           "correct": true
         },
         {
           "key": "D",
-          "text": "Neither can be caught with a `catch` block",
+          "text": "Neither can be caught with `catch`, as both are thrown from the model",
           "correct": false
         }
       ],
@@ -3350,22 +3350,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Exceptions prevent invalid input from being typed",
+          "text": "Exceptions stop invalid input from being typed, so the user sees fewer errors",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Exceptions make the program terminate safely",
+          "text": "Exceptions make the program terminate safely as soon as a problem occurs",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Exceptions remove the need for a `throws` clause",
+          "text": "Exceptions remove the need for `throws` clauses in the methods they pass through",
           "correct": false
         },
         {
           "key": "D",
-          "text": "The code that meets the problem need not know how to deal with it; the exception travels up the call stack to code that does",
+          "text": "Code that meets the problem need not handle it; the exception travels up to code that does",
           "correct": true
         }
       ],
@@ -3388,22 +3388,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Turning human needs into dependable software while dealing with real-world limits",
+          "text": "Turning human needs into dependable software within real-world limits",
           "correct": true
         },
         {
           "key": "B",
-          "text": "Writing code as quickly as possible",
+          "text": "Writing working code as quickly as possible, then fixing it after release",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Managing programmers so that deadlines are met",
+          "text": "Managing programmers so that each project meets its deadline and budget",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Proving programs correct mathematically",
+          "text": "Proving programs correct mathematically before any code is deployed",
           "correct": false
         }
       ],
@@ -3464,22 +3464,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Because computers were not fast enough",
+          "text": "Computers of the 1980s were too slow to run more powerful development tools",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Because programmers resist new tools",
+          "text": "Programmers resist new tools, so breakthroughs take decades to spread",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Because most of the remaining difficulty is essential complexity that comes from the problem itself, not from imperfect tools",
+          "text": "Most remaining difficulty is essential complexity of the problem, not of the tools",
           "correct": true
         },
         {
           "key": "D",
-          "text": "Because software projects are always under-funded",
+          "text": "Software projects are always under-funded, so research cannot keep up",
           "correct": false
         }
       ],
@@ -3502,8 +3502,8 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "It covers the whole life of a system, not only writing its code",
-          "correct": true
+          "text": "It is mainly about writing code; deployment belongs to operations teams",
+          "correct": false
         },
         {
           "key": "B",
@@ -3540,22 +3540,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "They matter less, because AI writes most of the code",
+          "text": "They matter less, because AI now writes and tests most of the code in a project",
           "correct": false
         },
         {
           "key": "B",
-          "text": "They matter only for teams that do not use AI",
+          "text": "They matter only for teams that do not yet use AI tools in their work",
           "correct": false
         },
         {
           "key": "C",
-          "text": "They will be replaced by natural-language prompts",
+          "text": "They will be replaced by skill in writing natural-language prompts",
           "correct": false
         },
         {
           "key": "D",
-          "text": "They matter more, because engineers must understand the work to direct, evaluate or fix it",
+          "text": "They matter more, since engineers must understand the work to direct or fix it",
           "correct": true
         }
       ],
@@ -3578,7 +3578,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Redesigning the workflow itself for ongoing collaboration between humans and AI",
+          "text": "Redesigning the workflow for ongoing human–AI collaboration",
           "correct": true
         },
         {
@@ -3616,7 +3616,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "The second version of a system is always better than the first",
+          "text": "The second version of a system tends to be better than the first",
           "correct": false
         },
         {
@@ -3654,22 +3654,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "It is a sequential model with very short stages",
+          "text": "It is a sequential model in which each stage is very short",
           "correct": false
         },
         {
           "key": "B",
-          "text": "It is never acceptable, even for small programs",
+          "text": "It is never acceptable, even for a small one-person program",
           "correct": false
         },
         {
           "key": "C",
-          "text": "It is code-and-fix: fine for small, short, one-person work, but it stops working as the software and the team grow",
+          "text": "Code-and-fix suits small solo work but stops working as the project grows",
           "correct": true
         },
         {
           "key": "D",
-          "text": "It is an iterative model with one iteration",
+          "text": "It is an iterative model with one iteration, so it scales well",
           "correct": false
         }
       ],
@@ -3692,22 +3692,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Stages such as requirements, analysis, design, implementation and testing are collectively known as the SDLC",
+          "text": "Stages such as requirements, design, implementation and testing make up the SDLC",
           "correct": true
         },
         {
           "key": "B",
-          "text": "The lifecycle ends when the product reaches its users",
+          "text": "The lifecycle ends once the product has been released to its users",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Deployment, operation and maintenance are commonly counted as lifecycle activities",
-          "correct": true
+          "text": "Maintenance is outside the SDLC, as it happens after the product is delivered",
+          "correct": false
         },
         {
           "key": "D",
-          "text": "What happens after release, such as defect reports and feature requests, feeds back into development",
+          "text": "What happens after release, such as defect reports, feeds back into development",
           "correct": true
         }
       ],
@@ -3740,8 +3740,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "A strict version moves only in the forward direction",
-          "correct": true
+          "text": "It runs through all stages repeatedly, refining the product each cycle",
+          "correct": false
         },
         {
           "key": "D",
@@ -3811,22 +3811,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Sequential divides by activity; iterative divides into bounded cycles that each run through several activities",
+          "text": "Sequential splits by activity; iterative into cycles spanning several activities",
           "correct": true
         },
         {
           "key": "B",
-          "text": "Sequential divides by team; iterative divides by feature",
+          "text": "Sequential divides by team; iterative divides by feature, one feature per cycle",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Sequential divides into cycles; iterative divides by activity",
+          "text": "Sequential divides into cycles; iterative divides by activity, one activity per stage",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Both divide by activity, but iterative has shorter stages",
+          "text": "Both divide by activity, but the iterative model runs much shorter stages",
           "correct": false
         }
       ],
@@ -3849,7 +3849,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Breadth-first; a working product exists after the iteration",
+          "text": "Breadth-first; a working product can be delivered after the iteration",
           "correct": false
         },
         {
@@ -3864,7 +3864,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "Depth-first; every feature is partially usable",
+          "text": "Depth-first; every feature may be partially usable",
           "correct": false
         }
       ],
@@ -3887,17 +3887,17 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "They are two names for the same thing",
+          "text": "They are two names for the same activity in iterative projects",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Iterating adds new functionality; incrementing fixes defects",
+          "text": "Iterating adds new functionality; incrementing fixes defects found in testing",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Iterating reworks something that already exists in light of feedback; incrementing adds to it",
+          "text": "Iterating reworks what exists based on feedback; incrementing adds to it",
           "correct": true
         },
         {
@@ -3930,7 +3930,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "Whenever the team has spare time",
+          "text": "Whenever the team has spare time, so other work is not delayed",
           "correct": false
         },
         {
@@ -3940,7 +3940,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "In an early iteration, because finding out you were wrong is cheapest while changing course is still cheap",
+          "text": "In an early iteration, while changing course is still cheap",
           "correct": true
         }
       ],
@@ -3963,12 +3963,12 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "They support most development-related work, such as editing, building and debugging, within the same tool",
+          "text": "They bring editing, building and debugging together in one tool",
           "correct": true
         },
         {
           "key": "B",
-          "text": "They can only be used with integrated build servers",
+          "text": "They work only with build servers that are integrated into the IDE",
           "correct": false
         },
         {
@@ -3978,7 +3978,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "They integrate the program with the operating system at run time",
+          "text": "They link the program with the operating system, so it runs faster",
           "correct": false
         }
       ],
@@ -4011,16 +4011,16 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Code navigation and auto-completion",
-          "correct": true
+          "text": "Writing the requirements specification from user interviews",
+          "correct": false
         },
         {
           "key": "D",
-          "text": "Support for automated testing and version management",
-          "correct": true
+          "text": "Guaranteeing that code which compiles has no bugs",
+          "correct": false
         }
       ],
-      "explanation": "IDEs typically provide an editor with highlighting, completion and navigation, build support, a debugger, and further tools such as testing and version management support. Not every IDE has every feature, but most have them in some form.",
+      "explanation": "IDEs typically provide an editor with highlighting, completion and navigation, build support, a debugger, and further tools such as testing and version management support. They do not gather requirements, and code that compiles can still have bugs.",
       "optional": false
     },
     {
@@ -4039,22 +4039,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "The name of the tester and the date of the test",
+          "text": "The name of the tester and the date on which the test is run",
           "correct": false
         },
         {
           "key": "B",
-          "text": "The input to the software under test and the expected behavior",
+          "text": "The input to the SUT and its expected behavior",
           "correct": true
         },
         {
           "key": "C",
-          "text": "The code that fixes the defect being tested",
+          "text": "The code that fixes the defect the test is meant to reveal",
           "correct": false
         },
         {
           "key": "D",
-          "text": "The number of defects the test should find",
+          "text": "The number of defects that the test is expected to find",
           "correct": false
         }
       ],
@@ -4077,22 +4077,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Because failures are usually caused by hardware",
+          "text": "Because failures are usually caused by faulty hardware, not software",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Because a defect exists only after a developer confirms it",
+          "text": "Because a defect exists only after a developer has confirmed it",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Because the mismatch could be due to an error in the test case itself",
+          "text": "Because the test case itself could be the thing that is wrong",
           "correct": true
         },
         {
           "key": "D",
-          "text": "Because the software may still pass other test cases",
+          "text": "Because the software may still pass other test cases for that feature",
           "correct": false
         }
       ],
@@ -4153,7 +4153,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Fully accurate",
+          "text": "Fully accurate: regression testing is automated by definition",
           "correct": false
         },
         {
@@ -4163,12 +4163,12 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Inaccurate: regression testing is done before modification",
+          "text": "Inaccurate: regression testing is usually done before modification",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Partially accurate: regression testing need not be automated, although automation makes it more practical",
+          "text": "Partially accurate: it need not be automated, though automation helps",
           "correct": true
         }
       ],
@@ -4191,22 +4191,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "It can be run programmatically and its pass/fail result is determined programmatically",
-          "correct": true
-        },
-        {
-          "key": "B",
-          "text": "It runs every time the developer saves a file",
+          "text": "It runs every time the developer saves a file in the IDE",
           "correct": false
         },
         {
+          "key": "B",
+          "text": "Both running it and judging pass/fail are done by a program",
+          "correct": true
+        },
+        {
           "key": "C",
-          "text": "It is written by a tool rather than a person",
+          "text": "It is written by a tool rather than by a person",
           "correct": false
         },
         {
           "key": "D",
-          "text": "It needs no expected output",
+          "text": "It needs no expected output, since the program can decide",
           "correct": false
         }
       ],
@@ -4229,22 +4229,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "`<` sends the program's output to `input.txt`",
+          "text": "`<` sends the program's output to `input.txt`; `>` reads `output.txt` as input",
           "correct": false
         },
         {
           "key": "B",
-          "text": "`<` feeds `input.txt` to the app as if typed by the user, and `>` writes the app's output to `output.txt`",
+          "text": "`<` feeds `input.txt` in as typed input; `>` writes the output to `output.txt`",
           "correct": true
         },
         {
           "key": "C",
-          "text": "The app's code must be changed to read from files",
+          "text": "The app's code must be changed to read its input from files",
           "correct": false
         },
         {
           "key": "D",
-          "text": "The command compares the two files automatically",
+          "text": "The command also compares the two files and reports any difference",
           "correct": false
         }
       ],
@@ -4267,12 +4267,12 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "The app reads several lines of input",
+          "text": "The app reads many lines of input from the user",
           "correct": false
         },
         {
           "key": "B",
-          "text": "The expected output is long",
+          "text": "The expected output is several pages long",
           "correct": false
         },
         {
@@ -4282,7 +4282,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "The app is written in Python",
+          "text": "The app is written in Python instead of Java",
           "correct": false
         }
       ],
@@ -4305,17 +4305,17 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Converting source code into machine code",
+          "text": "Converting source code into machine code for a target platform",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Installing the product on the user's machine",
+          "text": "Installing the finished product on the user's machine",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Merging two companies' development teams",
+          "text": "Merging two companies' development teams into one",
           "correct": false
         },
         {
@@ -4353,8 +4353,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Gradle and Maven are examples for Java",
-          "correct": true
+          "text": "JUnit and Checkstyle are examples of build automation tools for Java",
+          "correct": false
         },
         {
           "key": "D",
@@ -4381,22 +4381,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Changes are also deployed to end users, not only integrated, built and tested",
+          "text": "Changes are also deployed to end users automatically",
           "correct": true
         },
         {
           "key": "B",
-          "text": "Automatic running of tests after each change",
+          "text": "Automatic running of the tests after each code change",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Automatic compilation after each change",
+          "text": "Automatic compilation of the code after each change",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Manual approval of each change by a tester",
+          "text": "Manual approval of each change by a tester before merging",
           "correct": false
         }
       ],
@@ -4421,22 +4421,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Continuous deployment, because the app is released to users on every push",
+          "text": "Continuous deployment: the app is released to users on every push",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Continuous integration, because building and testing happen automatically after each code change",
+          "text": "Continuous integration: each change is built and tested automatically",
           "correct": true
         },
         {
           "key": "C",
-          "text": "Dependency management, because Gradle downloads libraries",
+          "text": "Dependency management: Gradle downloads the libraries the app needs",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Manual regression testing",
+          "text": "Manual regression testing, triggered by a developer before each release",
           "correct": false
         }
       ],
@@ -4461,22 +4461,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Gradle is only a compiler",
+          "text": "Gradle is only a compiler, invoked in place of `javac`",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Gradle replaces the need for revision control",
+          "text": "Gradle replaces the need for revision control of the code",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Gradle is a build automation tool that also serves as a dependency management tool",
+          "text": "Gradle automates builds and also manages dependencies",
           "correct": true
         },
         {
           "key": "D",
-          "text": "Gradle is a continuous deployment service",
+          "text": "Gradle is a continuous deployment service hosted on GitHub",
           "correct": false
         }
       ],
@@ -4499,22 +4499,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "A Java library for reading documents",
+          "text": "A Java library for reading and writing documents such as PDF and HTML files",
           "correct": false
         },
         {
           "key": "B",
-          "text": "A tool that checks that code matches its comments",
+          "text": "A tool that checks that code behaves as its comments describe",
           "correct": false
         },
         {
           "key": "C",
-          "text": "A coding standard for writing Java comments",
+          "text": "A coding standard that specifies how Java comments are formatted",
           "correct": false
         },
         {
           "key": "D",
-          "text": "A tool that generates API documentation in HTML format from comments in the source code",
+          "text": "A tool that generates HTML API documentation from source-code comments",
           "correct": true
         }
       ],
@@ -4575,12 +4575,12 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "It appends to the file instead of overwriting its current content",
+          "text": "It appends to the file instead of overwriting its content",
           "correct": true
         },
         {
           "key": "B",
-          "text": "It writes binary data instead of text",
+          "text": "It writes binary data instead of text, using a byte buffer",
           "correct": false
         },
         {
@@ -4590,7 +4590,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "It closes the file automatically after each write",
+          "text": "It closes the file automatically after each `write` call",
           "correct": false
         }
       ],
@@ -4618,17 +4618,17 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "`java.nio.file.Files` — a utility class offering file operations such as copy and delete",
+          "text": "`java.nio.file.Files` — utility operations such as copy and delete",
           "correct": true
         },
         {
           "key": "C",
-          "text": "`Scanner` — copies and deletes files",
+          "text": "`Scanner` — copies, moves and deletes files on the disk",
           "correct": false
         },
         {
           "key": "D",
-          "text": "`FileWriter` — checks whether a file exists",
+          "text": "`FileWriter` — checks whether a file exists before reading it",
           "correct": false
         }
       ],
@@ -4661,8 +4661,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Package names are written in all lower case",
-          "correct": true
+          "text": "Package names are written in PascalCase, like class names",
+          "correct": false
         },
         {
           "key": "D",
@@ -4671,11 +4671,11 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "E",
-          "text": "A static import lets static members be used without the type name",
-          "correct": true
+          "text": "A static import brings in every class of a package at once",
+          "correct": false
         }
       ],
-      "explanation": "Packages need a package statement first in each file, match the folder structure, and use lower-case names. Packages do not behave as hierarchies: `import a.b.*` does not import classes in `a.b.c`.",
+      "explanation": "Packages need a package statement first in each file, match the folder structure, and use lower-case names. Packages do not behave as hierarchies: `import a.b.*` does not import classes in `a.b.c`. A static import brings in static members of a type so they can be used without the type name.",
       "optional": false
     },
     {
@@ -4694,22 +4694,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Nothing; an import is mandatory",
+          "text": "Nothing; an `import` statement is mandatory for any other package",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Refer to it as `logic.Processor`",
+          "text": "Refer to it as `logic.Processor`, relative to its own package",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Refer to it by its fully qualified name, `seedu.tojava.logic.Processor`",
+          "text": "Use its fully qualified name, `seedu.tojava.logic.Processor`",
           "correct": true
         },
         {
           "key": "D",
-          "text": "Move `Main` into the default package",
+          "text": "Move `Main` into the default package, which sees all classes",
           "correct": false
         }
       ],
@@ -4732,22 +4732,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Only within its own class",
+          "text": "Only within its own class and any nested classes",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Only within its own package",
+          "text": "Only within its own package, like a member with no modifier",
           "correct": false
         },
         {
           "key": "C",
-          "text": "From any class anywhere",
+          "text": "From any class anywhere, exactly like a `public` member",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Within its own package and, in addition, by subclasses of its class in other packages",
+          "text": "Only within its package and from subclasses in other packages",
           "correct": true
         }
       ],
@@ -4775,17 +4775,17 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "All classes everywhere",
+          "text": "All classes everywhere, as if it were public",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Only its subclasses",
+          "text": "Only its subclasses, in any package",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Only itself",
+          "text": "Only itself and its nested classes",
           "correct": false
         }
       ],
@@ -4808,22 +4808,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "As `.class` files, launched with `javac`",
+          "text": "As compiled `.class` files, each launched with `javac`",
           "correct": false
         },
         {
           "key": "B",
-          "text": "As JAR files, with an executable JAR launched using `java -jar foo.jar`",
+          "text": "As JAR files; an executable JAR is run with `java -jar foo.jar`",
           "correct": true
         },
         {
           "key": "C",
-          "text": "As `.java` files, launched with `java`",
+          "text": "As `.java` source files, launched with the `java` command",
           "correct": false
         },
         {
           "key": "D",
-          "text": "As ZIP files, launched by double-clicking the source folder",
+          "text": "As ZIP files of the source, launched by double-clicking the folder",
           "correct": false
         }
       ],
@@ -4848,7 +4848,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "`package commands;` — only the last folder counts",
+          "text": "`package commands;` — the folder the file is directly in is what counts",
           "correct": false
         },
         {
@@ -4858,12 +4858,12 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "`package seedu.address.logic.commands;` — the package should match the folder path under the source root",
+          "text": "`package seedu.address.logic.commands;` — it matches the folder path under the source root",
           "correct": true
         },
         {
           "key": "D",
-          "text": "No package statement is needed for classes in sub-folders",
+          "text": "None — classes in sub-folders of the source root need no package statement",
           "correct": false
         }
       ],
@@ -4888,22 +4888,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "It makes `Objects` a superclass of `Name`",
+          "text": "It makes `Objects` a superclass of `Name`, so its methods are inherited",
           "correct": false
         },
         {
           "key": "B",
-          "text": "It copies the method into the `Name` class at compile time",
+          "text": "It copies the method's code into the `Name` class at compile time",
           "correct": false
         },
         {
           "key": "C",
-          "text": "It imports every class in `java.util`",
+          "text": "It imports every class in `java.util` for use in `Name`",
           "correct": false
         },
         {
           "key": "D",
-          "text": "It lets the static method be used without writing the type name `Objects`",
+          "text": "It lets `requireNonNull` be called without the type name `Objects`",
           "correct": true
         }
       ],
@@ -4931,17 +4931,17 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "To let each developer keep a recognisable personal style",
+          "text": "To let each developer keep a recognisable personal style in their files",
           "correct": false
         },
         {
           "key": "C",
-          "text": "To make the code run faster",
+          "text": "To make the code run faster by avoiding slow constructs",
           "correct": false
         },
         {
           "key": "D",
-          "text": "To reduce the number of comments needed",
+          "text": "To reduce the number of comments needed in the code",
           "correct": false
         }
       ],
@@ -4969,7 +4969,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "Find out the coding standard the project currently uses and follow it closely",
+          "text": "Learn the coding standard the project already uses and follow it",
           "correct": true
         },
         {
@@ -5005,22 +5005,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "To measure how much of the code is covered by tests",
+          "text": "To measure how much of the code is covered by the test suite",
           "correct": false
         },
         {
           "key": "B",
-          "text": "To generate API documentation",
+          "text": "To generate API documentation from the comments in the code",
           "correct": false
         },
         {
           "key": "C",
-          "text": "To enforce a consistent coding standard across all contributors automatically",
+          "text": "To enforce one coding standard automatically for all contributors",
           "correct": true
         },
         {
           "key": "D",
-          "text": "To optimise the compiled code",
+          "text": "To optimise the compiled code before the JAR file is built",
           "correct": false
         }
       ],
@@ -5043,22 +5043,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Testing that checks whether developers follow the coding standard",
+          "text": "Testing that checks whether the developers follow the team's coding standard",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Testing performed only after the product is released",
+          "text": "Testing performed only after the product has been released to users",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Testing of development tools such as compilers",
+          "text": "Testing of development tools such as compilers and IDEs",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Testing done by the developers themselves, as opposed to dedicated testers or end-users",
+          "text": "Testing done by the developers themselves, not by testers or end-users",
           "correct": true
         }
       ],
@@ -5091,16 +5091,16 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "One bug might hide other bugs",
-          "correct": true
+          "text": "Bugs found late are cheaper to fix because the code is stable by then",
+          "correct": false
         },
         {
           "key": "D",
-          "text": "The delivery may have to be delayed",
-          "correct": true
+          "text": "Testing can no longer be automated once the product is complete",
+          "correct": false
         }
       ],
-      "explanation": "All four are listed by the course, which is why early testing is preferred: the earlier a bug is found, the easier and cheaper it is to fix.",
+      "explanation": "The course lists a larger search space for the cause of a failure, major rework, bugs hiding other bugs and delayed delivery, which is why early testing is preferred: the earlier a bug is found, the easier and cheaper it is to fix. Late testing does not make fixes cheaper, and it does not prevent automation.",
       "optional": false
     },
     {
@@ -5119,22 +5119,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "It goes up: the earlier a bug is found, the easier and cheaper it is to fix",
-          "correct": true
+          "text": "It stays about the same, whatever the stage of the project",
+          "correct": false
         },
         {
           "key": "B",
-          "text": "It stays about the same",
+          "text": "It falls, because the code is better understood by release time",
           "correct": false
         },
         {
           "key": "C",
-          "text": "It goes down, because the code is better understood",
-          "correct": false
+          "text": "It rises: the earlier a bug is found, the cheaper it is to fix",
+          "correct": true
         },
         {
           "key": "D",
-          "text": "It depends only on who finds the bug",
+          "text": "It depends only on who finds the bug, not on when it is found",
           "correct": false
         }
       ],
@@ -5157,22 +5157,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "A person who leads the testing team",
+          "text": "A person who leads the testing team and assigns test cases",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Code that 'drives' the SUT by invoking it with test inputs and verifying that the behavior is as expected",
+          "text": "Code that invokes the SUT with test inputs and checks its behavior",
           "correct": true
         },
         {
           "key": "C",
-          "text": "A stub that replaces a dependency",
+          "text": "A stub that replaces a dependency of the SUT during testing",
           "correct": false
         },
         {
           "key": "D",
-          "text": "A tool that measures test coverage",
+          "text": "A tool that measures how much code the tests cover",
           "correct": false
         }
       ],
@@ -5195,7 +5195,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Testing the whole system against the requirements",
+          "text": "Testing the whole system against the requirements specification",
           "correct": false
         },
         {
@@ -5205,12 +5205,12 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Testing individual units such as methods or classes to ensure each piece works correctly",
+          "text": "Testing each individual unit such as a method or class on its own",
           "correct": true
         },
         {
           "key": "D",
-          "text": "Testing by end users in their own environment",
+          "text": "Testing by end users in their own environment before release",
           "correct": false
         }
       ],
@@ -5233,22 +5233,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Test class, test number, tester",
+          "text": "Test class, test number and the name of the tester",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Setup, action, cleanup",
+          "text": "Setup steps, the action performed and the cleanup",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Package, class, method",
+          "text": "Package, class and method of the code under test",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Unit being tested, description of the test inputs, expected outcome",
+          "text": "Unit tested, test inputs and expected outcome",
           "correct": true
         }
       ],
@@ -5271,22 +5271,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "It makes the test fail if the call did not throw an exception",
+          "text": "It fails the test if the call did not throw an exception",
           "correct": true
         },
         {
           "key": "B",
-          "text": "It rethrows the exception to JUnit",
+          "text": "It rethrows the caught exception so JUnit can report it",
           "correct": false
         },
         {
           "key": "C",
-          "text": "It marks the test as skipped",
+          "text": "It marks the test as skipped when no exception occurs",
           "correct": false
         },
         {
           "key": "D",
-          "text": "It resets the object for the next test",
+          "text": "It resets the `IntPair` object before the next test runs",
           "correct": false
         }
       ],
@@ -5309,22 +5309,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Because `Logic` has a constructor parameter",
+          "text": "`Logic` takes a constructor parameter, so it cannot be unit tested",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Because a bug in `DatabaseStorage` could affect the result, so `Logic` is not tested in isolation",
+          "text": "A bug in `DatabaseStorage` could change the result, so `Logic` is not isolated",
           "correct": true
         },
         {
           "key": "C",
-          "text": "Because the test uses assertions",
+          "text": "The test uses assertions, which unit tests should avoid",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Because unit tests may not create objects",
+          "text": "Unit tests may not create objects of other classes at all",
           "correct": false
         }
       ],
@@ -5347,8 +5347,8 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "It has the same interface as the component it replaces",
-          "correct": true
+          "text": "It must expose a simpler interface than the component it replaces",
+          "correct": false
         },
         {
           "key": "B",
@@ -5395,7 +5395,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "`@Disabled`",
+          "text": "`@BeforeTest`",
           "correct": false
         },
         {
@@ -5405,11 +5405,11 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "`@Tag`",
+          "text": "`@AfterEach`",
           "correct": false
         }
       ],
-      "explanation": "`@BeforeEach` runs before each test method and `@BeforeAll` once for the class. `@Disabled` switches a test off temporarily and `@Tag` labels tests.",
+      "explanation": "`@BeforeEach` runs before each test method, `@BeforeAll` once for the whole class and `@AfterEach` after each test method. `@BeforeTest` is not a JUnit 5 annotation.",
       "optional": true
     },
     {
@@ -5430,22 +5430,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "To make the tests run in parallel",
+          "text": "To make the tests run in parallel without sharing state",
           "correct": false
         },
         {
           "key": "B",
-          "text": "To test `ModelManager` more thoroughly",
+          "text": "To test `ModelManager` more thoroughly through `AddCommand`",
           "correct": false
         },
         {
           "key": "C",
-          "text": "To avoid writing assertions",
+          "text": "To avoid writing assertions in each test method",
           "correct": false
         },
         {
           "key": "D",
-          "text": "To test `AddCommand` in isolation from the real Model implementation",
+          "text": "To test `AddCommand` in isolation from the real `Model`",
           "correct": true
         }
       ],
@@ -5471,22 +5471,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "It tests `execute` with an invalid index on an unfiltered list and expects a `CommandException`",
+          "text": "It calls `execute` with an invalid index on an unfiltered list and expects an exception",
           "correct": true
         },
         {
           "key": "B",
-          "text": "The test is disabled until the index bug is fixed",
+          "text": "The test is disabled until the index bug in `execute` is fixed",
           "correct": false
         },
         {
           "key": "C",
-          "text": "It tests three different methods in one test",
+          "text": "It tests three methods — `execute`, `invalidIndex` and `throwsCommandException`",
           "correct": false
         },
         {
           "key": "D",
-          "text": "It is an integration test of the UI",
+          "text": "It is an integration test of the UI's handling of invalid list input",
           "correct": false
         }
       ],
@@ -5514,13 +5514,13 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "A model gives a simpler view of a complex entity because it captures only a selected aspect",
+          "text": "A model gives a simpler view by capturing only a selected aspect",
           "correct": true
         },
         {
           "key": "C",
-          "text": "Multiple models of the same entity may be needed to capture it fully",
-          "correct": true
+          "text": "A model should be complete enough that no second model is needed",
+          "correct": false
         },
         {
           "key": "D",
@@ -5623,22 +5623,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Models are drawn after coding, purely as documentation",
+          "text": "Models are drawn after coding, purely as documentation for maintainers",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Models are used only to communicate with customers",
+          "text": "Models are used only to communicate with customers, not developers",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Models are the primary engineering artifacts: the system is first created as models, which are then converted to code",
+          "text": "The system is first built as models, which are then converted to code",
           "correct": true
         },
         {
           "key": "D",
-          "text": "Code is written first and models are generated from it automatically",
+          "text": "Code is written first, and models are generated from it automatically",
           "correct": false
         }
       ],
@@ -5661,22 +5661,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "A programming language for generating models",
+          "text": "A programming language for writing models that are executed directly",
           "correct": false
         },
         {
           "key": "B",
-          "text": "A process for gathering requirements",
+          "text": "A process for gathering and documenting requirements",
           "correct": false
         },
         {
           "key": "C",
-          "text": "A tool for drawing diagrams",
+          "text": "A drawing tool for creating diagrams of a software design",
           "correct": false
         },
         {
           "key": "D",
-          "text": "A graphical notation to describe various aspects of a software system",
+          "text": "A graphical notation for describing aspects of a software system",
           "correct": true
         }
       ],
@@ -5701,22 +5701,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Multiple models of the same entity may be needed, each capturing a selected aspect",
+          "text": "Several models of one entity may be needed, each showing one aspect",
           "correct": true
         },
         {
           "key": "B",
-          "text": "Models are useful only as blueprints for code generation",
+          "text": "Models are useful only as blueprints for generating code",
           "correct": false
         },
         {
           "key": "C",
-          "text": "A single model should capture every aspect of a system",
+          "text": "A single model should capture all aspects of the system at once",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Class diagrams can show behavior as well as structure",
+          "text": "Class diagrams can show behavior over time as well as structure",
           "correct": false
         }
       ],
@@ -5787,7 +5787,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Associations, drawn as solid lines between the classes",
+          "text": "Associations, drawn as solid lines",
           "correct": true
         },
         {
@@ -5820,8 +5820,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "Association role",
-          "correct": true
+          "text": "Return type",
+          "correct": false
         },
         {
           "key": "C",
@@ -5830,11 +5830,11 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "Navigability",
-          "correct": true
+          "text": "Default value",
+          "correct": false
         }
       ],
-      "explanation": "Associations can show labels, roles, multiplicity and navigability to add more information.",
+      "explanation": "Associations can show labels, roles, multiplicity and navigability. Return types and default values belong to methods and attributes, not to associations.",
       "optional": false
     },
     {
@@ -5853,7 +5853,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Instance and class names are underlined, with a colon before the class name",
+          "text": "Names are underlined, written as `name:Class`",
           "correct": true
         },
         {
@@ -5863,8 +5863,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Multiplicities are omitted",
-          "correct": true
+          "text": "Multiplicities are shown on both ends of each link",
+          "correct": false
         },
         {
           "key": "D",
@@ -5929,7 +5929,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "A single object, shown either as `jake:Employee` or as `jake:Person`",
+          "text": "One object, shown as `jake:Employee` or as `jake:Person`",
           "correct": true
         },
         {
@@ -5969,22 +5969,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Three subclasses of `AddressBook`",
+          "text": "Three subclasses of `AddressBook` that store different data",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Three `AddressBook` objects, drawn in object-diagram notation",
+          "text": "Three `AddressBook` objects, in object notation",
           "correct": true
         },
         {
           "key": "C",
-          "text": "Three components of the architecture",
+          "text": "Three components of the architecture, one per layer",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Three methods of the `AddressBook` class",
+          "text": "Three methods of the `AddressBook` class, in call order",
           "correct": false
         }
       ],
@@ -6009,23 +6009,23 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "A `MainWindow` has several help windows but one command box",
+          "text": "Several `HelpWindow` objects, but just one `CommandBox`",
           "correct": false
         },
         {
           "key": "B",
-          "text": "`HelpWindow` is a subclass of `MainWindow`",
+          "text": "`HelpWindow` is a subclass of `MainWindow`, used at most once",
           "correct": false
         },
         {
           "key": "C",
-          "text": "A `MainWindow` is linked to at most one `HelpWindow` (possibly none) and to exactly one `CommandBox`",
-          "correct": true
+          "text": "`CommandBox` is optional, while `HelpWindow` is compulsory",
+          "correct": false
         },
         {
           "key": "D",
-          "text": "`CommandBox` is optional and `HelpWindow` is compulsory",
-          "correct": false
+          "text": "At most one `HelpWindow` (maybe none) and exactly one `CommandBox`",
+          "correct": true
         }
       ],
       "explanation": "These numbers are multiplicities, one of the decorations on an association: `0..1` means zero or one object, `1` means exactly one.",
@@ -6096,16 +6096,16 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Aggregation",
-          "correct": true
+          "text": "Concurrency",
+          "correct": false
         },
         {
           "key": "D",
-          "text": "Dependency",
-          "correct": true
+          "text": "Call sequence",
+          "correct": false
         }
       ],
-      "explanation": "A class diagram can show inheritance, compositions, aggregations and dependencies, as well as class-like entities such as enumerations, abstract classes and interfaces.",
+      "explanation": "A class diagram can show inheritance, compositions, aggregations and dependencies, as well as class-like entities such as enumerations, abstract classes and interfaces. The order of method calls belongs in sequence diagrams, and concurrency is not a relationship between classes.",
       "optional": false
     },
     {
@@ -6124,22 +6124,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "A Board must have at least three and at most five Snakes",
+          "text": "A Board has at least three and at most five Snakes",
           "correct": true
         },
         {
           "key": "B",
-          "text": "A Board can have any number of Snakes up to five",
+          "text": "A Board can have any number of Snakes, up to five",
           "correct": false
         },
         {
           "key": "C",
-          "text": "A Board can have two Snakes",
+          "text": "A Board can have two Snakes, or three when the game is long",
           "correct": false
         },
         {
           "key": "D",
-          "text": "A Snake can be on three to five Boards",
+          "text": "A Snake can be on three to five Boards at a time",
           "correct": false
         }
       ],
@@ -6162,7 +6162,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "`Mileage` — the total distance the car has travelled",
+          "text": "`Mileage` — the total distance that car has travelled so far",
           "correct": false
         },
         {
@@ -6172,12 +6172,12 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "`Licence` — the driver's licence details",
+          "text": "`Licence` — the details on the driver's driving licence",
           "correct": false
         },
         {
           "key": "D",
-          "text": "`Engine` — the engine fitted in the car",
+          "text": "`Engine` — the type of engine fitted in that car",
           "correct": false
         }
       ],
@@ -6200,22 +6200,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "With a special `association` keyword",
+          "text": "With a special `association` keyword placed before the class",
           "correct": false
         },
         {
           "key": "B",
-          "text": "As an interface implemented by both associated classes",
+          "text": "As an interface that both associated classes implement",
           "correct": false
         },
         {
           "key": "C",
-          "text": "As a normal class with variables referring to the two ends of the association",
+          "text": "As a normal class with variables for the two associated objects",
           "correct": true
         },
         {
           "key": "D",
-          "text": "It cannot be implemented; it exists only in diagrams",
+          "text": "It cannot be implemented in code; it exists only in UML diagrams",
           "correct": false
         }
       ],
@@ -6238,12 +6238,12 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "`<<interface>>` can be applied only to associations",
+          "text": "`<<interface>>` can be applied only to associations, not to classes",
           "correct": false
         },
         {
           "key": "B",
-          "text": "There is no difference; both are optional labels",
+          "text": "There is no difference; both are optional labels that tools ignore",
           "correct": false
         },
         {
@@ -6253,7 +6253,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "Removing `<<interface>>` turns the element into a regular class, whereas removing a stereotype does not change the element's type",
+          "text": "Removing `<<interface>>` changes the element's type; removing a stereotype does not",
           "correct": true
         }
       ],
@@ -6319,7 +6319,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "A stereotype, adding the meaning that a Command creates CommandResult objects",
+          "text": "A stereotype",
           "correct": true
         },
         {
@@ -6357,22 +6357,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "It is a build tool for Java GUIs",
+          "text": "A build tool for Java GUIs, used in place of Gradle",
           "correct": false
         },
         {
           "key": "B",
-          "text": "It is a technology for building Java-based GUIs that used to be part of Java but is now a third-party dependency",
+          "text": "A Java GUI technology, once part of Java, now a third-party dependency",
           "correct": true
         },
         {
           "key": "C",
-          "text": "It is the part of the JDK that replaced Swing and cannot be removed",
+          "text": "The part of the JDK that replaced Swing and cannot be removed",
           "correct": false
         },
         {
           "key": "D",
-          "text": "It is a testing framework for user interfaces",
+          "text": "A testing framework for user interfaces, run alongside JUnit",
           "correct": false
         }
       ],
@@ -6397,22 +6397,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Because Gradle cannot compile GUI code otherwise",
+          "text": "Gradle cannot compile any GUI code unless JavaFX is listed",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Because AB3 tests its UI with JavaFX",
+          "text": "AB3 tests its UI with JavaFX instead of JUnit",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Because JavaFX is a third-party dependency rather than a built-in part of Java",
+          "text": "JavaFX is a third-party dependency, not a built-in part of Java",
           "correct": true
         },
         {
           "key": "D",
-          "text": "Because JavaFX replaces the Java compiler",
+          "text": "JavaFX replaces the Java compiler for the UI classes",
           "correct": false
         }
       ],
@@ -6435,17 +6435,17 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Only `search(\"book\")`",
+          "text": "`search(\"book\")` and `search(\"book\", \"paper\")`, but not `search()`",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Only calls with at least one argument",
+          "text": "Calls passing a `String[]`, but not separate `String` arguments",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Only `search(new String[] {\"book\"})`",
+          "text": "`search(\"book\")` alone, as varargs takes exactly one value",
           "correct": false
         },
         {
@@ -6524,7 +6524,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Class `CheckLimit`, method `calculate()`",
+          "text": "Class `CheckLimit`, method `calculateLimit()`",
           "correct": false
         },
         {
@@ -6628,22 +6628,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Use nouns for things and verbs for actions",
+          "text": "Use nouns for things and verbs for actions, as in `retryCount`",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Related things should be named similarly",
+          "text": "Related things should be named similarly, and unrelated ones differently",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Keep names as short as possible",
+          "text": "Keep names as short as possible, ideally a single word",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Avoid foreign language words, slang, and names meaningful only in specific contexts or times",
+          "text": "Avoid slang and names meaningful only in a certain context or time",
           "correct": true
         }
       ],
@@ -6666,22 +6666,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Related things are named differently and an unrelated thing is named similarly",
+          "text": "Related things are named differently, unrelated things similarly",
           "correct": true
         },
         {
           "key": "B",
-          "text": "The names use camelCase",
+          "text": "The names use camelCase instead of the required snake_case",
           "correct": false
         },
         {
           "key": "C",
-          "text": "The names are too long",
+          "text": "The names are too long and should be abbreviated",
           "correct": false
         },
         {
           "key": "D",
-          "text": "The names contain colour words",
+          "text": "The names contain colour words, which are ambiguous",
           "correct": false
         }
       ],
@@ -6704,22 +6704,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Shorter is always better",
+          "text": "Shorter is better, since short names are quicker to read and type",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Lengthy names are best avoided, but names that are too short are even worse",
+          "text": "Avoid lengthy names, but names that are too short are even worse",
           "correct": true
         },
         {
           "key": "C",
-          "text": "Longer is always better",
+          "text": "Longer is always better, as long names explain more",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Length does not matter if names are unique",
+          "text": "Length does not matter, as long as names are unique",
           "correct": false
         }
       ],
@@ -6858,22 +6858,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Linters are a subset of static analyzers that aim to locate areas where code can be made 'cleaner'",
-          "correct": true
+          "text": "Static analyzers are a subset of linters that also run the code",
+          "correct": false
         },
         {
           "key": "B",
-          "text": "Static analyzers are a subset of linters",
+          "text": "Linters are dynamic analysis tools that watch the program run",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Linters are dynamic analysis tools",
-          "correct": false
+          "text": "Linters are a subset of static analyzers, focused on making code cleaner",
+          "correct": true
         },
         {
           "key": "D",
-          "text": "They are unrelated kinds of tools",
+          "text": "They are unrelated: linters format code, analyzers find bugs",
           "correct": false
         }
       ],
@@ -6899,22 +6899,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Both are static analysis",
+          "text": "Both are static analysis, since neither changes the code",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Checkstyle is static analysis; JaCoCo's coverage data comes from executing the code",
+          "text": "Checkstyle is static analysis; JaCoCo's data comes from running the code",
           "correct": true
         },
         {
           "key": "C",
-          "text": "Both are dynamic analysis",
+          "text": "Both are dynamic analysis, since both run during the build",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Checkstyle is dynamic analysis; JaCoCo is static analysis",
+          "text": "Checkstyle is dynamic analysis; JaCoCo is static analysis of tests",
           "correct": false
         }
       ],
@@ -6937,22 +6937,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Running the code to see whether it fails",
+          "text": "Running the code to see whether it can fail on unusual inputs",
           "correct": false
         },
         {
           "key": "B",
-          "text": "A meeting to assign coding tasks",
+          "text": "A meeting where the team lead assigns the next coding tasks",
           "correct": false
         },
         {
           "key": "C",
-          "text": "The systematic examination of code with the intention of finding where it can be improved",
+          "text": "A systematic examination of code to find where it can be improved",
           "correct": true
         },
         {
           "key": "D",
-          "text": "Rewriting a colleague's code",
+          "text": "Rewriting a colleague's code in your own preferred style",
           "correct": false
         }
       ],
@@ -6990,7 +6990,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "The driver writes code while the observer (navigator) reviews each line as it is typed; they switch roles frequently",
+          "text": "One drives (writes code), the other navigates (reviews each line); they swap frequently",
           "correct": true
         }
       ],
@@ -7066,8 +7066,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "They do not require test drivers or stubs",
-          "correct": true
+          "text": "They can measure the code's performance under realistic load",
+          "correct": false
         },
         {
           "key": "D",
@@ -7075,7 +7075,7 @@ globalThis.COURSE_QUESTIONS = {
           "correct": false
         }
       ],
-      "explanation": "Reviews can examine things testing cannot and need no test scaffolding. Their disadvantage is that they are a manual process and therefore error-prone.",
+      "explanation": "Reviews can examine things testing cannot, such as non-code artifacts and incomplete code, and need no test scaffolding. They cannot measure run-time behavior such as performance, and they are a manual process and therefore error-prone.",
       "optional": false
     },
     {
@@ -7099,17 +7099,17 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "A greenfield project, because the payment feature is entirely new",
+          "text": "A greenfield project, because the payment feature is brand new",
           "correct": false
         },
         {
           "key": "C",
-          "text": "A greenfield project, because new requirements must be gathered",
+          "text": "A greenfield project, because new requirements have to be gathered",
           "correct": false
         },
         {
           "key": "D",
-          "text": "A brownfield project, because the stakeholders are already known",
+          "text": "A brownfield project, because the stakeholders are already known to the team",
           "correct": false
         }
       ],
@@ -7137,8 +7137,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "The developers building the product",
-          "correct": true
+          "text": "A company with no link to the product or its users",
+          "correct": false
         },
         {
           "key": "C",
@@ -7147,11 +7147,11 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "The sponsor paying for the product",
-          "correct": true
+          "text": "A programming language the product happens to be written in",
+          "correct": false
         }
       ],
-      "explanation": "A stakeholder is any individual or organization involved in, or potentially affected by, the project. That covers users and sponsors as well as less obvious parties such as developers and regulators.",
+      "explanation": "A stakeholder is any individual or organization involved in, or potentially affected by, the project: users, developers and sponsors, and less obvious parties such as regulators. An unrelated company is neither involved nor affected, and a programming language is not an individual or organization.",
       "optional": false
     },
     {
@@ -7213,7 +7213,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "They take longer to implement than functional requirements",
+          "text": "They take longer to implement than the functional requirements do",
           "correct": false
         },
         {
@@ -7223,12 +7223,12 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "They are usually more numerous than functional requirements",
+          "text": "They are usually far more numerous than functional requirements",
           "correct": false
         },
         {
           "key": "D",
-          "text": "They cannot be changed once the design has started",
+          "text": "They cannot be changed once the design work on the product has started",
           "correct": false
         }
       ],
@@ -7289,22 +7289,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "The interface should have a modern look and feel.",
+          "text": "The interface should have a modern look and feel on all devices.",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Error messages should be helpful.",
+          "text": "Error messages should be helpful and friendly to every user.",
           "correct": false
         },
         {
           "key": "C",
-          "text": "The system should be usable by a novice.",
+          "text": "The system should be easy for a novice to use within a short time.",
           "correct": false
         },
         {
           "key": "D",
-          "text": "The app should launch within three seconds on a five-year-old phone.",
+          "text": "The app should start within 3 seconds on a five-year-old phone.",
           "correct": true
         }
       ],
@@ -7332,17 +7332,17 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
+          "text": "Developers prefer to keep adding features once coding has begun",
+          "correct": false
+        },
+        {
+          "key": "C",
           "text": "The world the product lives in changes",
           "correct": true
         },
         {
-          "key": "C",
-          "text": "The team learns what things actually cost",
-          "correct": true
-        },
-        {
           "key": "D",
-          "text": "Requirements are only written down after the product is delivered",
+          "text": "Requirements are written down after the product is delivered",
           "correct": false
         }
       ],
@@ -7365,23 +7365,23 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Priorities must be revisited, because the change is also a decision about what will not be built",
-          "correct": true
+          "text": "The specification no longer needs to be kept up to date after this",
+          "correct": false
         },
         {
           "key": "B",
-          "text": "The specification no longer needs to be kept up to date",
+          "text": "The new requirement automatically takes the lowest priority in the list",
           "correct": false
         },
         {
           "key": "C",
-          "text": "The new requirement automatically takes the lowest priority",
+          "text": "Earlier requirements were gathered incorrectly and must be redone",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Earlier requirements were gathered incorrectly",
-          "correct": false
+          "text": "Priorities must be revisited, as it also decides what will not be built",
+          "correct": true
         }
       ],
       "explanation": "Every change is also a decision about what will not be built: a late requirement competes with those already agreed, so priorities are revisited rather than settled once. An out-of-date specification becomes misleading, so it must still be maintained.",
@@ -7405,22 +7405,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "A functional requirement, because it concerns storing persons",
+          "text": "A functional requirement, because it concerns storing persons in the app",
           "correct": false
         },
         {
           "key": "B",
-          "text": "A non-functional requirement, because it constrains how the system operates",
+          "text": "A non-functional requirement, as it constrains how the system operates",
           "correct": true
         },
         {
           "key": "C",
-          "text": "A user story, because it mentions typical usage",
+          "text": "A user story, because it mentions typical usage by the target user",
           "correct": false
         },
         {
           "key": "D",
-          "text": "A glossary entry, because it defines a limit",
+          "text": "A glossary entry, because it defines a numeric limit for the product",
           "correct": false
         }
       ],
@@ -7443,22 +7443,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "It needs at least five participants to be effective",
+          "text": "It needs at least five participants, or too few ideas will be produced",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Only the most experienced people should take part",
+          "text": "Only the most experienced people should take part, to save time",
           "correct": false
         },
         {
           "key": "C",
-          "text": "All ideas are welcome; the aim is to generate ideas, not to validate them",
+          "text": "All ideas are welcome; the aim is to generate ideas, not validate them",
           "correct": true
         },
         {
           "key": "D",
-          "text": "It is mainly a way to eliminate bad ideas early",
+          "text": "It is mainly a way to eliminate bad ideas early, before design",
           "correct": false
         }
       ],
@@ -7650,8 +7650,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "To compare multiple alternatives on a small scale before committing to one",
-          "correct": true
+          "text": "To replace requirements gathering once users have seen it",
+          "correct": false
         },
         {
           "key": "D",
@@ -7683,22 +7683,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Requirements about legal compliance",
+          "text": "Requirements about legal and regulatory compliance",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Requirements about data storage volumes",
+          "text": "Requirements about data storage volumes and growth",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Requirements related to how users interact with the system",
+          "text": "Requirements about how users interact with the system",
           "correct": true
         },
         {
           "key": "D",
-          "text": "Requirements about the development schedule",
+          "text": "Requirements about the development schedule and budget",
           "correct": false
         }
       ],
@@ -7736,7 +7736,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "Gathering tells you what people said; validating tells you whether what you noted is what they meant",
+          "text": "Gathering records what people said; validating checks it is what they meant",
           "correct": true
         }
       ],
@@ -7759,22 +7759,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Treat it as not ready: record it as an open question or put a prototype in front of users next",
+          "text": "Treat it as not ready: log an open question or prototype it next",
           "correct": true
         },
         {
           "key": "B",
-          "text": "Drop the requirement as out of scope",
+          "text": "Drop the requirement as out of scope, and revisit it in the next release",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Implement the developers' interpretation and adjust later",
+          "text": "Implement the developers' interpretation and adjust it later",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Split it into several user stories with the same wording",
+          "text": "Split it into several user stories that keep the same wording",
           "correct": false
         }
       ],
@@ -7835,7 +7835,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "It does not follow the role–function–benefit format",
+          "text": "It does not follow the role–function–benefit format of a user story",
           "correct": false
         },
         {
@@ -7845,12 +7845,12 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "It is not written from the perspective of a user or customer of the system",
+          "text": "It is not written from a user's or customer's perspective",
           "correct": true
         },
         {
           "key": "D",
-          "text": "It is too short to estimate",
+          "text": "It is too short to estimate the effort reliably",
           "correct": false
         }
       ],
@@ -7955,22 +7955,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "In the level of detail: they give only enough to make a reasonably low-risk estimate",
+          "text": "In detail: they give just enough for a reasonably low-risk estimate",
           "correct": true
         },
         {
           "key": "B",
-          "text": "They must be written by the customer",
+          "text": "They are written by the customer rather than by the developers",
           "correct": false
         },
         {
           "key": "C",
-          "text": "They can only express functional requirements",
+          "text": "They can only express functional requirements, not NFRs",
           "correct": false
         },
         {
           "key": "D",
-          "text": "They are written after the feature is implemented",
+          "text": "They are written after the feature is implemented, as a record of it",
           "correct": false
         }
       ],
@@ -8036,12 +8036,12 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "A list of features grouped by order of delivery",
+          "text": "A list of the product's features, grouped by their order of delivery",
           "correct": false
         },
         {
           "key": "B",
-          "text": "A chronological narrative of a persona's interaction with the product, formed by scenarios",
+          "text": "A chronological story of a persona's interaction with the product",
           "correct": true
         },
         {
@@ -8084,8 +8084,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Several terms are used for the same concept and one must be chosen",
-          "correct": true
+          "text": "A term is so common that every stakeholder already uses it the same way",
+          "correct": false
         },
         {
           "key": "D",
@@ -8112,12 +8112,12 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "In the glossary",
+          "text": "In the glossary, next to the terms they use",
           "correct": false
         },
         {
           "key": "B",
-          "text": "In the feature list",
+          "text": "In the feature list, under each feature",
           "correct": false
         },
         {
@@ -8127,7 +8127,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "In the product vision",
+          "text": "In the product vision statement",
           "correct": false
         }
       ],
@@ -8152,17 +8152,17 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "User stories must not mention benefits for essential features",
+          "text": "Benefits can be left out only for essential features",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Functional requirements never have benefits",
+          "text": "Functional requirements do not have benefits worth recording",
           "correct": false
         },
         {
           "key": "C",
-          "text": "A story without a benefit is an epic",
+          "text": "A story without a benefit counts as an epic, to be split later",
           "correct": false
         },
         {
@@ -8190,12 +8190,12 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Code needs to be read, understood and modified by other developers — and later by yourself as a 'stranger'",
+          "text": "Others must read and change it, as will you once you have forgotten it",
           "correct": true
         },
         {
           "key": "B",
-          "text": "Readable code always runs faster than unreadable code",
+          "text": "Readable code always runs faster, since the compiler optimizes it better",
           "correct": false
         },
         {
@@ -8205,7 +8205,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "Readable code does not need testing",
+          "text": "Readable code does not need testing, so it saves time",
           "correct": false
         }
       ],
@@ -8229,22 +8229,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Keep methods under 10 lines; never nest conditionals",
+          "text": "Keep methods under 10 lines and never nest one conditional inside another",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Consider shortening methods beyond about 30 LoC; avoid deep nesting, especially arrowhead-style code",
-          "correct": true
-        },
-        {
-          "key": "C",
-          "text": "Keep methods under 100 lines; allow up to six levels of indentation",
+          "text": "Keep methods under 100 lines, and allow up to six levels of indentation",
           "correct": false
         },
         {
+          "key": "C",
+          "text": "Consider shortening methods over about 30 LoC; avoid deep (arrowhead) nesting",
+          "correct": true
+        },
+        {
           "key": "D",
-          "text": "Method length does not matter; only nesting depth does",
+          "text": "Method length does not matter as long as nesting stays below ten levels",
           "correct": false
         }
       ],
@@ -8277,7 +8277,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Compute intermediate booleans with meaningful names first, then return a simple expression",
+          "text": "Compute named intermediate booleans, then return a simple expression",
           "correct": true
         },
         {
@@ -8348,8 +8348,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "Using parentheses or braces to show grouping even where they can be skipped",
-          "correct": true
+          "text": "Relying on operator precedence so that unneeded parentheses can be dropped",
+          "correct": false
         },
         {
           "key": "C",
@@ -8362,7 +8362,7 @@ globalThis.COURSE_QUESTIONS = {
           "correct": false
         }
       ],
-      "explanation": "Explicit conversions, explicit grouping and enumerations make intent obvious. Encoding states as bare integers hides their meaning; an enum such as `SystemState` is preferred.",
+      "explanation": "Explicit conversions, explicit grouping and enumerations make intent obvious. Dropping parentheses that show grouping, or encoding states as bare integers, hides meaning; an enum such as `SystemState` is preferred.",
       "optional": false
     },
     {
@@ -8386,8 +8386,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "Multiple statements on the same line",
-          "correct": true
+          "text": "Splitting a long method into well-named smaller methods",
+          "correct": false
         },
         {
           "key": "C",
@@ -8405,7 +8405,7 @@ globalThis.COURSE_QUESTIONS = {
           "correct": true
         }
       ],
-      "explanation": "The course lists unused parameters, similar things that look different, different things that look similar, multiple statements per line and data flow anomalies. Header comments are encouraged.",
+      "explanation": "The course lists unused parameters, similar things that look different, different things that look similar, multiple statements per line and data flow anomalies. Header comments and splitting long methods into smaller ones are encouraged.",
       "optional": false
     },
     {
@@ -8472,12 +8472,12 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Hand-optimized code can be harder for the compiler to optimize",
-          "correct": true
+          "text": "Optimized code can never be tested",
+          "correct": false
         },
         {
           "key": "D",
-          "text": "Optimized code can never be tested",
+          "text": "Compilers refuse to optimize code that has not been profiled first",
           "correct": false
         }
       ],
@@ -8500,22 +8500,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Correctness takes priority over optimization, although optimizing is sometimes necessary",
-          "correct": true
-        },
-        {
-          "key": "B",
-          "text": "Code should never be optimized",
+          "text": "Code should never be optimized, since compilers do it better",
           "correct": false
         },
         {
+          "key": "B",
+          "text": "Correctness comes before speed, though optimizing is sometimes needed",
+          "correct": true
+        },
+        {
           "key": "C",
-          "text": "Performance should be addressed first so later work is not wasted",
+          "text": "Performance should be addressed first so that later work is not wasted",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Optimization and correctness should be tackled in the same step",
+          "text": "Optimization and correctness should often be tackled in the same step",
           "correct": false
         }
       ],
@@ -8619,17 +8619,17 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "All error handling moves to the end of the method",
+          "text": "All error handling moves to the end of the method, after the main path",
           "correct": false
         },
         {
           "key": "C",
-          "text": "The method no longer needs to handle unusual cases",
+          "text": "The method no longer needs to handle unusual cases at all",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Unusual cases are handled as soon as they are detected, leaving the happy path un-nested and prominent",
+          "text": "Unusual cases are dealt with at once, keeping the happy path un-nested",
           "correct": true
         }
       ],
@@ -8652,22 +8652,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Use it to detect an error, such as raising an exception for unexpected input",
+          "text": "Use it to detect errors, e.g. throw an exception for unexpected input",
           "correct": true
         },
         {
           "key": "B",
-          "text": "Use it to handle \"blue\", so one case label can be saved",
+          "text": "Use it to handle \"blue\", so that one case label can be saved",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Omit it, because every valid input already has a case",
+          "text": "Omit it, because every valid input already has its own `case` label",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Use it to repeat the action for \"red\" as a safe fallback",
+          "text": "Use it to repeat the action for \"red\" as a safe fallback for typos",
           "correct": false
         }
       ],
@@ -8690,22 +8690,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "It uses a magic number",
+          "text": "It uses a magic number instead of a named constant",
           "correct": false
         },
         {
           "key": "B",
-          "text": "It reuses a formal parameter as a local variable for a different purpose",
+          "text": "It reuses a parameter as a local variable for another purpose",
           "correct": true
         },
         {
           "key": "C",
-          "text": "It has an empty catch block",
+          "text": "It should return `int` because areas are whole numbers",
           "correct": false
         },
         {
           "key": "D",
-          "text": "It violates SLAP",
+          "text": "It violates SLAP by mixing abstraction levels",
           "correct": false
         }
       ],
@@ -8773,7 +8773,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "A method is called from ten different places",
+          "text": "A utility method is called from ten different places in the code",
           "correct": false
         },
         {
@@ -8783,7 +8783,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "A system-wide timeout value is defined separately in several files",
+          "text": "A system-wide timeout value is defined in several files",
           "correct": true
         },
         {
@@ -8849,7 +8849,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "A WHAT comment lets the reader compare the specification with the implementation and spot a bug",
+          "text": "A WHAT comment lets the reader spot that the code does not match the intent",
           "correct": true
         },
         {
@@ -8859,12 +8859,12 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "HOW comments are more useful than WHAT comments",
+          "text": "HOW comments are more useful than WHAT comments for spotting bugs",
           "correct": false
         },
         {
           "key": "D",
-          "text": "The comment should be changed to describe trim() step by step",
+          "text": "The comment should be changed to describe what `trim()` does step by step",
           "correct": false
         }
       ],
@@ -8889,17 +8889,17 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "It runs `HelpCommand`, following \"make the happy path prominent\"",
+          "text": "It runs `HelpCommand` for any unknown word, following \"make the happy path prominent\"",
           "correct": false
         },
         {
           "key": "B",
-          "text": "It throws a `ParseException` for an unknown command, following \"use the default branch to detect errors\"",
+          "text": "It throws a `ParseException`, following \"use the default branch to detect errors\"",
           "correct": true
         },
         {
           "key": "C",
-          "text": "It runs the last command in the list, following KISS",
+          "text": "It runs the last command in the list, following \"keep it simple, stupid\"",
           "correct": false
         },
         {
@@ -8929,17 +8929,17 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Premature optimization",
+          "text": "Premature optimization of the person lookup and deletion",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Arrowhead-style nesting",
+          "text": "Arrowhead-style nesting of the conditions",
           "correct": false
         },
         {
           "key": "C",
-          "text": "A guard clause that keeps the happy path prominent",
+          "text": "A guard clause, keeping the happy path prominent",
           "correct": true
         },
         {
@@ -9008,17 +9008,17 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Renaming a method and extracting a helper, in small steps, without changing external behavior",
+          "text": "Renaming a method and extracting a helper without changing behavior",
           "correct": true
         },
         {
           "key": "B",
-          "text": "Fixing a defect that produces a wrong total",
+          "text": "Fixing a defect that produces a wrong total in the invoice",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Adding an export feature while tidying nearby code",
+          "text": "Adding an export feature while tidying the code around it",
           "correct": false
         },
         {
@@ -9056,8 +9056,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "It can change the number of methods or classes",
-          "correct": true
+          "text": "It always keeps the number of methods and classes the same",
+          "correct": false
         },
         {
           "key": "D",
@@ -9094,16 +9094,16 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Inline Method",
+          "text": "Replace Nested Conditional with Guard Clauses",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Split Loop",
+          "text": "Consolidate Conditional Expression",
           "correct": false
         }
       ],
-      "explanation": "Consolidate Duplicate Conditional Fragments applies when the same fragment is in all branches of a conditional: it is moved outside. Extract Method turns a groupable fragment into a method whose name explains its purpose.",
+      "explanation": "Consolidate Duplicate Conditional Fragments applies when the same fragment is in all branches of a conditional: it is moved outside. Extract Method turns a groupable fragment into a method; Consolidate Conditional Expression merges conditions that lead to the same result; guard clauses flatten nested conditionals.",
       "optional": false
     },
     {
@@ -9122,22 +9122,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "A code smell is a compile-time warning",
+          "text": "A code smell is a compile-time warning issued by the IDE",
           "correct": false
         },
         {
           "key": "B",
-          "text": "A code smell always indicates a bug",
+          "text": "A code smell always indicates a bug, so it must be fixed at once",
           "correct": false
         },
         {
           "key": "C",
-          "text": "A code smell is a surface indication that usually, but not always, corresponds to a deeper problem",
+          "text": "A surface sign that usually, though not always, points to a deeper problem",
           "correct": true
         },
         {
           "key": "D",
-          "text": "A code smell can only be found by profiling",
+          "text": "A code smell can only be found by profiling the running program",
           "correct": false
         }
       ],
@@ -9198,7 +9198,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Periodic refactoring is a good way to pay off technical debt a code base has accumulated",
+          "text": "Periodic refactoring is a good way to pay off technical debt",
           "correct": true
         },
         {
@@ -9276,22 +9276,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "To report invalid user input in a friendly way",
+          "text": "To report invalid user input to the user in a friendly way",
           "correct": false
         },
         {
           "key": "B",
-          "text": "To replace unit tests in production code",
+          "text": "To replace unit tests by checking results in production code",
           "correct": false
         },
         {
           "key": "C",
-          "text": "To define assumptions about the program state so that the runtime can verify them",
+          "text": "To state assumptions about program state for the runtime to verify",
           "correct": true
         },
         {
           "key": "D",
-          "text": "To recover from missing files at run time",
+          "text": "To recover from missing files and other problems at run time",
           "correct": false
         }
       ],
@@ -9314,23 +9314,23 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Because assertion failures are caused by invalid user input",
+          "text": "Assertion failures are caused by invalid user input, which is rejected",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Because assertions are expensive to evaluate",
+          "text": "Assertions are expensive to evaluate, so they are checked once",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Because Java cannot continue after any error",
-          "correct": false
+          "text": "It signals a possible bug, and stopping early is safer",
+          "correct": true
         },
         {
           "key": "D",
-          "text": "Because the failure indicates a possible bug, and the sooner execution stops the safer",
-          "correct": true
+          "text": "Java cannot continue after any error, so it always terminates",
+          "correct": false
         }
       ],
       "explanation": "An assertion failure means the code has reached a state that violates an assumption — a possible bug — so stopping early is the safer response.",
@@ -9362,8 +9362,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "They can be disabled without modifying the code",
-          "correct": true
+          "text": "Disabling them requires removing the `assert` lines from the code",
+          "correct": false
         },
         {
           "key": "D",
@@ -9390,22 +9390,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Both check a condition, but JUnit assertions are more powerful, customized for testing, and not disabled by default",
-          "correct": true
-        },
-        {
-          "key": "B",
-          "text": "Both are disabled by default",
+          "text": "Both are disabled by default and enabled with the same `-ea` flag",
           "correct": false
         },
         {
-          "key": "C",
+          "key": "B",
           "text": "Java `assert` is for test code; JUnit assertions are for functional code",
           "correct": false
         },
         {
+          "key": "C",
+          "text": "JUnit assertions are more powerful, made for testing and not disabled by default",
+          "correct": true
+        },
+        {
           "key": "D",
-          "text": "JUnit assertions are compiled into Java `assert` statements",
+          "text": "JUnit assertions are compiled into Java `assert` statements, so they behave alike",
           "correct": false
         }
       ],
@@ -9428,22 +9428,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "The message after the colon is not allowed",
+          "text": "The message after the colon is not allowed in an `assert`",
           "correct": false
         },
         {
           "key": "B",
-          "text": "The file will not be written when assertions are disabled",
+          "text": "`writeFile()` is never called when assertions are disabled",
           "correct": true
         },
         {
           "key": "C",
-          "text": "`assert` cannot call a method",
+          "text": "`assert` cannot call a method that has side effects",
           "correct": false
         },
         {
           "key": "D",
-          "text": "It will always throw an exception",
+          "text": "It will always throw an exception when the file is written",
           "correct": false
         }
       ],
@@ -9471,12 +9471,12 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "Assertions must have been disabled",
+          "text": "Assertions must have been disabled when the app was built",
           "correct": false
         },
         {
           "key": "C",
-          "text": "The program has a bug: invalid user input should have been handled with an exception, not left to an assertion",
+          "text": "A bug: invalid user input should have been handled with an exception",
           "correct": true
         },
         {
@@ -9549,23 +9549,23 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Both are user errors, so either mechanism would do",
+          "text": "Both are user errors, so either mechanism would do; the choice is style",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Exceptions cannot be thrown from private methods",
+          "text": "Exceptions cannot be thrown from private methods, so `assert` is used",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Assertions are faster than exceptions, so they are used in private methods",
-          "correct": false
+          "text": "A bad index is a user mistake; a null `personToEdit` there means a programmer mistake",
+          "correct": true
         },
         {
           "key": "D",
-          "text": "A bad index is a user mistake (exception); a null `personToEdit` at that point could only be a programmer mistake (assertion)",
-          "correct": true
+          "text": "Assertions are faster than exceptions, so private methods should use them for checks",
+          "correct": false
         }
       ],
       "explanation": "Exceptions handle unusual conditions created by the user or environment; assertions verify assumptions that hold unless the programmer has made an error. `createEditedPerson` is only reached after `execute` has validated the index.",
@@ -9589,22 +9589,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "They are not verified, because Java disables assertions unless `-ea` is passed",
-          "correct": true
-        },
-        {
-          "key": "B",
-          "text": "They are converted to exceptions automatically",
+          "text": "They are converted to exceptions automatically at run time",
           "correct": false
         },
         {
+          "key": "B",
+          "text": "They are not verified, since assertions are off unless `-ea` is given",
+          "correct": true
+        },
+        {
           "key": "C",
-          "text": "They are checked, because the JAR was built with Gradle",
+          "text": "They are checked, because the JAR was built with Gradle's `check` task",
           "correct": false
         },
         {
           "key": "D",
-          "text": "They cause the app to refuse to start",
+          "text": "They make the app refuse to start until `-ea` is supplied",
           "correct": false
         }
       ],
@@ -9627,12 +9627,12 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "The classes in a system and the associations among them",
+          "text": "The classes in a system and the associations among them over time",
           "correct": false
         },
         {
           "key": "B",
-          "text": "The interactions between various entities in a system, in a specific scenario",
+          "text": "The interactions between entities in one specific scenario",
           "correct": true
         },
         {
@@ -9698,22 +9698,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "`Logic` is running in a parallel thread",
+          "text": "`Logic` is running the call in a separate, parallel thread",
           "correct": false
         },
         {
           "key": "B",
-          "text": "`Logic` creates another instance of `Logic`",
+          "text": "`Logic` creates another instance of `Logic` to handle the call",
           "correct": false
         },
         {
           "key": "C",
-          "text": "One of the `Logic` object's methods is calling another of its own methods",
+          "text": "A `Logic` method calling another method of the same object",
           "correct": true
         },
         {
           "key": "D",
-          "text": "A loop that repeats the previous messages",
+          "text": "A loop that repeats all the previous messages to `Logic`",
           "correct": false
         }
       ],
@@ -9739,22 +9739,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "To show the class structure of the Logic component",
+          "text": "To show the class structure of the Logic component and its parser",
           "correct": false
         },
         {
           "key": "B",
-          "text": "To show where the Logic component is deployed",
+          "text": "To show where the Logic component is deployed at run time",
           "correct": false
         },
         {
           "key": "C",
-          "text": "To show every possible command the parser accepts",
+          "text": "To show every possible command that the parser accepts",
           "correct": false
         },
         {
           "key": "D",
-          "text": "To show how objects interact in one specific scenario — executing a particular delete command",
+          "text": "To trace how objects interact when one delete command runs",
           "correct": true
         }
       ],
@@ -9782,17 +9782,17 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "A diagram of boxes and arrows drawn before coding starts",
+          "text": "A diagram of boxes and arrows that is drawn before coding starts",
           "correct": false
         },
         {
           "key": "C",
-          "text": "The complete set of classes and methods in a system",
+          "text": "The complete set of classes and methods that make up a system",
           "correct": false
         },
         {
           "key": "D",
-          "text": "The choice of programming language and IDE",
+          "text": "The choice of programming language, IDE and build tool for a project",
           "correct": false
         }
       ],
@@ -9906,8 +9906,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Deployability — how easily a new version reaches users",
-          "correct": true
+          "text": "Deployability — how many machines it is spread across",
+          "correct": false
         },
         {
           "key": "D",
@@ -9915,7 +9915,7 @@ globalThis.COURSE_QUESTIONS = {
           "correct": false
         }
       ],
-      "explanation": "The listed attributes are modifiability, performance (how quickly it responds), reliability, security (protecting data and resisting misuse) and deployability.",
+      "explanation": "The listed attributes are modifiability, performance (how quickly it responds), reliability, security (protecting data and resisting misuse) and deployability (how easily a new version reaches users).",
       "optional": false
     },
     {
@@ -9934,22 +9934,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Drawing diagrams in a standard notation",
+          "text": "Drawing diagrams in a standard notation that all stakeholders understand",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Choosing between UML tools",
+          "text": "Choosing between UML tools, since each supports different diagrams",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Quality attributes often conflict, so no architecture is best on every attribute",
+          "text": "Quality attributes conflict, so no design is best on every attribute",
           "correct": true
         },
         {
           "key": "D",
-          "text": "Architecture cannot be changed after the first release",
+          "text": "Architecture cannot be changed after the first release, so it must be perfect",
           "correct": false
         }
       ],
@@ -9972,7 +9972,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "The architecture has failed and should be replaced",
+          "text": "The architecture has failed and should be replaced before more changes",
           "correct": false
         },
         {
@@ -9982,12 +9982,12 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "The field should be stored in `Ui` only",
+          "text": "The field should be stored in `Ui` only, so one component changes",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Not necessarily a failure: some changes genuinely cross several responsibilities",
+          "text": "Not necessarily a failure: some changes cross several responsibilities",
           "correct": true
         }
       ],
@@ -10010,12 +10010,12 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "An interface is the agreement stating how the rest of the system may use a component",
+          "text": "An interface states how the rest of the system may use a component",
           "correct": true
         },
         {
           "key": "B",
-          "text": "A dependency arrow always represents a method call",
+          "text": "A dependency arrow always represents a method call between components",
           "correct": false
         },
         {
@@ -10025,7 +10025,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "A component should be as small as a single class",
+          "text": "A component should be as small as a single class, so it may be replaced easily",
           "correct": false
         }
       ],
@@ -10139,11 +10139,11 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "Both are meant for large systems",
-          "correct": true
+          "text": "Both are meant only for small, single-team systems",
+          "correct": false
         }
       ],
-      "explanation": "Neither is a notation: 4+1 organizes different kinds of architectural information and C4 gives zoom levels for static structure, and both can use UML or informal boxes and arrows.",
+      "explanation": "Neither is a notation: 4+1 organizes different kinds of architectural information and C4 gives zoom levels for static structure, and both can use UML or informal boxes and arrows. Both are meant for large systems.",
       "optional": false
     },
     {
@@ -10245,22 +10245,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "The Logic component's deployment view",
+          "text": "The Logic component's deployment view, showing where it runs",
           "correct": false
         },
         {
           "key": "B",
-          "text": "The interface: the agreement on how the rest of the system may use the component",
+          "text": "Its interface: the agreement on how other components may use it",
           "correct": true
         },
         {
           "key": "C",
-          "text": "A dependency of the Logic component on the UI",
+          "text": "A dependency of the Logic component on the UI, which may call it",
           "correct": false
         },
         {
           "key": "D",
-          "text": "A detailed design decision private to the component",
+          "text": "A detailed design decision that is private to the component",
           "correct": false
         }
       ],
@@ -10283,22 +10283,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Displaying error messages to the user",
+          "text": "Displaying error messages to the user as soon as they occur",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Saving the user's data to a file",
+          "text": "Saving the user's data to a file so that it survives a restart",
           "correct": false
         },
         {
           "key": "C",
-          "text": "The deliberate recording of certain information during a program execution for future reference",
+          "text": "Recording information during execution for future reference",
           "correct": true
         },
         {
           "key": "D",
-          "text": "Stepping through a program with a debugger",
+          "text": "Stepping through a program with a debugger, one line at a time",
           "correct": false
         }
       ],
@@ -10321,23 +10321,23 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "It is hidden from the users",
+          "text": "It is hidden from the users, so they cannot tamper with it",
           "correct": false
         },
         {
           "key": "B",
-          "text": "It is hard to open without special tools",
+          "text": "It is hard to open without special tools, which protects it",
           "correct": false
         },
         {
           "key": "C",
-          "text": "It records everything that happens",
-          "correct": false
+          "text": "It does not prevent problems; it explains them afterwards",
+          "correct": true
         },
         {
           "key": "D",
-          "text": "It does not prevent problems, but helps in understanding what went wrong after the fact",
-          "correct": true
+          "text": "It records everything that happens, down to each variable",
+          "correct": false
         }
       ],
       "explanation": "Logs can be used to find out how the system behaved before and during an incident, so that action can be taken to prevent a recurrence.",
@@ -10359,7 +10359,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "It is not written to the log file, because `INFO` is a lower level than `WARNING`",
+          "text": "It is never logged, as `INFO` is below `WARNING`",
           "correct": true
         },
         {
@@ -10369,12 +10369,12 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "It throws an exception",
+          "text": "It throws an exception because the level is too low",
           "correct": false
         },
         {
           "key": "D",
-          "text": "It is written only to the console",
+          "text": "It is written only to the console, not to the file",
           "correct": false
         }
       ],
@@ -10400,22 +10400,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Logs can be read only by developers",
+          "text": "Logs can be read only by developers who have the right permissions",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Logging intensity can be changed easily, without editing every logging statement",
+          "text": "Logging intensity can be changed without editing each logging call",
           "correct": true
         },
         {
           "key": "C",
-          "text": "Log messages are shown to the user as errors",
+          "text": "Log messages are shown to the user as error dialogs",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Logging removes the need for exceptions",
+          "text": "Logging removes the need for exceptions in the components",
           "correct": false
         }
       ],
@@ -10438,22 +10438,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Testing a program to discover whether it has problems",
+          "text": "Testing a program to discover whether it has any problems",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Reviewing code to improve its style",
+          "text": "Reviewing code to improve its style and naming",
           "correct": false
         },
         {
           "key": "C",
-          "text": "The process of finding the cause of a known problem in a program, and fixing it",
+          "text": "Finding the cause of a known problem in a program and fixing it",
           "correct": true
         },
         {
           "key": "D",
-          "text": "Adding assertions to a program",
+          "text": "Adding assertions to a program so that bugs are detected early",
           "correct": false
         }
       ],
@@ -10524,8 +10524,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "The wrong assumption that caused the bug can also create a blind spot while debugging",
-          "correct": true
+          "text": "Debuggers change the program's code when they pause it",
+          "correct": false
         },
         {
           "key": "D",
@@ -10533,7 +10533,7 @@ globalThis.COURSE_QUESTIONS = {
           "correct": false
         }
       ],
-      "explanation": "The crash site is not always the crime scene, state is too large to inspect fully, and wrong assumptions persist — which is why debugging must be driven by evidence from the running program. Defects can also lie in configuration, data, dependencies or requirements.",
+      "explanation": "The crash site is not always the crime scene, state is too large to inspect fully, and wrong assumptions persist — which is why debugging must be driven by evidence from the running program. Defects can also lie in configuration, data, dependencies or requirements, and a debugger pauses a program without changing its code.",
       "optional": false
     },
     {
@@ -10552,22 +10552,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Shotgun debugging; it produces activity without producing useful information",
+          "text": "Shotgun debugging; it creates activity but no useful information",
           "correct": true
         },
         {
           "key": "B",
-          "text": "Delta debugging; it is too slow",
+          "text": "Delta debugging; it is far too slow for programs of a realistic size",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Rubber duck debugging; it needs a second person",
+          "text": "Rubber duck debugging; it needs a second person to listen",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Backward slicing; it inspects too much code",
+          "text": "Backward slicing; it inspects too much code to be practical",
           "correct": false
         }
       ],
@@ -10590,7 +10590,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Test, Run, Analyse, Fix, Finish, Inspect, Commit",
+          "text": "Test, Reproduce, Analyse, Fix, Finish, Inspect, Commit",
           "correct": false
         },
         {
@@ -10600,12 +10600,12 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Trace, Record, Assert, Fail fast, Fix, Integrate, Check",
+          "text": "Trace, Record, Assert and simplify, Fail fast, Fix, Integrate, Check",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Track, Review, Automate, Find, Fix, Improve, Close",
+          "text": "Track, Review, Automate and simplify, Find origins, Fix, Improve, Close",
           "correct": false
         }
       ],
@@ -10633,17 +10633,17 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "Trying the most likely fix",
+          "text": "Trying the most likely fix and checking the result",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Stating what the correct behavior is, and why",
+          "text": "Stating what the correct behavior is and why",
           "correct": true
         },
         {
           "key": "D",
-          "text": "Running the full test suite",
+          "text": "Running the full test suite to see what fails",
           "correct": false
         }
       ],
@@ -10681,7 +10681,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "Halving the input always finds the failing element",
+          "text": "Halving the input reliably isolates the failing element",
           "correct": false
         },
         {
@@ -10709,22 +10709,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "The compiler first, then libraries, then your own code",
+          "text": "The compiler and OS first, then libraries, then your own code, since they are the most complex",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Long-stable code before recently changed code",
+          "text": "Long-stable code before recently changed code, as old code has had more time to decay",
           "correct": false
         },
         {
           "key": "C",
-          "text": "All candidates equally, checked in file order",
+          "text": "All candidates equally, checked in the order of the files in the project",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Recently changed code before long-stable code, your code before library code, and library code before the compiler or OS",
+          "text": "Recent changes before stable code, own code before libraries, libraries before the compiler/OS",
           "correct": true
         }
       ],
@@ -10747,22 +10747,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Binary search over versions, e.g. with `git bisect`",
+          "text": "Binary search over versions, e.g. `git bisect`",
           "correct": true
         },
         {
           "key": "B",
-          "text": "Binary search over the execution",
+          "text": "Binary search over the execution of one run",
           "correct": false
         },
         {
           "key": "C",
-          "text": "A field watchpoint",
+          "text": "A field watchpoint on the variable that is wrong",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Rubber duck debugging",
+          "text": "Rubber duck debugging with a teammate",
           "correct": false
         }
       ],
@@ -10785,22 +10785,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Nothing; the bug is fixed",
+          "text": "Nothing; the bug is fixed, so the three changes can be committed",
           "correct": false
         },
         {
           "key": "B",
-          "text": "The outcome does not tell which change produced it; change one thing at a time",
-          "correct": true
-        },
-        {
-          "key": "C",
-          "text": "Too few changes were made",
+          "text": "Too few changes were made to be sure that the bug is gone",
           "correct": false
         },
         {
+          "key": "C",
+          "text": "It is unclear which change mattered; change one thing at a time",
+          "correct": true
+        },
+        {
           "key": "D",
-          "text": "The failure should have been reproduced on another machine",
+          "text": "The failure should have been reproduced on another machine first",
           "correct": false
         }
       ],
@@ -10828,13 +10828,13 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "Keeping scopes small",
-          "correct": true
+          "text": "Reusing one variable for several unrelated purposes",
+          "correct": false
         },
         {
           "key": "C",
-          "text": "Preferring immutability",
-          "correct": true
+          "text": "Making all fields public so they are easy to inspect",
+          "correct": false
         },
         {
           "key": "D",
@@ -10847,7 +10847,7 @@ globalThis.COURSE_QUESTIONS = {
           "correct": false
         }
       ],
-      "explanation": "The cheapest bug to debug is the one that announces itself. Fail-fast checks, small scopes, immutability, incremental development, static checks and boundary logging all help; silently swallowing exceptions hides the infection.",
+      "explanation": "The cheapest bug to debug is the one that announces itself. Fail-fast checks, small scopes, immutability, incremental development, static checks and boundary logging all help. Silently swallowing exceptions hides the infection, while public fields and variables reused for several purposes widen the scope in which state can be corrupted.",
       "optional": false
     },
     {
@@ -10914,8 +10914,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Breakpoints take effect only when the program is started through the debugger",
-          "correct": true
+          "text": "Breakpoints also pause the program when it is run normally, without the debugger",
+          "correct": false
         },
         {
           "key": "D",
@@ -10923,7 +10923,7 @@ globalThis.COURSE_QUESTIONS = {
           "correct": false
         }
       ],
-      "explanation": "A debugger attaches to the program and asks the runtime to pause it; the code is untouched and the paused program keeps all its state, so further questions cost seconds.",
+      "explanation": "A debugger attaches to the program and asks the runtime to pause it; the code is untouched and the paused program keeps all its state, so further questions cost seconds. Breakpoints take effect only when the program runs under the debugger.",
       "optional": false
     },
     {
@@ -10947,7 +10947,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "Field watchpoint",
+          "text": "Field watchpoint on `i`",
           "correct": false
         },
         {
@@ -11018,22 +11018,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Watchpoints work only on static fields",
+          "text": "Watchpoints work on static fields alone, and `items` is an instance field",
           "correct": false
         },
         {
           "key": "B",
-          "text": "A watchpoint fires when the field is reassigned, not when the object it refers to is modified",
+          "text": "Watchpoints fire only on reassigning the field, not on changing its object",
           "correct": true
         },
         {
           "key": "C",
-          "text": "Watchpoints cannot be set on collections",
+          "text": "Watchpoints cannot be set on fields that hold collections",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Watchpoints fire only when an exception is thrown",
+          "text": "Watchpoints fire only when an exception is thrown in the method",
           "correct": false
         }
       ],
@@ -11099,18 +11099,18 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "As useless, since AI cannot run the code",
+          "text": "As useless, since AI cannot run the code or see its state",
           "correct": false
         },
         {
           "key": "C",
-          "text": "As a replacement for reproducing the failure",
-          "correct": false
+          "text": "As a hypothesis to make falsifiable and test on the running program",
+          "correct": true
         },
         {
           "key": "D",
-          "text": "As a hypothesis to be made falsifiable and verified against the running program",
-          "correct": true
+          "text": "As a replacement for reproducing the failure yourself, saving time",
+          "correct": false
         }
       ],
       "explanation": "AI assistants are useful for explaining error messages and proposing hypotheses, but unreliable at diagnosing defects in code they cannot run — they can be confident, fluent and incorrect.",
@@ -11142,8 +11142,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Add a regression test that fails before the fix and passes after",
-          "correct": true
+          "text": "Delete the reproduction steps once the failure has gone",
+          "correct": false
         },
         {
           "key": "D",
@@ -11156,7 +11156,7 @@ globalThis.COURSE_QUESTIONS = {
           "correct": false
         }
       ],
-      "explanation": "The fix should be committed on its own, apart from unrelated cleanup, so that the history stays bisectable. Deliberately added assertions and logging can stay.",
+      "explanation": "Keep the reproduction as a regression test that fails before the fix and passes after. The fix should be committed on its own, apart from unrelated cleanup, so that the history stays bisectable. Deliberately added assertions and logging can stay.",
       "optional": false
     },
     {
@@ -11175,22 +11175,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "It removes the symptom but leaves the cause; the fix should address the cause, not the infection or the failure",
-          "correct": true
+          "text": "It is a proper fix, because the failure no longer appears",
+          "correct": false
         },
         {
           "key": "B",
-          "text": "It is a proper fix because the failure no longer appears",
+          "text": "It is acceptable as long as a comment explains it",
           "correct": false
         },
         {
           "key": "C",
-          "text": "It is acceptable if a comment explains it",
-          "correct": false
+          "text": "It hides the symptom and leaves the cause in place",
+          "correct": true
         },
         {
           "key": "D",
-          "text": "It is a design change rather than a code fix",
+          "text": "It is a design change rather than a code fix, so it needs review",
           "correct": false
         }
       ],
@@ -11251,7 +11251,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Setting breakpoints at every line",
+          "text": "Setting breakpoints at each line of the failing method",
           "correct": false
         },
         {
@@ -11261,13 +11261,13 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Simplifying the failing case by systematically removing parts of the input while it still fails",
-          "correct": true
+          "text": "Searching the commit history for the change that broke the build",
+          "correct": false
         },
         {
           "key": "D",
-          "text": "Searching the commit history for the breaking change",
-          "correct": false
+          "text": "Shrinking a failing input by removing parts while it still fails",
+          "correct": true
         }
       ],
       "explanation": "Delta debugging automates simplification and copes with cases where plain halving fails. Recording the execution is tracing, and searching versions is bisecting.",
@@ -11304,7 +11304,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "An interaction between the user and the system for a specific functionality of the system",
+          "text": "An interaction between user and system for one specific functionality",
           "correct": true
         }
       ],
@@ -11365,7 +11365,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "An actor is a role played by an external entity, such as a human user or another system",
+          "text": "An actor is a role played by an external entity, such as a user or another system",
           "correct": true
         },
         {
@@ -11375,8 +11375,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "A single person can play many roles",
-          "correct": true
+          "text": "An actor is a specific named person, such as a particular user",
+          "correct": false
         },
         {
           "key": "D",
@@ -11408,22 +11408,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "They are at the same level of detail",
+          "text": "They are at the same level of detail, so they can be merged",
           "correct": false
         },
         {
           "key": "B",
-          "text": "They are at different levels, with (i) the highest and (iii) the lowest",
+          "text": "They are at different levels: (i) highest, (iii) lowest",
           "correct": true
         },
         {
           "key": "C",
-          "text": "Only (i) is a valid use case",
+          "text": "Only (i) is valid, since a use case needs at least one extension",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Use cases must all be written at the lowest level",
+          "text": "Use cases are written at the lowest level, so (iii) is preferred",
           "correct": false
         }
       ],
@@ -11484,22 +11484,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "The scenario most likely to fail",
+          "text": "The scenario most likely to fail, so it is tested first",
           "correct": false
         },
         {
           "key": "B",
-          "text": "The list of all alternative flows",
+          "text": "The list of all alternative flows of the use case",
           "correct": false
         },
         {
           "key": "C",
-          "text": "The set of preconditions for the use case",
+          "text": "The set of preconditions that must hold before the use case",
           "correct": false
         },
         {
           "key": "D",
-          "text": "The most straightforward interaction, which assumes that nothing goes wrong",
+          "text": "The most straightforward flow, assuming nothing goes wrong",
           "correct": true
         }
       ],
@@ -11522,17 +11522,17 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "`*a` can happen at any step; `3a` can happen just after step 3",
+          "text": "`*a` can happen at any step; `3a` just after step 3",
           "correct": true
         },
         {
           "key": "B",
-          "text": "`*a` happens before step 1; `3a` after step 3",
+          "text": "`*a` happens before step 1; `3a` can happen after step 3",
           "correct": false
         },
         {
           "key": "C",
-          "text": "`*a` is optional; `3a` is compulsory",
+          "text": "`*a` is optional; `3a` is compulsory for every run",
           "correct": false
         },
         {
@@ -11560,7 +11560,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Preconditions specify the state the system is expected to be in before the use case starts",
+          "text": "Preconditions specify the state the system should be in before the use case starts",
           "correct": true
         },
         {
@@ -11570,12 +11570,12 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Guarantees do for a use case what acceptance criteria do for a user story",
-          "correct": true
+          "text": "Guarantees list the steps the user must perform to finish the use case",
+          "correct": false
         },
         {
           "key": "D",
-          "text": "Preconditions are the first steps of the MSS",
+          "text": "Preconditions are the first steps of the MSS, performed by the user",
           "correct": false
         }
       ],
@@ -11603,17 +11603,17 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "No, because the system cannot function beyond such catastrophic failures",
+          "text": "No, since the system cannot function after such failures",
           "correct": true
         },
         {
           "key": "C",
-          "text": "Yes, but only in the preconditions",
+          "text": "Yes, but only in the preconditions of each use case",
           "correct": false
         },
         {
           "key": "D",
-          "text": "No, because extensions may only describe user errors",
+          "text": "No, because extensions may only describe mistakes by the user",
           "correct": false
         }
       ],
@@ -11636,22 +11636,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Write a use case with 'System' as the actor",
+          "text": "Write a use case with 'System' as the actor and midnight as the trigger",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Write it as an extension of every other use case",
+          "text": "Write it as an extension of every other use case in the system",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Do not use 'System' as an actor; limit use cases to behaviors that involve an external actor",
+          "text": "Avoid 'System' as an actor; keep to behavior with an external actor",
           "correct": true
         },
         {
           "key": "D",
-          "text": "Model the clock as a class",
+          "text": "Model the clock as a class and its ticks as use cases",
           "correct": false
         }
       ],
@@ -11674,13 +11674,13 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "They use a simple notation and plain English, so users can understand them and give feedback",
+          "text": "They use a simple notation and plain English, so users can give feedback",
           "correct": true
         },
         {
           "key": "B",
-          "text": "They decouple user intention from mechanism, leaving designers freedom over the UI",
-          "correct": true
+          "text": "They specify the UI's screens and buttons in detail for each step",
+          "correct": false
         },
         {
           "key": "C",
@@ -11693,7 +11693,7 @@ globalThis.COURSE_QUESTIONS = {
           "correct": false
         }
       ],
-      "explanation": "The last statement is the main disadvantage: use cases are not good for requirements without a user interacting with the system, so they should not be the sole means of specifying requirements.",
+      "explanation": "Use cases use plain English that users can give feedback on, and identifying extensions encourages considering all situations. They decouple user intention from mechanism rather than fixing UI details. Their main disadvantage is that they are not good for requirements without a user interacting with the system, so they should not be the sole means of specifying requirements.",
       "optional": false
     },
     {
@@ -11752,22 +11752,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "An alternative flow that can occur just after step 3, after which the main flow continues from step 2",
+          "text": "An alternative flow after step 3 that then resumes the MSS at step 2",
           "correct": true
         },
         {
           "key": "B",
-          "text": "A precondition that must hold before step 3",
+          "text": "A precondition to be checked before step 3 starts",
           "correct": false
         },
         {
           "key": "C",
-          "text": "A step that is always performed between steps 3 and 4",
+          "text": "A step that is performed between steps 3 and 4 in each run",
           "correct": false
         },
         {
           "key": "D",
-          "text": "A guarantee of the use case",
+          "text": "A guarantee that the use case can give at its end",
           "correct": false
         }
       ],
@@ -11792,22 +11792,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Because use cases must not mention the user",
+          "text": "Use cases should not mention the user or what the user does",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Because a step gives the intention of the actor, not the mechanics of the UI",
+          "text": "A step gives the actor's intention, not the UI mechanics",
           "correct": true
         },
         {
           "key": "C",
-          "text": "Because AB3 has no `list` command",
+          "text": "AB3 has no `list` command, so the wording is approximate",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Because use cases document internal system behavior",
+          "text": "Use cases document the internal behavior of the system",
           "correct": false
         }
       ],
@@ -11840,8 +11840,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Glossary — settles what shared terms mean",
-          "correct": true
+          "text": "Glossary — lists the features planned for each release",
+          "correct": false
         },
         {
           "key": "D",
@@ -11849,7 +11849,7 @@ globalThis.COURSE_QUESTIONS = {
           "correct": false
         }
       ],
-      "explanation": "Requirements are documented in different formats suited to different purposes. A feature list supports scope and delivery discussions; cross-cutting requirements go in supplementary requirements.",
+      "explanation": "Requirements are documented in different formats suited to different purposes. A glossary settles what shared terms mean. A feature list supports scope and delivery discussions; cross-cutting requirements go in supplementary requirements.",
       "optional": false
     },
     {
@@ -11868,12 +11868,12 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "A product brief",
+          "text": "A one-page product brief for the team",
           "correct": false
         },
         {
           "key": "B",
-          "text": "A product requirements document (PRD)",
+          "text": "A product requirements document (PRD) for the team",
           "correct": false
         },
         {
@@ -11883,7 +11883,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "A feature list",
+          "text": "A feature list with priorities",
           "correct": false
         }
       ],
@@ -11906,22 +11906,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "A member should be able to renew a borrowed book.",
+          "text": "A member should be able to renew a borrowed book when they need more time.",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Members need a convenient way to keep books longer.",
+          "text": "Members need a convenient way to keep books longer without visiting the library.",
           "correct": false
         },
         {
           "key": "C",
-          "text": "The library wants fewer overdue books.",
+          "text": "The library wants fewer overdue books and fewer fines to chase.",
           "correct": false
         },
         {
           "key": "D",
-          "text": "When a member selects Renew for an eligible loan, the system shall extend the due date by the configured loan period and display the new due date.",
+          "text": "On Renew for an eligible loan, the system shall extend the due date by the loan period.",
           "correct": true
         }
       ],
@@ -11944,22 +11944,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "An approach that relies heavily on a detailed specification to direct the implementation and to judge the work delivered",
-          "correct": true
-        },
-        {
-          "key": "B",
-          "text": "Developing without written requirements",
+          "text": "Developing without written requirements, letting the code be the spec",
           "correct": false
         },
         {
+          "key": "B",
+          "text": "Using a detailed specification to direct the implementation and judge the result",
+          "correct": true
+        },
+        {
           "key": "C",
-          "text": "Writing the specification after the code, from the tests",
+          "text": "Writing the specification after the code, derived from the tests",
           "correct": false
         },
         {
           "key": "D",
-          "text": "A process in which only the customer may change the code",
+          "text": "A process in which only the customer may change the code or the spec",
           "correct": false
         }
       ],
@@ -11984,22 +11984,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Requirements should be documented in one format only",
+          "text": "Requirements should be documented in one format only, for consistency",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Requirements are documented in different formats, each suited to a different purpose, and some teams keep them in a single document",
+          "text": "Different formats suit different purposes, and may live in one document",
           "correct": true
         },
         {
           "key": "C",
-          "text": "Use cases can replace all other formats",
+          "text": "Use cases can replace all the other formats once they are complete",
           "correct": false
         },
         {
           "key": "D",
-          "text": "A glossary is needed only for formal SRS documents",
+          "text": "A glossary belongs in formal SRS documents rather than developer guides",
           "correct": false
         }
       ],
@@ -12060,22 +12060,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "True, in all cases",
+          "text": "True, in all cases, because design should start from the big picture",
           "correct": false
         },
         {
           "key": "B",
-          "text": "False; bottom-up is always better",
+          "text": "False; bottom-up is always better because it builds on working parts",
           "correct": false
         },
         {
           "key": "C",
-          "text": "True, except for small systems",
+          "text": "True, except for small systems, where design may be skipped",
           "correct": false
         },
         {
           "key": "D",
-          "text": "False; it depends — top-down suits big, novel systems, while bottom-up can suit variations of existing systems or reuse of existing components",
+          "text": "False; it depends — top-down suits big new systems, bottom-up suits reuse",
           "correct": true
         }
       ],
@@ -12139,7 +12139,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "User Guide — product/external design; Developer Guide — implementation/internal design",
+          "text": "User Guide — external design; Developer Guide — internal design",
           "correct": true
         },
         {
@@ -12149,12 +12149,12 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Both describe internal design",
+          "text": "Both describe the internal design, at different levels of detail",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Both describe external design",
+          "text": "Both describe the external design, for different readers",
           "correct": false
         }
       ],
@@ -12177,22 +12177,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Every detail should be visible at every level",
+          "text": "Every detail should be visible at every level of the design",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Only details relevant to the current perspective or task at hand need to be considered",
+          "text": "Only consider details relevant to the current perspective or task",
           "correct": true
         },
         {
           "key": "C",
-          "text": "Details should be hidden only from end users",
+          "text": "Details should be hidden from end users but shown to all developers",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Higher levels should repeat the details of lower levels",
+          "text": "Higher levels should repeat the details of lower levels for clarity",
           "correct": false
         }
       ],
@@ -12215,22 +12215,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "A measure of how focused a component's responsibilities are",
+          "text": "A measure of how focused and related a component's responsibilities are",
           "correct": false
         },
         {
           "key": "B",
-          "text": "The number of classes in a component",
+          "text": "The number of classes in a component, counted after compilation",
           "correct": false
         },
         {
           "key": "C",
-          "text": "A measure of the degree of dependence between components, classes, methods and so on",
+          "text": "A measure of how much components, classes or methods depend on each other",
           "correct": true
         },
         {
           "key": "D",
-          "text": "The process of combining components into a whole",
+          "text": "The process of combining components into a whole at the end",
           "correct": false
         }
       ],
@@ -12372,7 +12372,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Common (global) coupling",
+          "text": "Common coupling",
           "correct": true
         },
         {
@@ -12410,7 +12410,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Data coupling",
+          "text": "Temporal coupling",
           "correct": false
         },
         {
@@ -12453,17 +12453,17 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "Cohesion measures dependence between components",
+          "text": "Cohesion measures the dependence between different components",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Higher cohesion is better: related functionality is kept together and unrelated things are kept out",
+          "text": "Higher is better: related functionality stays together",
           "correct": true
         },
         {
           "key": "D",
-          "text": "Cohesion applies only to methods, not to classes",
+          "text": "Cohesion applies only to methods, not to classes or components",
           "correct": false
         }
       ],
@@ -12486,22 +12486,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "The class is too tightly coupled to its subclasses",
+          "text": "It is too tightly coupled to its subclasses in the payroll module",
           "correct": false
         },
         {
           "key": "B",
-          "text": "The class violates encapsulation",
+          "text": "It violates encapsulation by showing the database error",
           "correct": false
         },
         {
           "key": "C",
-          "text": "The class has too many instances",
+          "text": "It has too many instances, one per employee being paid",
           "correct": false
         },
         {
           "key": "D",
-          "text": "The class is less cohesive, because it interacts with the user as well as doing payroll and database work",
+          "text": "It is less cohesive: it also interacts with the user",
           "correct": true
         }
       ],
@@ -12529,13 +12529,13 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "Code that is invoked close together in time is kept together, such as initialization code",
+          "text": "Code that is invoked close together in time is kept together",
           "correct": true
         },
         {
           "key": "C",
-          "text": "Code that manipulates the same data structure is kept together",
-          "correct": true
+          "text": "Code that looks alike is merged, whatever it is for",
+          "correct": false
         },
         {
           "key": "D",
@@ -12566,22 +12566,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "It keeps `LogicManager` from being coupled to the concrete implementations `ModelManager` and `StorageManager`",
-          "correct": true
-        },
-        {
-          "key": "B",
-          "text": "It removes all dependence of Logic on Model and Storage",
+          "text": "It removes all dependence of Logic on the Model and Storage components",
           "correct": false
         },
         {
+          "key": "B",
+          "text": "It avoids coupling to the concrete `ModelManager` and `StorageManager`",
+          "correct": true
+        },
+        {
           "key": "C",
-          "text": "It makes `ModelManager` depend on `LogicManager`",
+          "text": "It makes `ModelManager` depend on `LogicManager` instead",
           "correct": false
         },
         {
           "key": "D",
-          "text": "It increases coupling, because two parameters are passed",
+          "text": "It increases coupling, because two parameters are passed in",
           "correct": false
         }
       ],
@@ -12653,17 +12653,17 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "Neither is coupled to the other",
+          "text": "Neither is coupled to the other, since `Command` is abstract",
           "correct": false
         },
         {
           "key": "C",
-          "text": "`DeleteCommand` is coupled to `Command` by subclass coupling, but not the reverse",
+          "text": "`DeleteCommand` is coupled to `Command`, not the reverse",
           "correct": true
         },
         {
           "key": "D",
-          "text": "They are coupled only by temporal coupling",
+          "text": "They are coupled only by temporal coupling, through `execute`",
           "correct": false
         }
       ],
@@ -12705,7 +12705,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "Higher cohesion: each class keeps one focused, related set of responsibilities",
+          "text": "Higher cohesion",
           "correct": true
         }
       ],
@@ -12728,22 +12728,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "It tends to reveal many incompatibilities near the end, causing major rework and delivery delays",
-          "correct": true
+          "text": "It prevents developers from working in parallel on components",
+          "correct": false
         },
         {
           "key": "B",
-          "text": "It prevents developers from working in parallel",
+          "text": "It needs too many stubs and drivers, which slows testing",
           "correct": false
         },
         {
           "key": "C",
-          "text": "It needs too many stubs",
-          "correct": false
+          "text": "Incompatibilities surface late, causing rework and delays",
+          "correct": true
         },
         {
           "key": "D",
-          "text": "It makes each component smaller",
+          "text": "It makes each component smaller, so features are harder to add",
           "correct": false
         }
       ],
@@ -12781,7 +12781,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "Bottom-up only",
+          "text": "Top-down, with stubs",
           "correct": false
         }
       ],
@@ -12804,22 +12804,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "It requires drivers for every component",
+          "text": "It requires a driver for each component in the system",
           "correct": false
         },
         {
           "key": "B",
-          "text": "It can be used only in sequential projects",
+          "text": "It can be used only in sequential projects, not iterative ones",
           "correct": false
         },
         {
           "key": "C",
-          "text": "It uncovers too many problems at the same time, making debugging and bug-fixing more complex",
+          "text": "Too many problems surface at once, making debugging harder",
           "correct": true
         },
         {
           "key": "D",
-          "text": "It forces integration to happen too early",
+          "text": "It forces integration to happen too early in the project",
           "correct": false
         }
       ],
@@ -12842,22 +12842,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Top-down needs drivers; bottom-up needs stubs",
+          "text": "Top-down needs drivers for higher levels; bottom-up needs stubs",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Neither needs stubs or drivers",
+          "text": "Neither needs stubs or drivers, as components are integrated in order",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Both need only stubs",
+          "text": "Both need only stubs, since drivers may be replaced by the real UI",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Top-down needs stubs for lower-level components; bottom-up may need drivers to exercise them",
+          "text": "Top-down needs stubs for lower levels; bottom-up may need drivers",
           "correct": true
         }
       ],
@@ -12880,12 +12880,12 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "A mix of top-down and bottom-up, so that the two 'meet' in the middle",
+          "text": "A mix of top-down and bottom-up that meets in the middle",
           "correct": true
         },
         {
           "key": "B",
-          "text": "Integrating components in alphabetical order",
+          "text": "Integrating components in alphabetical order of their names",
           "correct": false
         },
         {
@@ -12958,22 +12958,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "A task that takes more than a month",
+          "text": "A task that often takes more than a month to finish",
           "correct": false
         },
         {
           "key": "B",
-          "text": "The final delivery date only",
+          "text": "The final delivery date of the project, and nothing else",
           "correct": false
         },
         {
           "key": "C",
-          "text": "A marker of significant progress, often at the end of a stage",
+          "text": "A marker of significant progress, often at a stage's end",
           "correct": true
         },
         {
           "key": "D",
-          "text": "A meeting to review task estimates",
+          "text": "A meeting to review and adjust the task estimates",
           "correct": false
         }
       ],
@@ -12996,7 +12996,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Use no buffers, so that estimates stay honest",
+          "text": "Use no buffers at all, so that every task estimate stays honest",
           "correct": false
         },
         {
@@ -13006,12 +13006,12 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Add the buffer only to the last task",
+          "text": "Add the whole buffer to the last task in the schedule",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Keep explicit buffers rather than inflating task estimates into hidden ones",
+          "text": "Keep explicit buffers instead of hidden, inflated estimates",
           "correct": true
         }
       ],
@@ -13039,7 +13039,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "The cards are too large",
+          "text": "The cards are too large and should be split",
           "correct": false
         },
         {
@@ -13110,7 +13110,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "It is a hierarchical decomposition of the project's total scope into smaller, manageable pieces of work",
+          "text": "It is a hierarchical decomposition of the project's scope into manageable pieces of work",
           "correct": true
         },
         {
@@ -13120,8 +13120,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Effort is traditionally measured in person hours, days or months",
-          "correct": true
+          "text": "Effort in it is measured only in lines of code to be written",
+          "correct": false
         },
         {
           "key": "D",
@@ -13129,7 +13129,7 @@ globalThis.COURSE_QUESTIONS = {
           "correct": false
         }
       ],
-      "explanation": "A WBS breaks complex tasks into subtasks with estimates and prerequisites. Bars against time describe a Gantt chart.",
+      "explanation": "A WBS breaks complex tasks into subtasks with estimates and prerequisites; effort is traditionally measured in person hours, days or months. Bars against time describe a Gantt chart.",
       "optional": false
     },
     {
@@ -13225,7 +13225,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Egoless (democratic) team",
+          "text": "Egoless team",
           "correct": true
         },
         {
@@ -13263,22 +13263,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Every member reports to a different boss",
+          "text": "Every member reports to a different boss, by specialty",
           "correct": false
         },
         {
           "key": "B",
-          "text": "A single authoritative figure makes the major decisions, assisted by specialists",
+          "text": "One authoritative figure makes the major decisions",
           "correct": true
         },
         {
           "key": "C",
-          "text": "All members vote on the architecture",
+          "text": "All members vote on the architecture and major decisions",
           "correct": false
         },
         {
           "key": "D",
-          "text": "The team has no assigned roles",
+          "text": "The team has no assigned roles or fixed leader",
           "correct": false
         }
       ],
@@ -13339,22 +13339,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Objects cannot be linked to more than one class",
+          "text": "Objects cannot be linked to more than one class, so links need none",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Multiplicities apply only to inheritance",
+          "text": "Multiplicities apply only to inheritance, which objects do not show",
           "correct": false
         },
         {
           "key": "C",
-          "text": "UML forbids numbers in object diagrams",
+          "text": "UML forbids numbers in object diagrams, apart from attribute values",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Each association line in an object diagram connects to exactly one object, so the multiplicity is always 1",
+          "text": "Each link joins exactly one object at each end, so it is always 1",
           "correct": true
         }
       ],
@@ -13377,22 +13377,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "When it adds value, for example when there are multiple associations between the same two classes",
+          "text": "When it adds value, e.g. with two associations between the same classes",
           "correct": true
         },
         {
           "key": "B",
-          "text": "Never, because labels belong only in class diagrams",
+          "text": "Rarely, because labels belong in class diagrams rather than object diagrams",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Always, because object diagrams must repeat everything in the class diagram",
+          "text": "Always, because an object diagram should repeat its class diagram",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Only when the link has a multiplicity",
+          "text": "When the link also shows a multiplicity at each end",
           "correct": false
         }
       ],
@@ -13415,7 +13415,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Only X",
+          "text": "X but not Y",
           "correct": false
         },
         {
@@ -13425,12 +13425,12 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Only Y",
+          "text": "Y but not X",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Neither",
+          "text": "Neither of them",
           "correct": false
         }
       ],
@@ -13466,7 +13466,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "As an association from `AddressBook` to `UniquePersonList` with multiplicity 1",
+          "text": "As an association to `UniquePersonList` with multiplicity 1",
           "correct": true
         },
         {
@@ -13509,7 +13509,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "Show both the line and the attribute for this same association",
+          "text": "Show both the line and the attribute",
           "correct": true
         }
       ],
@@ -13533,22 +13533,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "A constraint, given inside a note within curly braces",
+          "text": "A constraint, written in braces inside a note",
           "correct": true
         },
         {
           "key": "B",
-          "text": "An association label",
+          "text": "An association label attached to the class",
           "correct": false
         },
         {
           "key": "C",
-          "text": "A stereotype",
+          "text": "A stereotype applied to the `Account` class",
           "correct": false
         },
         {
           "key": "D",
-          "text": "An attribute with a default value",
+          "text": "An attribute `balance` with a default value of 0",
           "correct": false
         }
       ],
@@ -13581,8 +13581,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Interfaces",
-          "correct": true
+          "text": "Lifelines",
+          "correct": false
         },
         {
           "key": "D",
@@ -13590,7 +13590,7 @@ globalThis.COURSE_QUESTIONS = {
           "correct": false
         }
       ],
-      "explanation": "A class diagram can show enumerations, abstract classes and interfaces, and relationships such as inheritance, composition, aggregation and dependency. Use cases belong to use case diagrams.",
+      "explanation": "A class diagram can show enumerations, abstract classes and interfaces, and relationships such as inheritance, composition, aggregation and dependency. Use cases belong to use case diagrams, and lifelines to sequence diagrams.",
       "optional": false
     },
     {
@@ -13647,22 +13647,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "As an attribute of `Man`",
+          "text": "As an attribute of `Man`, since one date per man suffices",
           "correct": false
         },
         {
           "key": "B",
-          "text": "As an attribute of `Woman`",
+          "text": "As an attribute of `Woman`, mirrored in `Man`",
           "correct": false
         },
         {
           "key": "C",
-          "text": "In an association class such as `Marriage`, because the date is information about the association itself",
+          "text": "In an association class such as `Marriage`",
           "correct": true
         },
         {
           "key": "D",
-          "text": "In a note attached to the diagram",
+          "text": "In a note attached to the association line",
           "correct": false
         }
       ],
@@ -13688,7 +13688,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "`public class AddressBook extends ReadOnlyAddressBook`",
+          "text": "`public abstract class AddressBook extends ReadOnlyAddressBook`",
           "correct": false
         },
         {
@@ -13698,7 +13698,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "`private ReadOnlyAddressBook addressBook;`",
+          "text": "`private final ReadOnlyAddressBook addressBook;`",
           "correct": false
         },
         {
@@ -13726,12 +13726,12 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "To omit a segment of the interaction and show it as a separate sequence diagram",
+          "text": "To leave out a segment, shown in a separate diagram",
           "correct": true
         },
         {
           "key": "B",
-          "text": "To show a segment that repeats",
+          "text": "To show a segment that repeats a given number of times",
           "correct": false
         },
         {
@@ -13741,7 +13741,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "To show that an object is deleted",
+          "text": "To show that an object is deleted at that point",
           "correct": false
         }
       ],
@@ -13764,7 +13764,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "The two calls are alternatives; only one is made",
+          "text": "The two calls are alternatives, so only one may be made",
           "correct": false
         },
         {
@@ -13774,12 +13774,12 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "The second call is optional",
+          "text": "The second call is optional and may be skipped",
           "correct": false
         },
         {
           "key": "D",
-          "text": "The two calls are made in a loop",
+          "text": "The two calls are made in a loop until both succeed",
           "correct": false
         }
       ],
@@ -13802,22 +13802,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "As one arrow labelled `new Quote().print()`",
+          "text": "As one arrow labelled `new Quote().print()` from the caller",
           "correct": false
         },
         {
           "key": "B",
-          "text": "As a self-invocation on the caller",
+          "text": "As a self-invocation on the caller, since no object is stored",
           "correct": false
         },
         {
           "key": "C",
-          "text": "As two interactions inside an optional-path frame: creation of the `Quote` object, then a `print()` call on it",
+          "text": "In an `opt` frame: creating a `Quote`, then calling `print()` on it",
           "correct": true
         },
         {
           "key": "D",
-          "text": "As a `par` frame containing both calls",
+          "text": "As a `par` frame containing both calls, run at the same time",
           "correct": false
         }
       ],
@@ -13843,17 +13843,17 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "`return new DeleteCommand(index);`",
+          "text": "`return new DeleteCommand(Index.fromOneBased(1));`",
           "correct": false
         },
         {
           "key": "B",
-          "text": "`DeleteCommandParser.parse(arguments);`",
+          "text": "`return DeleteCommandParser.parse(arguments).execute(model);`",
           "correct": false
         },
         {
           "key": "C",
-          "text": "`private final DeleteCommandParser parser = new DeleteCommandParser();`",
+          "text": "`private final DeleteCommandParser deleteCommandParser = new DeleteCommandParser();`",
           "correct": false
         },
         {
@@ -13881,22 +13881,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Bugs in the 'glue code' — how different parts of the software work together",
-          "correct": true
-        },
-        {
-          "key": "B",
           "text": "Whether the whole system meets the user requirements",
           "correct": false
         },
         {
+          "key": "B",
+          "text": "Bugs in the 'glue code' that makes parts work together",
+          "correct": true
+        },
+        {
           "key": "C",
-          "text": "Bugs inside a single method tested in isolation",
+          "text": "Bugs inside a single method that is tested in isolation",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Whether the code follows the coding standard",
+          "text": "Whether the code follows the team's coding standard",
           "correct": false
         }
       ],
@@ -13919,22 +13919,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "That is all integration testing requires",
+          "text": "That is all integration testing requires, once the stubs are removed",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Integration testing is not simply repeating unit test cases with the actual dependencies; it adds test cases that focus on the interactions between the parts",
+          "text": "It is more than rerunning unit tests; it adds cases for the interactions",
           "correct": true
         },
         {
           "key": "C",
-          "text": "Integration tests must always use stubs",
+          "text": "Integration tests must keep using stubs, or they are system tests",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Unit tests should be deleted once integration tests exist",
+          "text": "The unit tests can now be deleted, as the integration tests cover them",
           "correct": false
         }
       ],
@@ -13957,12 +13957,12 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "`Engine` and `Wheel` are never unit tested",
+          "text": "`Engine` and `Wheel` are no longer unit tested on their own",
           "correct": false
         },
         {
           "key": "B",
-          "text": "No integration test cases are written",
+          "text": "No integration test cases are written for `Car` at all",
           "correct": false
         },
         {
@@ -13972,7 +13972,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "Stubs must be written for every class",
+          "text": "Stubs must be written for every class, including `Car`",
           "correct": false
         }
       ],
@@ -14000,8 +14000,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "Its test cases are based on the specified external behavior of the system",
-          "correct": true
+          "text": "Its test cases are based on the code's internal structure",
+          "correct": false
         },
         {
           "key": "C",
@@ -14014,7 +14014,7 @@ globalThis.COURSE_QUESTIONS = {
           "correct": false
         }
       ],
-      "explanation": "System testing is whole-system testing against the system specification, typically by a QA team, and covers non-functional aspects such as performance, load, security, compatibility, usability and portability.",
+      "explanation": "System testing is whole-system testing against the system specification, typically by a QA team, with test cases based on the specified external behavior rather than the code's structure. It covers non-functional aspects such as performance, load, security, compatibility, usability and portability.",
       "optional": false
     },
     {
@@ -14048,11 +14048,11 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "Load testing (also called stress or scalability testing)",
+          "text": "Load testing",
           "correct": true
         }
       ],
-      "explanation": "Load testing checks behavior under heavy load. Usability testing looks at ease of use, portability at different platforms and compatibility at working with other systems.",
+      "explanation": "Load testing (also called stress or scalability testing) checks behavior under heavy load. Usability testing looks at ease of use, portability at different platforms and compatibility at working with other systems.",
       "optional": false
     },
     {
@@ -14114,7 +14114,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "Testing individual units before integration",
+          "text": "Testing individual units before they are integrated",
           "correct": false
         },
         {
@@ -14124,7 +14124,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "Testing whether the code is accepted by the compiler",
+          "text": "Testing whether the code is accepted by the compiler and linter",
           "correct": false
         }
       ],
@@ -14157,8 +14157,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Acceptance testing typically has more user involvement",
-          "correct": true
+          "text": "System testing is done by the customer's team at the deployment site",
+          "correct": false
         },
         {
           "key": "D",
@@ -14190,22 +14190,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Acceptance tests use stubs, which behave differently",
+          "text": "Acceptance tests use stubs, which may behave differently from real parts",
           "correct": false
         },
         {
           "key": "B",
-          "text": "It may conform to the system specification yet fail to solve the user's problem, or behave differently in the deployment environment",
+          "text": "It may meet the specification yet not solve the user's problem",
           "correct": true
         },
         {
           "key": "C",
-          "text": "System tests cover only non-functional requirements",
+          "text": "System tests cover only the non-functional requirements",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Acceptance tests are run before system tests",
+          "text": "Acceptance tests are run before system tests, on older code",
           "correct": false
         }
       ],
@@ -14276,12 +14276,12 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "It tests only non-functional requirements",
+          "text": "It tests only the non-functional requirements of the product",
           "correct": false
         },
         {
           "key": "D",
-          "text": "The creators become end users of their own product, rather than pretending to be end users",
+          "text": "The creators become real end users of their own product",
           "correct": true
         }
       ],
@@ -14304,23 +14304,23 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "No: scripted means a predetermined set of test cases, which need not be executable; exploratory means devising test cases on the fly from earlier results",
-          "correct": true
+          "text": "Partly: scripted tests use a scripting language, but exploratory is not manual",
+          "correct": false
         },
         {
           "key": "B",
-          "text": "Partly: the first half is right",
+          "text": "Yes: scripted tests are code, and exploratory tests are the manual ones",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Yes",
+          "text": "No: both terms refer to automated testing with different tools",
           "correct": false
         },
         {
           "key": "D",
-          "text": "No: both terms refer to automated testing",
-          "correct": false
+          "text": "No: scripted means predefined test cases; exploratory means designing them on the fly",
+          "correct": true
         }
       ],
       "explanation": "In scripted testing, test cases are written first from the expected behavior and then performed. Exploratory testing is simultaneous learning, test design and test execution; it is usually, but not by definition, manual.",
@@ -14366,7 +14366,7 @@ globalThis.COURSE_QUESTIONS = {
           "correct": false
         }
       ],
-      "explanation": "The first four are all names for exploratory testing. Regression testing is re-testing to detect unintended effects of changes.",
+      "explanation": "Reactive testing, error guessing, attack-based testing and bug hunting are all names for exploratory testing. Regression testing is re-testing to detect unintended effects of changes.",
       "optional": false
     },
     {
@@ -14385,22 +14385,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Scripted testing is always better",
+          "text": "Scripted testing is better, as it can be automated",
           "correct": false
         },
         {
           "key": "B",
-          "text": "A mix is better: scripted testing is more systematic, while exploratory testing depends on the tester's experience and intuition and can reach some bugs sooner",
+          "text": "A mix is best: each finds some bugs the other may miss",
           "correct": true
         },
         {
           "key": "C",
-          "text": "Exploratory testing is always better",
+          "text": "Exploratory testing is better, as it finds bugs sooner",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Neither is useful for critical systems",
+          "text": "Neither is useful for critical systems, which need formal proofs",
           "correct": false
         }
       ],
@@ -14426,17 +14426,17 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Exploratory testing",
+          "text": "Exploratory testing of the Logic component",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Acceptance testing",
+          "text": "Acceptance testing by the users",
           "correct": false
         },
         {
           "key": "C",
-          "text": "The hybrid unit+integration approach, used in practice to minimise the need for stubs",
+          "text": "The hybrid unit+integration approach",
           "correct": true
         },
         {
@@ -14467,12 +14467,12 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Automate GUI tests with record-and-replay tools",
+          "text": "Automate the GUI tests with record-and-replay tools such as TestFX",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Test only through the GUI, as end users would",
+          "text": "Test only through the GUI, as end users would, for realism",
           "correct": false
         },
         {
@@ -14482,7 +14482,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "Move as much logic as possible out of the GUI, so most behavior can be tested through the API",
+          "text": "Move logic out of the GUI so most behavior is tested via the API",
           "correct": true
         }
       ],
@@ -14505,7 +14505,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "'Injecting' objects to replace current dependencies with a different object, such as a stub",
+          "text": "Replacing a dependency with another object, such as a stub",
           "correct": true
         },
         {
@@ -14591,7 +14591,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "`getGreeting(int hour)`, because a test can pass any hour and check the result at any time of day",
+          "text": "`getGreeting(int hour)`, as a test can supply any hour",
           "correct": true
         },
         {
@@ -14771,22 +14771,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "By showing what the tests miss, so that test cases can be added — for example to cover missed branches",
-          "correct": true
+          "text": "By removing the need for regression testing after changes",
+          "correct": false
         },
         {
           "key": "B",
-          "text": "By removing the need for regression testing",
+          "text": "By proving the code has no bugs once coverage reaches 100%",
           "correct": false
         },
         {
           "key": "C",
-          "text": "By proving the code has no bugs once coverage is 100%",
-          "correct": false
+          "text": "By showing what the tests miss, such as unexecuted branches",
+          "correct": true
         },
         {
           "key": "D",
-          "text": "By generating the missing tests automatically",
+          "text": "By generating the missing tests automatically from the gaps",
           "correct": false
         }
       ],
@@ -14857,12 +14857,12 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Test-driven development",
+          "text": "Test-driven development of `AddCommand`",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Dependency injection of a stub, made possible by polymorphism",
+          "text": "Dependency injection of a stub",
           "correct": true
         },
         {
@@ -14897,17 +14897,17 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "A guarantee that every bug is found",
+          "text": "A guarantee that every bug has been found",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Automatic generation of unit tests",
+          "text": "Automatic generation of unit tests for uncovered code",
           "correct": false
         },
         {
           "key": "C",
-          "text": "A measure of how much of the code the tests exercise, which helps to find untested parts",
+          "text": "A measure of how much code the tests exercise",
           "correct": true
         },
         {
@@ -14935,22 +14935,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Modeling the classes of the software solution",
+          "text": "Modeling the classes of the software solution and their methods",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Modeling the user interface",
+          "text": "Modeling the user interface screens and their navigation",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Modeling the deployment of the system",
+          "text": "Modeling the deployment of the system on servers",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Modeling the problem domain, i.e. how things actually work in the real world",
+          "text": "Modeling the problem domain: how things work in the real world",
           "correct": true
         }
       ],
@@ -14973,22 +14973,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "A CCD models the class structure of the problem domain; a class diagram models the solution domain",
+          "text": "A CCD models the problem domain; a class diagram models the solution",
           "correct": true
         },
         {
           "key": "B",
-          "text": "A CCD has fewer classes",
+          "text": "A CCD has fewer classes, since it omits all the private ones",
           "correct": false
         },
         {
           "key": "C",
-          "text": "A CCD is not a UML diagram",
+          "text": "A CCD is not a UML diagram and uses its own boxes and lines",
           "correct": false
         },
         {
           "key": "D",
-          "text": "A CCD shows behavior; a class diagram shows structure",
+          "text": "A CCD shows the domain's behavior; a class diagram shows its structure",
           "correct": false
         }
       ],
@@ -15021,8 +15021,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "They omit navigability",
-          "correct": true
+          "text": "They show navigability on every association",
+          "correct": false
         },
         {
           "key": "D",
@@ -15051,22 +15051,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Because it has more than five classes",
+          "text": "It has more than five classes, which is too many for a CCD",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Because it includes solution-specific classes and shows navigability, which CCDs do not",
+          "text": "It has solution-specific classes and shows navigability",
           "correct": true
         },
         {
           "key": "C",
-          "text": "Because it is drawn with PlantUML",
+          "text": "It is drawn with PlantUML instead of by hand",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Because it models people, who are not part of a problem domain",
+          "text": "It models people, who are not part of a problem domain",
           "correct": false
         }
       ],
@@ -15094,12 +15094,12 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "The interactions between specific objects in one scenario",
+          "text": "The interactions between specific objects in one particular scenario",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Workflows: the flow in which a process or set of tasks is executed",
+          "text": "Workflows: the flow in which a process or tasks are executed",
           "correct": true
         },
         {
@@ -15127,22 +15127,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "As alternate paths, of which exactly one is taken",
+          "text": "As alternate paths, of which exactly one is taken on each order",
           "correct": false
         },
         {
           "key": "B",
-          "text": "As three separate activity diagrams",
+          "text": "As three separate activity diagrams, one per worker",
           "correct": false
         },
         {
           "key": "C",
-          "text": "As a loop repeated three times",
+          "text": "As a loop that is repeated three times, once per item",
           "correct": false
         },
         {
           "key": "D",
-          "text": "As parallel paths, all of which must complete before the flow continues",
+          "text": "As parallel paths that must all finish before the flow goes on",
           "correct": true
         }
       ],
@@ -15206,22 +15206,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Only to document decisions already made",
+          "text": "Only to document decisions that have already been made in code",
           "correct": false
         },
         {
           "key": "B",
-          "text": "To analyze and design the software, e.g. checking whether a class structure can produce the desired behavior",
+          "text": "To check a design, e.g. whether its classes give the needed behavior",
           "correct": true
         },
         {
           "key": "C",
-          "text": "To replace the need for requirements",
+          "text": "To replace the need for gathering requirements from the users later",
           "correct": false
         },
         {
           "key": "D",
-          "text": "To measure code quality",
+          "text": "To measure code quality before any code exists",
           "correct": false
         }
       ],
@@ -15245,22 +15245,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "The final code of `Logic`",
+          "text": "The final code of `Logic`, generated from the diagram",
           "correct": false
         },
         {
           "key": "B",
-          "text": "A list of test cases",
+          "text": "A list of test cases for the `TextUi` class",
           "correct": false
         },
         {
           "key": "C",
-          "text": "The operations each class's API needs, such as `Logic#clearCellAt(x, y)`",
+          "text": "The operations each class's API needs, e.g. `clearCellAt`",
           "correct": true
         },
         {
           "key": "D",
-          "text": "The multiplicities of associations",
+          "text": "The multiplicities of associations between the classes",
           "correct": false
         }
       ],
@@ -15288,18 +15288,18 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "Sequence diagrams must be drawn for every method",
+          "text": "Sequence diagrams should be drawn for each method, as they can expose bugs",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Diagrams should be drawn only after the code is finished",
-          "correct": false
+          "text": "Rough sketches suffice; draw sequence diagrams only where they help",
+          "correct": true
         },
         {
           "key": "D",
-          "text": "Rough sketches are fine; draw sequence diagrams when unsure which operations are needed or to verify the class structure",
-          "correct": true
+          "text": "Diagrams should be drawn after the code is finished, to document it",
+          "correct": false
         }
       ],
       "explanation": "It is not necessary to draw elaborate diagrams capturing all details of the design.",
@@ -15359,22 +15359,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "`Storage`, because it stays accurate even if the implementation later changes to a database",
-          "correct": true
+          "text": "`JsonFileHandler`, because it says exactly how the data is stored",
+          "correct": false
         },
         {
           "key": "B",
-          "text": "`JsonFileHandler`, because it says exactly how data is stored",
+          "text": "`Data`, because it is the shortest name that still fits",
           "correct": false
         },
         {
           "key": "C",
-          "text": "`Data`, because it is shortest",
-          "correct": false
+          "text": "`Storage`, as it stays accurate if the data moves to a database",
+          "correct": true
         },
         {
           "key": "D",
-          "text": "`FileSystem`, because it names the technology",
+          "text": "`FileSystem`, because it names the technology being used",
           "correct": false
         }
       ],
@@ -15397,22 +15397,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "The system is well modularised",
+          "text": "The system is well modularised and ready to be implemented",
           "correct": false
         },
         {
           "key": "B",
-          "text": "It has slipped to a lower level of abstraction than an architecture diagram should have",
-          "correct": true
-        },
-        {
-          "key": "C",
-          "text": "The diagram needs more arrows",
+          "text": "The diagram needs more arrows to show the dependencies",
           "correct": false
         },
         {
+          "key": "C",
+          "text": "It has slipped below the abstraction level of an architecture diagram",
+          "correct": true
+        },
+        {
           "key": "D",
-          "text": "It should be redrawn as a sequence diagram",
+          "text": "It should be redrawn as a sequence diagram of the components",
           "correct": false
         }
       ],
@@ -15437,22 +15437,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Use familiar symbols",
+          "text": "Use familiar symbols and explain them in a legend",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Avoid double-headed arrows",
+          "text": "Avoid double-headed arrows between related components",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Name each component by its responsibility, not its current implementation",
+          "text": "Name components by responsibility, not implementation",
           "correct": true
         },
         {
           "key": "D",
-          "text": "Show every class in the diagram",
+          "text": "Show every class of the system inside its component",
           "correct": false
         }
       ],
@@ -15475,22 +15475,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Each developer should work on a separate file",
+          "text": "Each developer should work on a separate file to avoid conflicts",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Separate testing from development",
+          "text": "Separate testing from development by using a separate team",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Keep data and behavior in separate classes",
+          "text": "Keep data and behavior in separate classes, as in a database",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Separate the code into distinct sections such that each section addresses a separate concern",
+          "text": "Split the code into sections that each address a separate concern",
           "correct": true
         }
       ],
@@ -15513,22 +15513,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "SRP, because it has more than one reason to change — a change in UI formatting or a change in command syntax",
+          "text": "SRP: UI formatting and command syntax both force it to change",
           "correct": true
         },
         {
           "key": "B",
-          "text": "LSP, because it has no subclasses",
+          "text": "LSP: it has no subclasses that could substitute for it",
           "correct": false
         },
         {
           "key": "C",
-          "text": "OCP, because it cannot be extended",
+          "text": "OCP: it cannot be extended without changing its code",
           "correct": false
         },
         {
           "key": "D",
-          "text": "DIP, because it depends on low-level classes",
+          "text": "DIP: it depends directly on low-level classes such as `Scanner`",
           "correct": false
         }
       ],
@@ -15551,22 +15551,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "None; subclasses may narrow what they accept",
+          "text": "None; subclasses may narrow what their overridden methods accept",
           "correct": false
         },
         {
           "key": "B",
-          "text": "It violates LSP: the subclass is more restrictive than the behavior specified by the superclass",
+          "text": "It violates LSP: the subclass is more restrictive than specified",
           "correct": true
         },
         {
           "key": "C",
-          "text": "It violates OCP: the superclass was modified",
+          "text": "It violates OCP, because the superclass method was modified",
           "correct": false
         },
         {
           "key": "D",
-          "text": "It violates ISP: the method is unused",
+          "text": "It violates ISP, because the method is unused by some clients",
           "correct": false
         }
       ],
@@ -15599,12 +15599,12 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "It should be possible to change a module's behavior by extending it, without modifying its code",
+          "text": "A module's behavior can be extended without modifying its code",
           "correct": true
         },
         {
           "key": "D",
-          "text": "A module should be closed once it has been tested",
+          "text": "A module can be closed once it has been fully tested",
           "correct": false
         }
       ],
@@ -15713,12 +15713,12 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Open-closed principle",
+          "text": "Dependency inversion principle",
           "correct": false
         },
         {
           "key": "D",
-          "text": "YAGNI",
+          "text": "Single responsibility principle",
           "correct": false
         }
       ],
@@ -15855,22 +15855,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "No, because the code is not copy-pasted",
+          "text": "No, because the code is not copy-pasted from one place",
           "correct": false
         },
         {
           "key": "B",
-          "text": "No, because the results are the same",
+          "text": "No, because both give the same results for the same input",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Yes, but only if both are in the same class",
+          "text": "Yes, but only if both versions are in the same class",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Yes, because one piece of knowledge has two representations",
+          "text": "Yes, as one piece of knowledge has two representations",
           "correct": true
         }
       ],
@@ -15893,22 +15893,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "The project will become even later, because the added communication and learning overhead outweighs the extra manpower",
+          "text": "It will be later still, as new people need training and coordination",
           "correct": true
         },
         {
           "key": "B",
-          "text": "The project will finish on time, because effort is spread",
+          "text": "The project will finish on time, because the effort is spread out",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Nothing changes",
+          "text": "Nothing changes, as new developers start at full speed",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Quality will improve but the schedule will not",
+          "text": "Quality will improve, but the schedule will stay the same",
           "correct": false
         }
       ],
@@ -15939,17 +15939,17 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "`LogicManager` is open for extension and closed for modification with respect to new commands; `AddressBookParser` is not",
+          "text": "`LogicManager` follows OCP for new commands; `AddressBookParser` does not",
           "correct": true
         },
         {
           "key": "C",
-          "text": "Neither class follows OCP in this respect",
+          "text": "Neither class follows OCP here, since both depend on `Command`",
           "correct": false
         },
         {
           "key": "D",
-          "text": "OCP does not apply to commands",
+          "text": "OCP does not apply to commands, only to the model classes",
           "correct": false
         }
       ],
@@ -15979,17 +15979,17 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "YAGNI",
+          "text": "Liskov substitution principle",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Dependency inversion: the high-level module and the implementations both depend on abstractions",
+          "text": "Dependency inversion principle",
           "correct": true
         },
         {
           "key": "D",
-          "text": "Brooks' law",
+          "text": "Single responsibility principle",
           "correct": false
         }
       ],
@@ -16015,22 +16015,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "YAGNI",
+          "text": "Liskov substitution principle",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Liskov substitution",
-          "correct": false
-        },
-        {
-          "key": "C",
           "text": "Single responsibility of `AddressBook`",
           "correct": false
         },
         {
+          "key": "C",
+          "text": "Dependency inversion principle",
+          "correct": false
+        },
+        {
           "key": "D",
-          "text": "Interface segregation: the client is not forced to depend on the mutating methods it does not use",
+          "text": "Interface segregation principle",
           "correct": true
         }
       ],
@@ -16057,7 +16057,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Separation of concerns and the single responsibility principle",
+          "text": "Separation of concerns and single responsibility",
           "correct": true
         },
         {
@@ -16067,12 +16067,12 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Liskov substitution and interface segregation",
+          "text": "Liskov substitution and interface segregation principles",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Law of Demeter only",
+          "text": "The Law of Demeter and dependency inversion",
           "correct": false
         }
       ],
@@ -16095,22 +16095,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Yes",
+          "text": "Yes, they differ in whether stages can overlap",
           "correct": false
         },
         {
           "key": "B",
-          "text": "No: they are the same model; the two basic ones are the sequential (waterfall) model and the iterative model",
+          "text": "No: they are the same model, contrasted with the iterative model",
           "correct": true
         },
         {
           "key": "C",
-          "text": "No: the two basic ones are Scrum and XP",
+          "text": "No: the two basic ones are Scrum and Extreme Programming (XP)",
           "correct": false
         },
         {
           "key": "D",
-          "text": "No: the waterfall model is a kind of iterative model",
+          "text": "No: the waterfall model is a kind of iterative model with one cycle",
           "correct": false
         }
       ],
@@ -16143,8 +16143,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "The iterative model can be breadth-first or depth-first",
-          "correct": true
+          "text": "The iterative model is breadth-first, while sequential is depth-first",
+          "correct": false
         },
         {
           "key": "D",
@@ -16171,17 +16171,17 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Iterative, because the plan keeps changing",
+          "text": "Iterative, because the plan keeps changing every iteration",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Both equally",
+          "text": "Both equally, since deadlines are set by effort, not process",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Sequential, because there is no intermediate working version to fall back on",
+          "text": "Sequential, as it has no working version to fall back on",
           "correct": true
         },
         {
@@ -16209,22 +16209,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "A complete requirements document",
+          "text": "A complete requirements document for the next release",
           "correct": false
         },
         {
           "key": "B",
-          "text": "A signed-off design",
+          "text": "A signed-off design that later iterations must follow",
           "correct": false
         },
         {
           "key": "C",
-          "text": "A new team structure",
+          "text": "A new team structure, chosen from the previous results",
           "correct": false
         },
         {
           "key": "D",
-          "text": "New knowledge — decided in advance by stating what would show the iteration succeeded and what decision the answer will drive",
+          "text": "New knowledge, from a question set before it starts",
           "correct": true
         }
       ],
@@ -16247,22 +16247,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Deployment, operation and maintenance are lifecycle activities, and what happens then feeds back into development",
-          "correct": true
-        },
-        {
-          "key": "B",
-          "text": "Only defect fixing counts as a lifecycle activity",
+          "text": "Only defect fixing counts as a lifecycle activity after release",
           "correct": false
         },
         {
+          "key": "B",
+          "text": "They are part of the lifecycle and feed back into development",
+          "correct": true
+        },
+        {
           "key": "C",
-          "text": "The SDLC is over; later changes are a separate project",
+          "text": "The SDLC is over; later changes form a separate project",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Process models all name and divide these activities in the same way",
+          "text": "Process models all name and divide these activities the same way",
           "correct": false
         }
       ],
@@ -16295,8 +16295,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Customer collaboration (over contract negotiation)",
-          "correct": true
+          "text": "Contract negotiation (over customer collaboration)",
+          "correct": false
         },
         {
           "key": "D",
@@ -16304,7 +16304,7 @@ globalThis.COURSE_QUESTIONS = {
           "correct": false
         }
       ],
-      "explanation": "The manifesto values responding to change over following a plan. The items on the right still have value; the items on the left are valued more.",
+      "explanation": "The manifesto values individuals and interactions, working software, customer collaboration and responding to change over processes and tools, comprehensive documentation, contract negotiation and following a plan. The latter still have value; the former are valued more.",
       "optional": false
     },
     {
@@ -16333,8 +16333,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "XP and Scrum are two well-known agile processes",
-          "correct": true
+          "text": "They require detailed upfront documentation before any coding",
+          "correct": false
         },
         {
           "key": "D",
@@ -16404,8 +16404,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "Every Sprint in a project has the same length",
-          "correct": true
+          "text": "Sprint length changes each time to fit the planned work",
+          "correct": false
         },
         {
           "key": "C",
@@ -16418,7 +16418,7 @@ globalThis.COURSE_QUESTIONS = {
           "correct": false
         }
       ],
-      "explanation": "The Sprint must end on time; incomplete work returns to the Product Backlog. The next Sprint begins immediately after the previous one.",
+      "explanation": "Sprints are time-boxed and keep the same length. The Sprint must end on time, and incomplete work returns to the Product Backlog; the next Sprint begins immediately after the previous one.",
       "optional": false
     },
     {
@@ -16475,22 +16475,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Changing the Sprint Goal to match what can be finished",
+          "text": "Changing the Sprint Goal to match what can actually be finished",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Extending the Sprint by a week",
+          "text": "Extending the Sprint by a week so that the item can be completed",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Nothing; the plan is frozen",
+          "text": "Nothing; the Sprint Backlog is frozen once the Sprint starts",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Updating the Sprint Backlog and renegotiating scope with the Product Owner, as long as the Sprint Goal survives",
+          "text": "Renegotiating scope with the Product Owner, keeping the Sprint Goal",
           "correct": true
         }
       ],
@@ -16513,22 +16513,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Sprint Review — team and stakeholders inspect the Increment; Sprint Retrospective — the team inspects how it worked and chooses improvements",
+          "text": "Review — stakeholders inspect the Increment; Retrospective — the team inspects its way of working",
           "correct": true
         },
         {
           "key": "B",
-          "text": "Sprint Review — the team inspects how it worked; Sprint Retrospective — stakeholders inspect the Increment",
+          "text": "Review — the team inspects its way of working; Retrospective — stakeholders inspect the Increment",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Both inspect the Increment",
+          "text": "Both inspect the Increment, first with the team and then with stakeholders",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Both are optional",
+          "text": "Both are optional, and the team may skip either if time is short",
           "correct": false
         }
       ],
@@ -16556,17 +16556,17 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "Developers synchronizing their plans and surfacing what is blocking them; it is not a problem-solving meeting",
+          "text": "Syncing plans and surfacing blockers, not solving problems",
           "correct": true
         },
         {
           "key": "C",
-          "text": "Reporting progress to the Product Owner",
+          "text": "Reporting progress to the Product Owner, task by task",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Reviewing the Increment with stakeholders",
+          "text": "Reviewing the Increment with stakeholders, every day",
           "correct": false
         }
       ],
@@ -16632,17 +16632,17 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "It uses unusual practices that no other process uses",
+          "text": "It uses unusual practices that other processes usually avoid",
           "correct": false
         },
         {
           "key": "B",
-          "text": "It has no planning at all",
+          "text": "It has no planning at all, only coding",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Not the practices it uses but how often it uses them — pushing good practices to happen continuously",
+          "text": "How often it uses good practices: continuously",
           "correct": true
         },
         {
@@ -16680,12 +16680,12 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "It is a customizable framework rather than a single fixed process",
-          "correct": true
+          "text": "It is one fixed process that must be followed without changes",
+          "correct": false
         },
         {
           "key": "D",
-          "text": "It requires the use of UML",
+          "text": "It requires the use of UML diagrams in its documents",
           "correct": false
         },
         {
@@ -16694,7 +16694,7 @@ globalThis.COURSE_QUESTIONS = {
           "correct": true
         }
       ],
-      "explanation": "Phases and iterations are different things: a phase says where the project is in its overall arc, while an iteration is one pass of work through several workflows. UP does not require UML.",
+      "explanation": "UP is a customizable framework, not a single fixed process, and it does not require UML. Phases and iterations are different things: a phase says where the project is in its overall arc, while an iteration is one pass of work through several workflows.",
       "optional": true
     },
     {
@@ -16794,7 +16794,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Braking software for a car, with regulation-prescribed requirements and stage-by-stage evidence required",
+          "text": "Car braking software with prescribed requirements and staged evidence",
           "correct": true
         },
         {
@@ -16832,22 +16832,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "An agile process similar to Scrum",
+          "text": "An agile process similar to Scrum, with five-week sprints",
           "correct": false
         },
         {
           "key": "B",
-          "text": "A framework for assessing and improving an organization's process, defining five maturity levels",
+          "text": "A framework for assessing and improving process maturity",
           "correct": true
         },
         {
           "key": "C",
-          "text": "A UML diagram type",
+          "text": "A UML diagram type for showing process workflows",
           "correct": false
         },
         {
           "key": "D",
-          "text": "A tool for continuous integration",
+          "text": "A tool for continuous integration from Carnegie Mellon",
           "correct": false
         }
       ],
@@ -16915,12 +16915,12 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "Customer",
+          "text": "Customer or sponsor",
           "correct": false
         },
         {
           "key": "C",
-          "text": "End user",
+          "text": "End user of the product",
           "correct": false
         },
         {
@@ -16953,13 +16953,13 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "How-to guides — goal-oriented",
-          "correct": true
+          "text": "How-to guides — understanding-oriented",
+          "correct": false
         },
         {
           "key": "C",
-          "text": "Explanation — understanding-oriented",
-          "correct": true
+          "text": "Explanation — goal-oriented",
+          "correct": false
         },
         {
           "key": "D",
@@ -16967,7 +16967,7 @@ globalThis.COURSE_QUESTIONS = {
           "correct": true
         }
       ],
-      "explanation": "These four have different purposes and need different approaches: a lesson, a series of steps, background and context, and an accurate and complete description.",
+      "explanation": "Tutorials are learning-oriented, how-to guides goal-oriented, explanation understanding-oriented and reference information-oriented: a lesson, a series of steps, background and context, and an accurate and complete description.",
       "optional": false
     },
     {
@@ -16986,22 +16986,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "For ease of version tracking, and a writer-friendly format lets non-programmers edit it",
+          "text": "It is easy to track in version control and easy for writers to edit",
           "correct": true
         },
         {
           "key": "B",
-          "text": "Text files load faster in browsers",
+          "text": "Text files load faster in browsers than other formats",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Binary formats cannot hold diagrams",
+          "text": "Binary formats cannot hold diagrams or tables, so text is required",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Text formats need no tools",
+          "text": "Text formats need no tools, so anyone can read them anywhere",
           "correct": false
         }
       ],
@@ -17034,8 +17034,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Using simple and direct explanations",
-          "correct": true
+          "text": "Repeating key points in every section so none is missed",
+          "correct": false
         },
         {
           "key": "D",
@@ -17048,7 +17048,7 @@ globalThis.COURSE_QUESTIONS = {
           "correct": false
         }
       ],
-      "explanation": "Accuracy and comprehensiveness are not enough. Diagrams should appear where they explain something; separate sections per artifact type signal a misunderstanding of the documentation's purpose.",
+      "explanation": "Accuracy and comprehensiveness are not enough. Diagrams should appear where they explain something; separate sections per artifact type signal a misunderstanding of the documentation's purpose, and repetition adds no value.",
       "optional": false
     },
     {
@@ -17067,22 +17067,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "It is shorter than a bottom-up one",
+          "text": "It is shorter than a bottom-up one, so it can be read faster",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Readers can follow the path that interests them down to the component they want to study in depth",
+          "text": "Readers can go down only the paths that interest them",
           "correct": true
         },
         {
           "key": "C",
-          "text": "It forces readers to read the entire document",
+          "text": "It forces readers to read the entire document in order",
           "correct": false
         },
         {
           "key": "D",
-          "text": "It avoids the need for diagrams",
+          "text": "It avoids the need for diagrams in the document",
           "correct": false
         }
       ],
@@ -17185,22 +17185,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Use plenty of examples",
+          "text": "Use plenty of examples, one per command",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Describe top-down",
+          "text": "Describe the design top-down, breadth-first",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Keep documentation in a text format",
+          "text": "Keep documentation in a text format such as Markdown",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Describe the similarities in one place rather than duplicating text for each similar item",
+          "text": "Describe similarities once instead of repeating them",
           "correct": true
         }
       ],
@@ -17223,22 +17223,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "An elegant reusable solution to a commonly recurring problem within a given context in software design",
-          "correct": true
+          "text": "An architectural style applied to the whole system at once",
+          "correct": false
         },
         {
           "key": "B",
-          "text": "An architectural style for the whole system",
+          "text": "A design that appears repeatedly in one particular code base",
           "correct": false
         },
         {
           "key": "C",
-          "text": "A design that appears repeatedly in a code base",
-          "correct": false
+          "text": "An elegant, reusable solution to a recurring problem in a given context",
+          "correct": true
         },
         {
           "key": "D",
-          "text": "A good design technique invented by the Gang of Four",
+          "text": "A good design technique invented by the Gang of Four, and only by them",
           "correct": false
         }
       ],
@@ -17353,8 +17353,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "A `public` class-level method such as `getInstance()` that returns the single instance",
-          "correct": true
+          "text": "A `public` instance variable that other classes check before creating one",
+          "correct": false
         },
         {
           "key": "D",
@@ -17381,7 +17381,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "The singleton object acts like a global variable, increasing coupling across the code base",
+          "text": "The singleton object acts like a global variable, increasing coupling",
           "correct": true
         },
         {
@@ -17391,8 +17391,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "In testing, singleton objects carry data from one test to another",
-          "correct": true
+          "text": "It makes the code run noticeably slower on every access",
+          "correct": false
         },
         {
           "key": "D",
@@ -17400,7 +17400,7 @@ globalThis.COURSE_QUESTIONS = {
           "correct": false
         }
       ],
-      "explanation": "Singleton is easy to apply and effective, but it has significant cons. The course suggests using it only when multiple instances could be created by mistake and that would have real negative consequences.",
+      "explanation": "Singleton is easy to apply and effective, but it has significant cons: global-variable-like coupling, objects that are hard to replace with stubs, and data carried from one test to another. Speed is not among them. The course suggests using it only when multiple instances could be created by mistake and that would have real negative consequences.",
       "optional": false
     },
     {
@@ -17457,22 +17457,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Each command is implemented as a static method",
+          "text": "Each command is implemented as a static method of one utility class",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Commands that can be created only once",
+          "text": "Commands that can be created only once and are then reused",
           "correct": false
         },
         {
           "key": "C",
-          "text": "A single class with a large `switch` over command names",
+          "text": "A single class with a large `switch` over all the command names",
           "correct": false
         },
         {
           "key": "D",
-          "text": "A general Command type whose objects can be passed around, stored and executed without knowing the specific type of command",
+          "text": "A general Command type, executed without knowing the concrete command",
           "correct": true
         }
       ],
@@ -17538,7 +17538,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "Two classes, such as `BookTitle` for the shared information and `BookCopy` for the unique information",
+          "text": "Two classes: `BookTitle` for shared data, `BookCopy` for per-copy data",
           "correct": true
         },
         {
@@ -17612,22 +17612,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Facade; the facade class",
+          "text": "Facade; the class through which the UI reaches Logic",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Singleton; the single instance",
+          "text": "Singleton; the only instance that may run commands",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Command; the invoker that executes commands without knowing their concrete type",
+          "text": "Command; the invoker that runs commands of any type",
           "correct": true
         },
         {
           "key": "D",
-          "text": "Abstraction Occurrence; the abstraction",
+          "text": "Abstraction Occurrence; the abstraction of each command",
           "correct": false
         }
       ],
@@ -17668,7 +17668,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "Facade: access to the component goes through one class without exposing its internals",
+          "text": "Facade",
           "correct": true
         }
       ],
@@ -17693,22 +17693,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Singletons act like global variables and are hard to replace with stubs in tests",
+          "text": "They act like global variables and are hard to replace with stubs",
           "correct": true
         },
         {
           "key": "B",
-          "text": "Singletons cannot have instance methods",
+          "text": "Singletons cannot have instance methods, only static ones",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Singletons cannot implement interfaces",
+          "text": "Singletons are unable to implement interfaces such as `Model`",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Singletons need more memory",
+          "text": "Singletons need more memory than objects passed around",
           "correct": false
         }
       ],
@@ -17731,7 +17731,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Callers always respect preconditions",
+          "text": "Callers can be trusted to respect every precondition",
           "correct": false
         },
         {
@@ -17741,12 +17741,12 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Performance matters more than correctness",
+          "text": "Performance matters more than correctness in most code",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Errors should be handled only at the user interface",
+          "text": "Errors should be handled at the user interface, not deeper down",
           "correct": false
         }
       ],
@@ -17769,22 +17769,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Copies are faster to access",
+          "text": "Copies are faster to access than the original field in the heap",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Because Java cannot return fields directly",
+          "text": "Java cannot return a private field directly to callers",
           "correct": false
         },
         {
           "key": "C",
-          "text": "So that a caller who modifies the returned object cannot affect the internal `config`",
+          "text": "So callers that change the returned object cannot affect the field",
           "correct": true
         },
         {
           "key": "D",
-          "text": "To reduce memory use",
+          "text": "To reduce memory use by sharing one copy among callers",
           "correct": false
         }
       ],
@@ -17807,7 +17807,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Yes, because the field can only be set through a method",
+          "text": "Yes, because the field can be set only through this method",
           "correct": false
         },
         {
@@ -17817,12 +17817,12 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "No, because setters are never allowed",
+          "text": "No, because setters are not allowed for compulsory associations",
           "correct": false
         },
         {
           "key": "D",
-          "text": "No, because `setGuarantor(null)` would leave an Account with no Guarantor",
+          "text": "No: `setGuarantor(null)` would leave an Account with no Guarantor",
           "correct": true
         }
       ],
@@ -17845,22 +17845,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "A referential integrity violation: James's girlfriend is Jean, but Jean's boyfriend is not James",
+          "text": "Referential integrity is violated: Jean's boyfriend is not James",
           "correct": true
         },
         {
           "key": "B",
-          "text": "A compile error",
+          "text": "A compile error, since `Woman` has no `setGirlfriend` method",
           "correct": false
         },
         {
           "key": "C",
-          "text": "A multiplicity violation in `Man`",
+          "text": "A multiplicity violation in `Man`, which allows only one link",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Nothing; the two links are independent",
+          "text": "The two links are independent, so no problem results",
           "correct": false
         }
       ],
@@ -17921,22 +17921,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "DbC checks preconditions inside the operation and throws exceptions",
+          "text": "DbC checks preconditions inside the operation and throws exceptions if unmet",
           "correct": false
         },
         {
           "key": "B",
-          "text": "DbC assumes the caller is responsible for meeting preconditions; if they are not met, the operation's behavior is unspecified",
+          "text": "DbC makes the caller responsible; unmet preconditions mean unspecified behavior",
           "correct": true
         },
         {
           "key": "C",
-          "text": "DbC has no preconditions",
+          "text": "DbC has no preconditions, only postconditions and invariants",
           "correct": false
         },
         {
           "key": "D",
-          "text": "DbC requires every method to be static",
+          "text": "DbC requires each method to be static so it can be verified",
           "correct": false
         }
       ],
@@ -17974,11 +17974,11 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "Eiffel supports it natively",
-          "correct": true
+          "text": "It can be used only in languages with built-in support",
+          "correct": false
         }
       ],
-      "explanation": "DbC is an approach to specifying interfaces and can be used within an OOP solution. Languages without built-in support can use assertions.",
+      "explanation": "DbC is an approach to specifying interfaces and can be used within an OOP solution. Eiffel supports it natively; languages without built-in support, such as Java and C++, can use assertions.",
       "optional": true
     },
     {
@@ -17999,22 +17999,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "It leaves the `Person`–`Name` association optional",
+          "text": "It leaves the `Person`–`Name` association optional for callers",
           "correct": false
         },
         {
           "key": "B",
-          "text": "It is design by contract, since nothing is checked",
+          "text": "It is design by contract, since the caller is trusted with nulls",
           "correct": false
         },
         {
           "key": "C",
-          "text": "It enforces compulsory, immutable associations: the links must exist at construction and cannot be changed afterwards",
+          "text": "It enforces compulsory links that cannot change after construction",
           "correct": true
         },
         {
           "key": "D",
-          "text": "It enforces referential integrity of a bidirectional link",
+          "text": "It enforces referential integrity of a bidirectional link to `Tag`",
           "correct": false
         }
       ],
@@ -18044,7 +18044,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "A stub",
+          "text": "A stub for tests",
           "correct": false
         },
         {
@@ -18054,7 +18054,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "A defensive copy, so that changes to the returned list do not affect the internal data",
+          "text": "A defensive copy",
           "correct": true
         }
       ],
@@ -18080,7 +18080,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "A precondition that the caller is responsible for meeting",
+          "text": "A precondition the caller must ensure",
           "correct": true
         },
         {
@@ -18118,22 +18118,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Because test cases cannot be automated",
+          "text": "Test cases for it cannot be automated by current tools",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Because it often requires a massive or infinite number of test cases",
+          "text": "It often needs a massive or infinite number of test cases",
           "correct": true
         },
         {
           "key": "C",
-          "text": "Because it finds too many bugs",
+          "text": "It finds too many bugs for the team to fix in time",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Because specifications are always incomplete",
+          "text": "Specifications are often too incomplete to derive all tests",
           "correct": false
         }
       ],
@@ -18199,17 +18199,17 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "Use inputs chosen at random",
+          "text": "Use inputs chosen at random from the whole input space",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Cover as many lines of code as possible",
+          "text": "Cover as many lines of code as possible in a single test",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Target a potential fault that is not already targeted by existing test cases",
+          "text": "Target a potential fault no existing test case targets",
           "correct": true
         }
       ],
@@ -18270,18 +18270,18 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Black-box — test cases designed exclusively from the SUT's specified external behavior",
+          "text": "Black-box — test cases designed from the SUT's specified external behavior",
           "correct": true
         },
         {
           "key": "B",
-          "text": "White-box (glass-box) — test cases designed from what is known about the implementation",
+          "text": "White-box — test cases designed from knowledge of the implementation",
           "correct": true
         },
         {
           "key": "C",
-          "text": "Gray-box — test case design uses some important information about the implementation",
-          "correct": true
+          "text": "Gray-box — test cases chosen at random, without any specification",
+          "correct": false
         },
         {
           "key": "D",
@@ -18289,7 +18289,7 @@ globalThis.COURSE_QUESTIONS = {
           "correct": false
         }
       ],
-      "explanation": "Black-box is also called specification-based or responsibility-based; white-box is also called glass-box, structured or implementation-based.",
+      "explanation": "Black-box is also called specification-based or responsibility-based; white-box is also called glass-box, structured or implementation-based. Gray-box design uses some important information about the implementation.",
       "optional": false
     },
     {
@@ -18346,22 +18346,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Only for unit testing individual methods",
+          "text": "For unit testing individual methods, one test per step",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Only to decide the order of integration",
+          "text": "To decide the order of integration, one component per use case",
           "correct": false
         },
         {
           "key": "C",
-          "text": "For system and acceptance testing, e.g. the MSS as one test case and each variation due to extensions as another",
+          "text": "For system and acceptance tests: the MSS and each extension as test cases",
           "correct": true
         },
         {
           "key": "D",
-          "text": "They cannot, since they contain no code",
+          "text": "They cannot, since they contain no code or input data",
           "correct": false
         }
       ],
@@ -18391,7 +18391,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "Acceptance testing",
+          "text": "Acceptance testing, done by users against the requirements",
           "correct": false
         },
         {
@@ -18401,7 +18401,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "White-box, because test cases are chosen from knowledge of the implementation",
+          "text": "White-box, as cases are chosen from knowledge of the code",
           "correct": true
         }
       ],
@@ -18424,17 +18424,17 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Most SUTs process all possible inputs in a small number of distinct ways",
+          "text": "Most SUTs process inputs in a small number of distinct ways",
           "correct": true
         },
         {
           "key": "B",
-          "text": "Bugs are evenly spread over all inputs",
+          "text": "Bugs are evenly spread over all the possible inputs of a SUT",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Every input is processed by the SUT in a unique way",
+          "text": "Every input is processed by the SUT in its own unique way",
           "correct": false
         },
         {
@@ -18462,7 +18462,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Avoid testing too many inputs from one partition, which improves efficiency",
+          "text": "Avoid testing too many inputs from one partition, improving efficiency",
           "correct": true
         },
         {
@@ -18472,12 +18472,12 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Prove that the SUT has no bugs",
+          "text": "Prove that the SUT has no bugs once every partition passes",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Avoid reading the specification",
+          "text": "Skip the specification, since partitions come from the code alone",
           "correct": false
         }
       ],
@@ -18500,7 +18500,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "[1..6], [7..12]",
+          "text": "[MIN_INT..6], [7..MAX_INT]",
           "correct": false
         },
         {
@@ -18515,7 +18515,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "[even numbers], [odd numbers]",
+          "text": "[negative], [even numbers], [odd numbers]",
           "correct": false
         }
       ],
@@ -18538,22 +18538,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "`null`",
+          "text": "`null`, since a null name is unlikely to be passed in",
           "correct": false
         },
         {
           "key": "B",
-          "text": "The 51-character string",
+          "text": "The 51-character string, since it is invalid anyway",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Either the 50-character or the 40-character string, since both are in the same partition",
+          "text": "The 50- or the 40-character one, as both are in the same partition",
           "correct": true
         },
         {
           "key": "D",
-          "text": "None; all four are in different partitions",
+          "text": "None; all four are in different partitions, so all are needed",
           "correct": false
         }
       ],
@@ -18581,17 +18581,17 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "Partitions can be found only by reading the code",
+          "text": "Partitions are found by reading the code rather than the spec",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Each input value is always its own partition",
+          "text": "Each input value is its own partition, as in an enum",
           "correct": false
         },
         {
           "key": "D",
-          "text": "A partition need not consist of adjacent values, e.g. prime and non-prime numbers for `isPrime`",
+          "text": "A partition need not be contiguous, e.g. primes for `isPrime`",
           "correct": true
         }
       ],
@@ -18654,22 +18654,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Choosing a few representative inputs from each equivalence partition",
+          "text": "Picking a few inputs from each equivalence partition",
           "correct": true
         },
         {
           "key": "B",
-          "text": "Exhaustive testing of all strings",
+          "text": "Exhaustive testing of all possible strings, in a loop",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Measuring path coverage",
+          "text": "Measuring path coverage of `isNonZeroUnsignedInteger`",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Exploratory testing",
+          "text": "Exploratory testing, guided by intuition",
           "correct": false
         }
       ],
@@ -18697,17 +18697,17 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "Bugs often result from incorrect handling of the boundaries of equivalence partitions",
+          "text": "Bugs often come from mishandling the boundaries of partitions",
           "correct": true
         },
         {
           "key": "C",
-          "text": "Boundaries are the only inputs users ever enter",
+          "text": "Boundaries are the inputs that users enter most often",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Every partition has exactly two boundaries",
+          "text": "Each partition has exactly two boundaries to be tested",
           "correct": false
         }
       ],
@@ -18731,23 +18731,23 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Yes",
+          "text": "Yes: values inside a partition behave alike, so they need no tests",
           "correct": false
         },
         {
           "key": "B",
-          "text": "No: BVA recommends avoiding boundary values",
+          "text": "No: BVA recommends avoiding boundary values, which are rarely wrong",
           "correct": false
         },
         {
           "key": "C",
-          "text": "No: test both boundary and non-boundary values, giving priority to boundary values",
-          "correct": true
+          "text": "No: BVA applies only to strings, not to numbers",
+          "correct": false
         },
         {
           "key": "D",
-          "text": "No: BVA applies only to strings",
-          "correct": false
+          "text": "No: test non-boundary values too, but give boundaries priority",
+          "correct": true
         }
       ],
       "explanation": "BVA merely suggests that values on and around a boundary are more likely to cause errors. You should still test non-boundary values.",
@@ -18769,7 +18769,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "1, 6, 12",
+          "text": "1, 4, 6, 9, 12",
           "correct": false
         },
         {
@@ -18779,7 +18779,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "-1, 0, 13, 14",
+          "text": "-1, 0, 6, 13, 14",
           "correct": false
         },
         {
@@ -18807,7 +18807,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "A string of average length",
+          "text": "A string of average length, such as a typical name",
           "correct": false
         },
         {
@@ -18817,12 +18817,12 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Strings containing digits",
+          "text": "Strings containing digits or spaces",
           "correct": false
         },
         {
           "key": "D",
-          "text": "The empty string and a string of the maximum possible length",
+          "text": "The empty string and a longest-possible string",
           "correct": true
         }
       ],
@@ -18848,22 +18848,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "They sit on either side of the boundary between the invalid and valid partitions, where bugs are most likely",
-          "correct": true
+          "text": "They are the most common phone numbers that users enter",
+          "correct": false
         },
         {
           "key": "B",
-          "text": "They are the most common phone numbers",
+          "text": "They cover every equivalence partition of phone numbers",
           "correct": false
         },
         {
           "key": "C",
-          "text": "They cover every equivalence partition",
-          "correct": false
+          "text": "They straddle the invalid–valid boundary, where bugs are likely",
+          "correct": true
         },
         {
           "key": "D",
-          "text": "They are the only inputs the regular expression can reject or accept",
+          "text": "They are short, so the regular expression can check them quickly",
           "correct": false
         }
       ],
@@ -18886,12 +18886,12 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "It ensures a class has only one instance",
+          "text": "It ensures a class has only one instance, shared by all components",
           "correct": false
         },
         {
           "key": "B",
-          "text": "It decouples data, presentation and control logic by separating them into Model, View and Controller components",
+          "text": "It separates data, presentation and control logic to reduce coupling",
           "correct": true
         },
         {
@@ -18901,7 +18901,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "It hides a component's internals behind one class",
+          "text": "It hides a component's internals behind a single class, and routes calls",
           "correct": false
         }
       ],
@@ -18934,13 +18934,13 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Controller",
-          "correct": true
+          "text": "Event dispatcher",
+          "correct": false
         },
         {
           "key": "D",
-          "text": "Observer",
-          "correct": false
+          "text": "Controller",
+          "correct": true
         }
       ],
       "explanation": "The Model maintains the application state and operations on it; the View presents information and UI elements; the Controller interprets input and invokes operations on the model or updates to the view. The UI is typically the View plus the Controller.",
@@ -18962,22 +18962,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Facade — route all access through one class",
+          "text": "Facade — route all access to `StudentList` through one class",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Singleton — keep one instance of `StudentList`",
+          "text": "Singleton — keep one instance of `StudentList` for both UIs",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Command — wrap each change in an object",
+          "text": "Command — wrap each change to the list in an object",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Observer — force the communication through an interface known to both parties",
+          "text": "Observer — make both depend on an interface known to both",
           "correct": true
         }
       ],
@@ -19010,8 +19010,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Polymorphism lets each concrete observer respond to `update()` in its own way",
-          "correct": true
+          "text": "Each Observer polls the Observable at fixed intervals to detect changes",
+          "correct": false
         },
         {
           "key": "D",
@@ -19124,8 +19124,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Patterns should not be overused, since they bring overhead such as more classes or levels of abstraction",
-          "correct": true
+          "text": "Using more patterns always makes a design better, whatever the overhead",
+          "correct": false
         },
         {
           "key": "D",
@@ -19133,7 +19133,7 @@ globalThis.COURSE_QUESTIONS = {
           "correct": false
         }
       ],
-      "explanation": "Before applying a pattern, check that it gives a substantial improvement and that the trade-offs are acceptable; a pattern can be overkill.",
+      "explanation": "Patterns bring overhead such as more classes or levels of abstraction, so they should not be overused. Before applying one, check that it gives a substantial improvement and that the trade-offs are acceptable; a pattern can be overkill.",
       "optional": true
     },
     {
@@ -19152,22 +19152,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Only one pattern should be used per system",
+          "text": "Only one pattern should be used per system, to keep it simple",
           "correct": false
         },
         {
           "key": "B",
-          "text": "They are usually embedded in a larger design and sometimes applied in combination with other patterns",
+          "text": "They are usually part of a larger design, sometimes combined with others",
           "correct": true
         },
         {
           "key": "C",
-          "text": "Patterns replace the need for an architecture",
+          "text": "Patterns usually replace the need for an architecture",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Each pattern must be implemented in its own package",
+          "text": "Each pattern should be implemented in its own package",
           "correct": false
         }
       ],
@@ -19190,22 +19190,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "more specific, with narrower applicability",
+          "text": "more specific, with narrower applicability and less overlap",
           "correct": false
         },
         {
           "key": "B",
-          "text": "identical in scope",
+          "text": "identical in scope, differing just in their names",
           "correct": false
         },
         {
           "key": "C",
-          "text": "more general, with wider applicability and greater overlap among them",
+          "text": "more general, with wider applicability and more overlap",
           "correct": true
         },
         {
           "key": "D",
-          "text": "always expressed as formal rules",
+          "text": "always expressed as formal rules that can be checked",
           "correct": false
         }
       ],
@@ -19317,12 +19317,12 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Because each component must use a different style",
+          "text": "Because each component has to use a different style",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Because styles apply only to diagrams, not to the system",
+          "text": "Because styles apply to diagrams rather than to the system",
           "correct": false
         }
       ],
@@ -19350,8 +19350,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "In strict (closed) layering, a layer may use only the layer immediately below it",
-          "correct": true
+          "text": "In strict layering, a layer may also use layers above it when needed",
+          "correct": false
         },
         {
           "key": "C",
@@ -19383,17 +19383,17 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "They are synonyms",
+          "text": "They are synonyms for the same logical division",
           "correct": false
         },
         {
           "key": "B",
-          "text": "A layer is a physical machine; a tier is a package",
+          "text": "A layer is a physical machine; a tier is a package of classes",
           "correct": false
         },
         {
           "key": "C",
-          "text": "A layer is a logical division inside the software; a tier is a part that is deployed separately",
+          "text": "A layer is a logical division; a tier is deployed separately",
           "correct": true
         },
         {
@@ -19503,17 +19503,17 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "All components run on separate servers",
+          "text": "All components run on separate servers in the cloud",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Each component calls the next in a fixed sequence",
+          "text": "Each component calls the next in a fixed, predefined sequence",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Data flows through a series of filters",
+          "text": "Data flows through a series of filters connected by pipes",
           "correct": false
         }
       ],
@@ -19536,7 +19536,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Higher coupling in exchange for better performance",
+          "text": "Higher coupling in exchange for better run-time performance",
           "correct": false
         },
         {
@@ -19546,12 +19546,12 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Simpler deployment at the cost of security",
+          "text": "Simpler deployment at the cost of weaker security",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Fewer components at the cost of more code",
+          "text": "Fewer components at the cost of more code in each",
           "correct": false
         }
       ],
@@ -19574,22 +19574,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "The emitter calls each consumer directly",
+          "text": "The emitter calls each consumer directly, in a fixed order",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Consumers poll the emitter's database",
+          "text": "Consumers poll the emitter's database, which stores all events",
           "correct": false
         },
         {
           "key": "C",
-          "text": "The emitter publishes the event to a message broker, which delivers it to the subscribers",
+          "text": "It is published to a message broker, which delivers it to subscribers",
           "correct": true
         },
         {
           "key": "D",
-          "text": "The event is written to a shared file",
+          "text": "The event is written to a shared file that consumers read",
           "correct": false
         }
       ],
@@ -19612,22 +19612,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "How code inside a program is organized",
+          "text": "How code inside a program is organized into layers",
           "correct": false
         },
         {
           "key": "B",
-          "text": "How the system is packaged",
+          "text": "How the system is packaged and deployed",
           "correct": false
         },
         {
           "key": "C",
-          "text": "What triggers work",
+          "text": "What triggers work in the system, such as events",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Which parts request capabilities and which parts provide them",
+          "text": "Who requests capabilities and who provides them",
           "correct": true
         }
       ],
@@ -19660,16 +19660,16 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Versions must stay compatible",
-          "correct": true
+          "text": "Methods can no longer return values",
+          "correct": false
         },
         {
           "key": "D",
-          "text": "Security becomes prominent",
-          "correct": true
+          "text": "Code must be written in a different language",
+          "correct": false
         }
       ],
-      "explanation": "A timeout does not reveal whether the server failed before or after doing the work, a new server may receive requests from an old client, and the server must decide who may read or change shared data.",
+      "explanation": "A network boundary adds latency, partial failure, version compatibility and security concerns: a timeout does not reveal whether the server failed before or after doing the work, a new server may receive requests from an old client, and the server must decide who may read or change shared data. Remote calls still return results, and both sides may use the same language.",
       "optional": false
     },
     {
@@ -19688,22 +19688,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "One product is built as a collection of independently deployable services, each focused on a capability",
+          "text": "Independently deployable services, each focused on one capability",
           "correct": true
         },
         {
           "key": "B",
-          "text": "All services share a single database",
+          "text": "All services share a single database, which keeps their data consistent",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Each service is at most a few hundred lines of code",
+          "text": "Each service is at most a few hundred lines of code long",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Each service runs without any server",
+          "text": "Each service runs without any server, billed per call",
           "correct": false
         }
       ],
@@ -19731,8 +19731,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "Communication: mostly calls within one process vs requests or messages across a network",
-          "correct": true
+          "text": "Communication: requests across a network vs calls within one process",
+          "correct": false
         },
         {
           "key": "C",
@@ -19764,23 +19764,23 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Both are architectural styles required for microservices",
+          "text": "Both are architectural styles that microservices are required to use",
           "correct": false
         },
         {
           "key": "B",
-          "text": "A container packages a program with the runtime, libraries and configuration it needs; serverless lets you deploy code without managing the servers that run it",
-          "correct": true
+          "text": "A container is a function that is billed per execution by the provider",
+          "correct": false
         },
         {
           "key": "C",
-          "text": "A container is a function billed per execution",
+          "text": "Serverless means the code runs on the user's own machine, not a server",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Serverless means the code runs on the user's machine",
-          "correct": false
+          "text": "Containers bundle a program with what it needs; serverless hides the servers",
+          "correct": true
         }
       ],
       "explanation": "Both are deployment approaches, not architectural styles, and neither is required for microservices. Docker is a well-known container tool; AWS Lambda is a well-known serverless service.",
@@ -19884,7 +19884,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Relaxed layering, because a higher layer may use more than just the layer immediately below it",
+          "text": "Relaxed layering, as a higher layer may skip the layer below it",
           "correct": true
         },
         {
@@ -19899,7 +19899,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "Tiered, because each component is deployed separately",
+          "text": "Tiered, because each component may be deployed separately",
           "correct": false
         }
       ],
@@ -20015,7 +20015,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "3",
+          "text": "12",
           "correct": false
         }
       ],
@@ -20081,13 +20081,13 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "It rests on the observation that a bug is rarely the result of more than two interacting factors",
+          "text": "It rests on the observation that bugs rarely involve more than two interacting factors",
           "correct": true
         },
         {
           "key": "C",
-          "text": "It yields fewer test cases than all combinations and more than at least once",
-          "correct": true
+          "text": "It yields more test cases than all combinations, to be safe",
+          "correct": false
         },
         {
           "key": "D",
@@ -20095,7 +20095,7 @@ globalThis.COURSE_QUESTIONS = {
           "correct": false
         }
       ],
-      "explanation": "All pairs is a middle ground between all combinations and at least once.",
+      "explanation": "All pairs is a middle ground between all combinations and at least once: it yields fewer test cases than all combinations and more than at least once.",
       "optional": false
     },
     {
@@ -20119,18 +20119,18 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "Picks one random value per input",
-          "correct": false
+          "text": "Picks a random subset of the cases another strategy generates",
+          "correct": true
         },
         {
           "key": "C",
-          "text": "Runs the test cases in random order",
+          "text": "Picks one random value per input and tests it on its own",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Generates test cases using one of the other strategies and then picks a subset randomly",
-          "correct": true
+          "text": "Runs the existing test cases in a random order each time",
+          "correct": false
         }
       ],
       "explanation": "It is used when the set produced by another strategy is too big to run in full.",
@@ -20152,22 +20152,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "It cannot confirm that square labels are printed, because \"Cherry\" never appears in a positive test case",
-          "correct": true
+          "text": "The test case has too few inputs to be a combination test",
+          "correct": false
         },
         {
           "key": "B",
-          "text": "The test case has too few inputs",
+          "text": "There is no problem; \"Cherry\" has already been tested",
           "correct": false
         },
         {
           "key": "C",
-          "text": "None; \"Cherry\" has been tested",
-          "correct": false
+          "text": "\"Cherry\" never appears in a positive test, so its label is unchecked",
+          "correct": true
         },
         {
           "key": "D",
-          "text": "\"Cherry\" should be tested only with invalid prices",
+          "text": "\"Cherry\" should be tested with invalid prices only",
           "correct": false
         }
       ],
@@ -20190,22 +20190,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "It has too many inputs",
+          "text": "It has too many inputs for a single test case",
           "correct": false
         },
         {
           "key": "B",
-          "text": "It cannot confirm that each invalid input is handled correctly, since the SUT may stop at the first one it detects",
+          "text": "The SUT may stop at the first invalid input it finds",
           "correct": true
         },
         {
           "key": "C",
-          "text": "Negative numbers cannot be tested",
+          "text": "Negative numbers cannot be tested, as prices may not be negative",
           "correct": false
         },
         {
           "key": "D",
-          "text": "It should expect two error messages",
+          "text": "It should expect two error messages, one for each input",
           "correct": false
         }
       ],
@@ -20228,22 +20228,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Yes",
+          "text": "Yes, as the heuristics fix exactly which test cases to write",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Yes, but only for boolean inputs",
+          "text": "Yes, but only when all the inputs are boolean values",
           "correct": false
         },
         {
           "key": "C",
-          "text": "No; the heuristics are speculative and cannot give a precise number",
+          "text": "No; the heuristics are speculative and give no precise number",
           "correct": true
         },
         {
           "key": "D",
-          "text": "No; they always give the all-combinations count",
+          "text": "No; they give the same count as all combinations would",
           "correct": false
         }
       ],
@@ -20266,22 +20266,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Ignore it; inputs are always independent",
+          "text": "Ignore it, since inputs are independent of each other in tests",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Remove `isAbsent` from all test cases",
+          "text": "Remove `isAbsent` from all test cases to avoid the dependency",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Test `isAbsent` true with every exam score",
+          "text": "Test `isAbsent` true with every exam score, expecting a pass",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Add a case with `isAbsent` true and a non-zero score expecting an error, and keep `isAbsent` false in the cases that test other exam scores",
+          "text": "Treat `isAbsent` true with a non-zero score as one invalid case",
           "correct": true
         }
       ],
@@ -20344,22 +20344,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Another name for testing",
+          "text": "Another name for testing, done by a separate QA team",
           "correct": false
         },
         {
           "key": "B",
-          "text": "The process of ensuring that the software being built has the required levels of quality",
+          "text": "Ensuring the software has the required levels of quality",
           "correct": true
         },
         {
           "key": "C",
-          "text": "The final phase of a project, after coding",
+          "text": "The final phase of a project, carried out after coding",
           "correct": false
         },
         {
           "key": "D",
-          "text": "A tool that measures code coverage",
+          "text": "A tool that measures the code coverage of the test suite",
           "correct": false
         }
       ],
@@ -20430,8 +20430,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Acceptance testing is more about validation",
-          "correct": true
+          "text": "Acceptance testing is mostly about verification",
+          "correct": false
         },
         {
           "key": "D",
@@ -20439,7 +20439,7 @@ globalThis.COURSE_QUESTIONS = {
           "correct": false
         }
       ],
-      "explanation": "Which category an activity falls into is not that important; what matters is that both are done. A system crash is more likely a verification failure.",
+      "explanation": "Developer testing is more about verification and acceptance testing more about validation, but which category an activity falls into is not that important; what matters is that both are done. A system crash is more likely a verification failure.",
       "optional": false
     },
     {
@@ -20514,7 +20514,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "It combines testing with static analysis, and is mainly verification",
+          "text": "It combines testing with static analysis; mostly verification",
           "correct": true
         }
       ],
@@ -20537,22 +20537,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Security is part of software engineering throughout, not a specialist activity added after the software is finished",
+          "text": "Security is built in throughout, not added once the software is done",
           "correct": true
         },
         {
           "key": "B",
-          "text": "Security features are sold as a separate product",
+          "text": "Security features are designed separately and sold as an add-on product",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Security experts review the software after it is finished",
+          "text": "Security experts review the software once it is finished",
           "correct": false
         },
         {
           "key": "D",
-          "text": "The design is kept secret",
+          "text": "The design is kept secret so attackers cannot study it",
           "correct": false
         }
       ],
@@ -20575,22 +20575,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "The belief that every user is malicious",
+          "text": "The belief that every user is malicious and could attack",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Questioning assumptions and considering how a feature could be deliberately misused",
+          "text": "Questioning assumptions and asking how a feature could be misused",
           "correct": true
         },
         {
           "key": "C",
-          "text": "Keeping all information secret",
+          "text": "Keeping all information secret from all users",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Adding as many security features as possible",
+          "text": "Adding as many security features as possible to each screen",
           "correct": false
         }
       ],
@@ -20661,8 +20661,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Attack — an attempt to exploit a vulnerability",
-          "correct": true
+          "text": "Attack — a weakness in the code that has not been fixed",
+          "correct": false
         },
         {
           "key": "D",
@@ -20675,7 +20675,7 @@ globalThis.COURSE_QUESTIONS = {
           "correct": true
         }
       ],
-      "explanation": "An asset is something worth protecting. Risk is the likelihood of a threat combined with the seriousness of its impact.",
+      "explanation": "An attack is an attempt to exploit a vulnerability. An asset is something worth protecting, and risk is the likelihood of a threat combined with the seriousness of its impact.",
       "optional": false
     },
     {
@@ -20694,22 +20694,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Authentication, because the identity is unknown",
+          "text": "Authentication, because the user's identity may be unknown",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Input validation of the event name",
+          "text": "Input validation of the event name in the request",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Encryption of the list",
+          "text": "Encryption of the list, so it may be sent safely",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Authorization, because the identity is known but may not perform this action on this resource",
+          "text": "Authorization: the identity is known but may not do this",
           "correct": true
         }
       ],
@@ -20732,22 +20732,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Privacy also asks whether collecting, using, retaining or sharing personal information is appropriate in the first place",
+          "text": "Privacy also asks whether collecting the data is appropriate at all",
           "correct": true
         },
         {
           "key": "B",
-          "text": "Privacy is a part of availability",
+          "text": "Privacy is a part of availability, one of the three security goals",
           "correct": false
         },
         {
           "key": "C",
-          "text": "They are the same thing",
+          "text": "They are the same thing, described from different viewpoints",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Strong access control justifies collecting any data",
+          "text": "Strong access control justifies collecting any personal data",
           "correct": false
         }
       ],
@@ -20770,22 +20770,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "A system is secure once it passes a security scan",
+          "text": "A system is secure once it passes an automated security scan",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Perfect security is not achievable; secure engineering is risk management, and security also has costs",
+          "text": "Perfect security is unachievable; it is risk management with costs",
           "correct": true
         },
         {
           "key": "C",
-          "text": "Security should be maximised regardless of cost",
+          "text": "Security should be maximised, regardless of the cost to users or speed",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Only web applications need security",
+          "text": "Only web applications need security, as they face the internet",
           "correct": false
         }
       ],
@@ -20846,26 +20846,26 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "It is a structured way to ask what needs protection, what could go wrong and what should be done about it",
+          "text": "It is a structured way to ask what needs protection and what could go wrong",
           "correct": true
         },
         {
           "key": "B",
-          "text": "It starts with what matters — assets and stakeholders — not with a list of attacks",
-          "correct": true
+          "text": "It starts from a list of known attacks, not from assets",
+          "correct": false
         },
         {
           "key": "C",
-          "text": "A trust boundary is a place where data or control passes between parts with different levels of trust",
+          "text": "A trust boundary is where data passes between parts with different trust",
           "correct": true
         },
         {
           "key": "D",
-          "text": "Its value lies mainly in using the correct diagram format",
+          "text": "Its value lies mainly in using the correct diagram format for the system",
           "correct": false
         }
       ],
-      "explanation": "The value comes from the questions, not the format. Trust should be earned at each boundary rather than inherited from where data was first seen.",
+      "explanation": "The value comes from the questions, not the format, and it starts with what matters — assets and stakeholders — rather than a list of attacks. Trust should be earned at each boundary rather than inherited from where data was first seen.",
       "optional": true
     },
     {
@@ -20884,22 +20884,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "On the most technically interesting attacks",
+          "text": "On the attacks that are most technically interesting to the team",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Equally on every conceivable threat",
+          "text": "Equally on every conceivable threat, however unlikely it may be",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Only on threats that have already occurred",
+          "text": "On threats that have already occurred elsewhere in the industry",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Where plausible threats could cause serious harm, rating likelihood and impact by a rule agreed in advance",
+          "text": "Where plausible threats could do serious harm, by an agreed rating rule",
           "correct": true
         }
       ],
@@ -20922,26 +20922,26 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "A risk can be reduced with a control, removed by dropping the feature or data, or accepted — acceptance being legitimate only when recorded with a reason, an owner and a date to reconsider",
-          "correct": true
-        },
-        {
-          "key": "B",
-          "text": "Every risk must get a control",
+          "text": "Every risk must get a control before the software is released",
           "correct": false
         },
         {
+          "key": "B",
+          "text": "Accepting a risk is legitimate only if recorded with an owner and reason",
+          "correct": true
+        },
+        {
           "key": "C",
-          "text": "Accepted risks need not be recorded",
+          "text": "Accepted risks need not be recorded, as nothing is being done",
           "correct": false
         },
         {
           "key": "D",
-          "text": "A control is proven effective once it is implemented",
+          "text": "A control is proven effective as soon as it is implemented",
           "correct": false
         }
       ],
-      "explanation": "Not every risk gets a control. And a control is only a claim until it has been reviewed or tested.",
+      "explanation": "A risk can be reduced with a control, removed by dropping the feature or data, or accepted — and acceptance is legitimate only when recorded with a reason, an owner and a date to reconsider. Not every risk gets a control, and a control is only a claim until it has been reviewed or tested.",
       "optional": true
     },
     {
@@ -20965,8 +20965,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "Deny by default — access is refused unless a rule explicitly permits it",
-          "correct": true
+          "text": "Deny by default — access is granted unless a rule explicitly forbids it",
+          "correct": false
         },
         {
           "key": "C",
@@ -20979,7 +20979,7 @@ globalThis.COURSE_QUESTIONS = {
           "correct": false
         }
       ],
-      "explanation": "Minimizing the attack surface means reducing the features, interfaces, data, permissions and dependencies available to be attacked.",
+      "explanation": "Deny by default refuses access unless a rule explicitly permits it. Minimizing the attack surface means reducing the features, interfaces, data, permissions and dependencies available to be attacked.",
       "optional": true
     },
     {
@@ -21046,7 +21046,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Prefer established mechanisms that many people have already reviewed and attacked",
+          "text": "Prefer established mechanisms that many have already reviewed",
           "correct": true
         },
         {
@@ -21112,22 +21112,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Yes, because invalid values cannot be submitted",
+          "text": "Yes, because invalid values cannot be submitted through the form",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Yes, if the check is written in JavaScript",
+          "text": "Yes, as long as the check is written in JavaScript",
           "correct": false
         },
         {
           "key": "C",
-          "text": "No; validation should happen only in the database",
+          "text": "No; validation should happen only inside the database",
           "correct": false
         },
         {
           "key": "D",
-          "text": "No; validation that protects server-side assets must also occur on the trusted side of the boundary",
+          "text": "No; it must also be checked on the trusted (server) side",
           "correct": true
         }
       ],
@@ -21150,22 +21150,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Using parameterized queries rather than concatenating untrusted strings into commands",
+          "text": "Using parameterized queries instead of string concatenation",
           "correct": true
         },
         {
           "key": "B",
-          "text": "Limiting inputs to 20 characters",
+          "text": "Limiting all inputs to at most 20 characters",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Removing the word \"DROP\" from inputs",
+          "text": "Removing dangerous words such as \"DROP\" and \"DELETE\" from inputs",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Encoding the output as HTML",
+          "text": "Encoding the output as HTML before it reaches the database",
           "correct": false
         }
       ],
@@ -21188,22 +21188,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "As proof that the requester is an administrator",
+          "text": "As proof that the requester is an administrator, so no check is needed",
           "correct": false
         },
         {
           "key": "B",
-          "text": "As a claim under the user's control; identity must come from an authentication mechanism the trusted side can verify",
+          "text": "As a user-controlled claim; identity must come from authentication",
           "correct": true
         },
         {
           "key": "C",
-          "text": "As trustworthy if the request used HTTPS",
+          "text": "As trustworthy if the request was sent over HTTPS",
           "correct": false
         },
         {
           "key": "D",
-          "text": "As trustworthy once the user has signed in",
+          "text": "As trustworthy once the user has signed in successfully",
           "correct": false
         }
       ],
@@ -21231,13 +21231,13 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "Keep a secret in a store built for the purpose and let the deployment supply it",
-          "correct": true
+          "text": "Keep secrets in a configuration file committed with the code",
+          "correct": false
         },
         {
           "key": "C",
-          "text": "Commit the ecosystem's lock file, which records the exact resolved versions",
-          "correct": true
+          "text": "Leave the lock file out of version control so versions stay current",
+          "correct": false
         },
         {
           "key": "D",
@@ -21250,7 +21250,7 @@ globalThis.COURSE_QUESTIONS = {
           "correct": false
         }
       ],
-      "explanation": "Reused code runs with the permissions of your software and so becomes part of its security. A clean scan does not prove security; verification needs both tools and human reasoning.",
+      "explanation": "Secrets belong in a store built for the purpose and are supplied by the deployment, not committed with the code. The ecosystem's lock file, which records the exact resolved versions, should be committed. Reused code runs with the permissions of your software and so becomes part of its security. A clean scan does not prove security; verification needs both tools and human reasoning.",
       "optional": true
     },
     {
@@ -21269,22 +21269,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Because security tools are slow",
+          "text": "Security tools are slow, so they need to run for weeks",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Because security requirements never change",
+          "text": "Security requirements never change once they are written",
           "correct": false
         },
         {
           "key": "C",
-          "text": "Because a late safeguard cannot reliably repair an insecure assumption made earlier",
+          "text": "A late safeguard cannot reliably fix an insecure early assumption",
           "correct": true
         },
         {
           "key": "D",
-          "text": "Because regulators require a security section in every document",
+          "text": "Regulators require a security section in each document",
           "correct": false
         }
       ],
@@ -21345,17 +21345,17 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Responsibility for AI-assisted code remains with the engineer and team that accept and deploy it",
+          "text": "Responsibility for AI-assisted code remains with the engineer and team that deploy it",
           "correct": true
         },
         {
           "key": "B",
-          "text": "Fluency, speed, compilation or generated tests are not evidence of security",
-          "correct": true
+          "text": "Code that passes its generated tests can be treated as secure",
+          "correct": false
         },
         {
           "key": "C",
-          "text": "Instructions found in files, web pages or issue text that the tool reads should be treated as untrusted data",
+          "text": "Instructions found in files or web pages the tool reads are untrusted data",
           "correct": true
         },
         {
@@ -21364,7 +21364,7 @@ globalThis.COURSE_QUESTIONS = {
           "correct": false
         }
       ],
-      "explanation": "AI-generated code must earn its place through understanding, review and verification, and the more a tool can act, the more least privilege and explicit approval matter.",
+      "explanation": "AI-generated code must earn its place through understanding, review and verification; fluency, speed, compilation or generated tests are not evidence of security. The more a tool can act, the more least privilege and explicit approval matter.",
       "optional": true
     },
     {
@@ -21388,7 +21388,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "The assistant should have been asked twice",
+          "text": "The assistant should have been asked twice, to be sure",
           "correct": false
         },
         {
@@ -21398,7 +21398,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "An AI assistant cannot establish that its own answer is complete or correct, so this is not an independent check",
+          "text": "The assistant cannot independently check its own answer",
           "correct": true
         }
       ],
@@ -21424,7 +21424,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Validation: checking that data is acceptable for its intended purpose as early as practical",
+          "text": "Input validation",
           "correct": true
         },
         {
@@ -21443,7 +21443,7 @@ globalThis.COURSE_QUESTIONS = {
           "correct": false
         }
       ],
-      "explanation": "The check sits at the point where user input enters the application, and it describes what is allowed rather than listing what is forbidden.",
+      "explanation": "Validation checks that data is acceptable for its intended purpose as early as practical. The check sits at the point where user input enters the application, and it describes what is allowed rather than listing what is forbidden.",
       "optional": true
     },
     {
@@ -21464,22 +21464,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Deny by default",
+          "text": "Deny by default, applied to every field of the file",
           "correct": false
         },
         {
           "key": "B",
-          "text": "A file is a trust boundary: trust should be earned at each boundary, not inherited from where the data was first seen",
+          "text": "The file is a trust boundary, so trust must be re-earned there",
           "correct": true
         },
         {
           "key": "C",
-          "text": "Defense in depth through encryption",
+          "text": "Defense in depth through encryption of the stored file",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Minimizing the attack surface by removing features",
+          "text": "Minimizing the attack surface by removing features, so less can fail",
           "correct": false
         }
       ],
@@ -21502,22 +21502,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "It guarantees the system has no bugs",
+          "text": "It guarantees the system has no bugs in the reused parts",
           "correct": false
         },
         {
           "key": "B",
-          "text": "It removes the need for testing",
+          "text": "It removes the need for testing the reused components",
           "correct": false
         },
         {
           "key": "C",
-          "text": "It can enhance the robustness of a new system while reducing the manpower and time required",
+          "text": "It can make a system more robust while saving time and effort",
           "correct": true
         },
         {
           "key": "D",
-          "text": "It makes the system smaller",
+          "text": "It can make the system smaller and faster to download",
           "correct": false
         }
       ],
@@ -21550,8 +21550,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "It may stop being maintained",
-          "correct": true
+          "text": "It always makes the system less secure than in-house code",
+          "correct": false
         },
         {
           "key": "D",
@@ -21560,11 +21560,11 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "E",
-          "text": "Malicious code can sneak in through compromised dependencies",
-          "correct": true
+          "text": "It forces the whole team to switch programming languages",
+          "correct": false
         }
       ],
-      "explanation": "A reused component may also have bugs, missing features or security vulnerabilities that matter to you but are not a priority for its maintainers.",
+      "explanation": "Other risks are that the component may stop being maintained or that malicious code sneaks in through compromised dependencies, and it may have bugs, missing features or vulnerabilities that are not a priority for its maintainers. Reuse is not automatically less secure than in-house code, and it does not force a change of language.",
       "optional": false
     },
     {
@@ -21583,7 +21583,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "An API specifies the interface through which other programs can interact with a software component",
+          "text": "An API specifies the interface through which other programs interact with a component",
           "correct": true
         },
         {
@@ -21593,8 +21593,8 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Defining component APIs early lets a team develop components in parallel",
-          "correct": true
+          "text": "An API is the component's source code, shared with its clients",
+          "correct": false
         },
         {
           "key": "D",
@@ -21602,7 +21602,7 @@ globalThis.COURSE_QUESTIONS = {
           "correct": false
         }
       ],
-      "explanation": "Private methods are not part of a class's API. APIs can be code-level, like the `String` API, or web-based, like the GitHub API.",
+      "explanation": "Private methods are not part of a class's API, and an API is an interface rather than the source code. Defining APIs early lets a team develop components in parallel. APIs can be code-level, like the `String` API, or web-based, like the GitHub API.",
       "optional": false
     },
     {
@@ -21621,17 +21621,17 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "What must be true before the operation is called",
+          "text": "What must be true before the operation may be called",
           "correct": false
         },
         {
           "key": "B",
-          "text": "What happens while the operation is running",
+          "text": "What happens step by step while the operation is running",
           "correct": false
         },
         {
           "key": "C",
-          "text": "The parameters of the operation",
+          "text": "The parameters and return type of the operation",
           "correct": false
         },
         {
@@ -21665,12 +21665,12 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "That it is written in the same IDE",
+          "text": "That it is written in the same IDE as your project",
           "correct": false
         },
         {
           "key": "C",
-          "text": "That it has more than a thousand users",
+          "text": "That it has more than a thousand users on GitHub",
           "correct": false
         },
         {
@@ -21698,22 +21698,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "A collection of unrelated utility functions",
+          "text": "A collection of unrelated utility functions that your code calls as needed",
           "correct": false
         },
         {
           "key": "B",
-          "text": "A reusable implementation of software, or part of it, providing generic functionality that can be selectively customized to produce a specific application",
+          "text": "A reusable implementation offering generic functionality to customize",
           "correct": true
         },
         {
           "key": "C",
-          "text": "A document describing coding rules",
+          "text": "A document describing the coding rules a team should follow",
           "correct": false
         },
         {
           "key": "D",
-          "text": "A runtime environment for applications",
+          "text": "A runtime environment that applications are deployed onto",
           "correct": false
         }
       ],
@@ -21736,7 +21736,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "A framework is always bigger than a library",
+          "text": "A framework is always bigger than a library, by definition",
           "correct": false
         },
         {
@@ -21746,7 +21746,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "Your code calls the library code, while the framework code calls your code",
+          "text": "Your code calls a library; a framework calls your code",
           "correct": true
         },
         {
@@ -21774,12 +21774,12 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "It is bundled with many libraries",
+          "text": "It is bundled with many libraries and tools",
           "correct": false
         },
         {
           "key": "B",
-          "text": "It is open source",
+          "text": "It is open source and free to use",
           "correct": false
         },
         {
@@ -21789,7 +21789,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "It provides a runtime environment for applications",
+          "text": "It provides a runtime environment for apps",
           "correct": true
         }
       ],
@@ -21814,22 +21814,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "It is a framework, using inversion of control: the framework calls your code",
+          "text": "A framework: it calls your code (inversion of control)",
           "correct": true
         },
         {
           "key": "B",
-          "text": "It is a library, because AB3 calls it",
+          "text": "A library, because AB3 calls JUnit's assertion methods",
           "correct": false
         },
         {
           "key": "C",
-          "text": "It is a platform, because it provides the JVM",
+          "text": "A platform, because it provides the JVM that runs the tests",
           "correct": false
         },
         {
           "key": "D",
-          "text": "It is a design pattern",
+          "text": "A design pattern for organizing test classes",
           "correct": false
         }
       ],
@@ -21854,22 +21854,22 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Checking the library's licence",
+          "text": "Checking that the library's licence allows reuse",
           "correct": false
         },
         {
           "key": "B",
-          "text": "Making the library accessible to the project by configuring a dependency management tool",
+          "text": "Making the library accessible through dependency management",
           "correct": true
         },
         {
           "key": "C",
-          "text": "Reading the library's documentation",
+          "text": "Reading the library's documentation to confirm it fits the need",
           "correct": false
         },
         {
           "key": "D",
-          "text": "Calling the library's API",
+          "text": "Calling the library's API from the storage code",
           "correct": false
         }
       ],
@@ -21892,7 +21892,7 @@ globalThis.COURSE_QUESTIONS = {
       "options": [
         {
           "key": "A",
-          "text": "Running software only on the user's own machine",
+          "text": "Running software only on the user's own machine, offline",
           "correct": false
         },
         {
@@ -21940,7 +21940,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "C",
-          "text": "None of these",
+          "text": "Function as a service (FaaS)",
           "correct": false
         },
         {
@@ -21949,7 +21949,7 @@ globalThis.COURSE_QUESTIONS = {
           "correct": true
         }
       ],
-      "explanation": "SaaS lets applications be accessed over the network. IaaS delivers infrastructure such as virtual servers; PaaS provides a platform on which developers build applications.",
+      "explanation": "SaaS lets applications be accessed over the network. IaaS delivers infrastructure such as virtual servers, PaaS provides a platform on which developers build applications, and FaaS runs individual functions on demand.",
       "optional": true
     },
     {
@@ -21973,7 +21973,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "B",
-          "text": "Deployment diagram",
+          "text": "Communication diagram",
           "correct": false
         },
         {
@@ -21983,7 +21983,7 @@ globalThis.COURSE_QUESTIONS = {
         },
         {
           "key": "D",
-          "text": "Package diagram",
+          "text": "Interaction overview diagram",
           "correct": false
         }
       ],
