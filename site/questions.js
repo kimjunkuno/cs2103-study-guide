@@ -1,7 +1,7 @@
 (function () {
   'use strict';
   const $ = id => document.getElementById(id);
-  StudyState.controls('question-controls', ['qs-type', 'qs-scope', 'qs-repeats', 'qs-revisit']);
+  StudyState.controls('question-controls', ['qs-type', 'qs-scope', 'qs-set', 'qs-repeats', 'qs-revisit']);
   const bank = globalThis.COURSE_QUESTIONS;
   const questions = bank.questions;
   const rules = globalThis.QuestionCore;
@@ -30,7 +30,7 @@
   const navigation = CourseNavigation.mount($('qs-navigation'), questions, restart);
   function pool() {
     return rules.filtered(questions.filter(question => navigation.matches(question)),
-      {type: $('qs-type').value, scope: $('qs-scope').value, revisitOnly: $('qs-revisit').checked}, flags);
+      {type: $('qs-type').value, scope: $('qs-scope').value, set: $('qs-set').value, revisitOnly: $('qs-revisit').checked}, flags);
   }
   function stats() {
     const matching = pool();
@@ -40,11 +40,22 @@
     $('qs-score').textContent = 'Score ' + score.correct + ' / ' + score.attempted;
     $('qs-saved').textContent = Object.keys(flags).length + ' saved';
   }
-  // Bank text is only ever placed with textContent; backticks and fences become DOM nodes.
+  // Diagrams are local SVG files from question-assets; the alt text describes them for screen readers.
+  function image(part) {
+    const img = document.createElement('img');
+    img.className = 'qs-diagram'; img.src = part.src; img.alt = part.alt;
+    return img;
+  }
+  // Bank text is only ever placed with textContent; backticks, fences and diagrams become DOM nodes.
   function render(container, text) {
     container.replaceChildren();
     let paragraph = null;
     for (const part of rules.tokens(text)) {
+      if (part.type === 'img') {
+        const figure = document.createElement('figure'); figure.className = 'qs-figure';
+        figure.append(image(part)); container.append(figure); paragraph = null;
+        continue;
+      }
       if (part.type === 'pre') {
         const pre = document.createElement('pre'), code = document.createElement('code');
         code.textContent = part.text; pre.append(code); container.append(pre); paragraph = null;
@@ -59,6 +70,7 @@
   function inlineInto(element, text) {
     for (const part of rules.tokens(text)) {
       if (part.type === 'text') element.append(document.createTextNode(part.text));
+      else if (part.type === 'img') element.append(image(part));
       else { const code = document.createElement('code'); code.textContent = part.text; element.append(code); }
     }
   }
@@ -125,11 +137,12 @@
       $('qs-empty-text').textContent = matching
         ? 'Restart the session or allow repeats to keep practising. Your revisit list is kept.'
         : $('qs-revisit').checked ? 'No saved questions match these filters. Try all topics or switch off Revisit only.'
-          : 'Try a different week, topic, type or scope. Weeks 12–13 have no assigned topics, and Git, GitHub, IDE and Java streams topics have no questions because the snapshot only links to external lessons.';
+          : 'Try a different week, topic, type, scope or set. Weeks 12–13 have no assigned topics, and most Git, GitHub, IDE and Java streams topics have no questions because the snapshot only links to external lessons.';
     } else {
       seen.add(current.id);
       $('qs-context-text').textContent = current.topicId + ' · ' + current.topic;
       $('qs-ab3-tag').hidden = !current.ab3.length;
+      $('qs-tricky-tag').hidden = !current.tricky;
       $('qs-guide').href = './index.html#' + encodeURIComponent(current.topicId);
       status(); show();
     }
@@ -175,6 +188,7 @@
   $('qs-empty-groups').textContent = bank.emptyGroups.join('; ');
   $('qs-type').addEventListener('change', restart);
   $('qs-scope').addEventListener('change', restart);
+  $('qs-set').addEventListener('change', restart);
   $('qs-revisit').addEventListener('change', restart);
   $('qs-repeats').addEventListener('change', () => { if (!current) next(); else stats(); });
   $('qs-options').addEventListener('change', () => { if (!checked) $('qs-check').disabled = !selected().length; });

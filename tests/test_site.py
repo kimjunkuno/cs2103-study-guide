@@ -77,7 +77,7 @@ class SiteTests(unittest.TestCase):
    text=p.read_text();self.assertNotRegex(text,r'\b(?:eval|fetch)\s*\(|new\s+Function|XMLHttpRequest|WebSocket')
    self.assertNotRegex(text,r'localhost|127\.0\.0\.1|/Users/|gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}')
  def test_svg_is_inert(self):
-  for p in (SITE/'assets').glob('*.svg'):
+  for p in [*(SITE/'assets').glob('*.svg'),*(SITE/'question-assets').glob('*.svg')]:
    for e in ET.fromstring(p.read_bytes()).iter():
     self.assertNotIn(e.tag.split('}')[-1],{'script','iframe','object','embed','animate','set','metadata','namedview'})
     for k,v in e.attrib.items():
@@ -229,8 +229,9 @@ class QuestionBankTests(unittest.TestCase):
   self.assertEqual(self.builder.build(),self.text)
  def test_top_level_shape(self):
   self.assertEqual(self.data['version'],1);self.assertEqual(self.data['snapshot'],'2026-11-11');self.assertEqual(self.data['ab3Commit'],'56d1ffb')
-  self.assertEqual(len(self.bank),540)
-  keys=['id','type','week','topic','topicId','sources','subtopic','basis','ab3','stem','options','explanation','optional']
+  self.assertEqual(len(self.bank),600)
+  self.assertEqual(sum(q['tricky'] for q in self.bank),60)
+  keys=['id','type','week','topic','topicId','sources','subtopic','basis','ab3','stem','options','explanation','optional','tricky']
   for q in self.bank:self.assertEqual(list(q),keys,q['id'])
  def test_ids_are_unique_and_well_formed(self):
   self.assertEqual(len({q['id'] for q in self.bank}),len(self.bank))
@@ -240,8 +241,11 @@ class QuestionBankTests(unittest.TestCase):
  def test_option_counts_and_keys(self):
   for q in self.bank:
    keys=[o['key'] for o in q['options']];correct=[o for o in q['options'] if o['correct']]
-   self.assertEqual(keys,list('ABCDE'[:len(keys)]),q['id'])
-   if q['type']=='MCQ':self.assertEqual((len(keys),len(correct)),(4,1),q['id'])
+   self.assertEqual(keys,list('ABCDEFGHI'[:len(keys)]),q['id'])
+   if q['tricky']:
+    if q['type']=='MCQ':self.assertIn(len(keys),(4,5),q['id']);self.assertEqual(len(correct),1,q['id'])
+    else:self.assertEqual(q['type'],'MRQ');self.assertTrue(3<=len(keys)<=9 and 1<=len(correct)<len(keys),q['id'])
+   elif q['type']=='MCQ':self.assertEqual((len(keys),len(correct)),(4,1),q['id'])
    else:self.assertEqual(q['type'],'MRQ');self.assertTrue(3<=len(keys)<=5 and len(correct)>=2,q['id'])
    texts=[o['text'].casefold() for o in q['options']];self.assertEqual(len(set(texts)),len(texts),q['id'])
    self.assertTrue(all(o['text'] and '\u2705' not in o['text'] for o in q['options']),q['id'])
@@ -256,7 +260,7 @@ class QuestionBankTests(unittest.TestCase):
     self.assertEqual(self.data['sourceLinks'][source]['url'],self.catalog[source]['source'])
  def test_every_topic_group_with_content_has_questions(self):
   groups={t['group'] for t in self.catalog.values()};covered={q['topic'] for q in self.bank};stubs=set(self.data['emptyGroups'])
-  self.assertEqual(len(stubs),11);self.assertTrue(stubs<=groups)
+  self.assertEqual(len(stubs),9);self.assertTrue(stubs<=groups)
   self.assertEqual(covered,groups-stubs);self.assertFalse(covered&stubs)
   self.assertEqual({q['week'] for q in self.bank},set(range(1,12)))
  def test_explanations_never_mention_option_letters(self):
@@ -264,6 +268,31 @@ class QuestionBankTests(unittest.TestCase):
   for sample in ['Option B is right.','See (C).','A and C are both true.','Answers A, D apply.','B is correct because']:self.assertTrue(detect(sample),sample)
   for sample in ['A class can be abstract.','Suite A is more efficient.','Use Plan C instead.']:self.assertFalse(detect(sample),sample)
   for q in self.bank:self.assertFalse(detect(q['explanation']),q['id'])
+ def test_tricky_questions_are_tagged_and_their_diagrams_exist(self):
+  image=re.compile(r'!\[([^\]\n`]+)\]\((question-assets/[a-z0-9-]+\.svg)\)')
+  used=set()
+  for q in self.bank:
+   texts=[q['stem']]+[o['text'] for o in q['options']]
+   found=[m for t in texts for m in image.finditer(t)]
+   self.assertEqual(sum(t.count('![') for t in texts),len(found),q['id'])
+   if found:self.assertTrue(q['tricky'],q['id'])
+   for m in found:self.assertTrue((SITE/m[2]).is_file(),m[2]);self.assertGreater(len(m[1]),20,q['id']);used.add(m[2].split('/')[1])
+   self.assertEqual(q['subtopic'].startswith('Tricky: '),q['tricky'],q['id'])
+  self.assertEqual(used,{p.name for p in (SITE/'question-assets').glob('*.svg')})
+  self.assertEqual(len(used),17)
+ def test_tricky_diagrams_match_their_generator(self):
+  import subprocess,sys
+  result=subprocess.run([sys.executable,str(SITE.parent/'tools'/'tricky_diagrams.py'),'--check'],capture_output=True,text=True)
+  self.assertEqual(result.returncode,0,result.stderr)
+ def test_tricky_rules_are_enforced(self):
+  good=(SITE.parent/'QUESTION_BANK.md').read_text(encoding='utf-8')
+  tricky_head='### W4.3-09 · MCQ · Tricky';self.assertIn(tricky_head,good)
+  untagged=good.replace(tricky_head,'### W4.3-09 · MCQ',1)
+  missing=good.replace('question-assets/tricky-activity.svg','question-assets/no-such-diagram.svg',1)
+  remote=good.replace('(question-assets/tricky-activity.svg)','(https://example.com/a.svg)',1)
+  for text in [untagged,missing,remote]:
+   self.assertNotEqual(text,good)
+   with self.assertRaises(self.builder.BankError):self.builder.build(text)
  def test_ab3_paths_are_in_the_pinned_file_list(self):
   files=set((SITE.parent/'AB3_FILES.txt').read_text().split('\n'))-{''}
   self.assertEqual(sum(bool(q['ab3']) for q in self.bank),84)

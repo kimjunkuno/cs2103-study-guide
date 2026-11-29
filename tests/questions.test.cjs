@@ -104,12 +104,37 @@ test('every question in the real bank grades its own key as correct, even after 
   globalThis.COURSE_QUESTIONS = undefined;
   require('../site/questions-data.js');
   const real = globalThis.COURSE_QUESTIONS.questions;
-  assert.equal(real.length, 540);
+  assert.equal(real.length, 600);
+  assert.equal(real.filter(question => question.tricky).length, 60);
   for (const question of real) {
     const shown = {...question, options: shuffle(question.options)};
     const keys = shown.options.filter(item => item.correct).map(item => item.key);
     assert.equal(grade(shown, keys).correct, true, question.id);
     for (const item of shown.options) if (!item.correct) assert.equal(grade(shown, [...keys, item.key]).correct, false, question.id);
-    for (const part of tokens(question.stem)) assert.ok(part.text.length > 0, question.id);
+    for (const part of tokens(question.stem)) assert.ok(part.type === 'img' ? part.alt.length > 0 : part.text.length > 0, question.id);
   }
+});
+test('the set filter separates tricky and standard questions and combines with the others', () => {
+  const tricky = {...mrq, id: 'W4.3-09', tricky: true};
+  const all = [...bank, tricky];
+  const ids = options => filtered(all, options, {}).map(item => item.id);
+  assert.deepEqual(ids({set: 'tricky'}), ['W4.3-09']);
+  assert.deepEqual(ids({set: 'standard'}), bank.map(item => item.id));
+  assert.deepEqual(ids({set: 'tricky', type: 'MCQ'}), []);
+  assert.deepEqual(ids({set: 'tricky', scope: 'theory'}), ['W4.3-09']);
+  assert.equal(ids({}).length, 5);
+});
+test('diagram tokens accept only local question-assets SVGs', () => {
+  assert.deepEqual(tokens('Pick one.\n![Two lifelines](question-assets/tricky-lifelines-1.svg)'),
+    [{type: 'text', text: 'Pick one.\n'}, {type: 'img', alt: 'Two lifelines', src: './question-assets/tricky-lifelines-1.svg'}]);
+  for (const text of ['![x](https://example.com/a.svg)', '![x](question-assets/../index.html)', '![x](question-assets/a.png)', '![](question-assets/a.svg)', '![x](javascript:alert(1))']) {
+    assert.ok(tokens(text).every(part => part.type === 'text'), text);
+  }
+  assert.deepEqual(tokens('`![x](question-assets/a.svg)`'), [{type: 'code', text: '![x](question-assets/a.svg)'}]);
+});
+test('shuffle relabels up to nine options', () => {
+  const nine = 'ABCDEFGHI'.split('').map((key, index) => option(key, index % 2 === 0));
+  const shuffled = shuffle(nine, () => 0.5);
+  assert.deepEqual(shuffled.map(item => item.key), 'ABCDEFGHI'.split(''));
+  assert.equal(shuffled.filter(item => item.correct).length, 5);
 });

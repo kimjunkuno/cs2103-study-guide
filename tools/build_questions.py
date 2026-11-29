@@ -12,6 +12,12 @@ page loads. It refuses to write anything if a single question is malformed.
 Besides the format, the build checks that options give no test-taking cues
 (longest key, hedged or absolute wording, "all of the above", lopsided MRQ
 keys); see tools/question_cues.py for the rules and limits.
+
+Questions tagged `· Tricky` come from the exam-style tricky set. They follow the
+practice paper's shape: an MCQ has four or five options, and an MRQ has three
+to nine options with at least one correct (but not every) option. Diagrams are
+written as ![alt text](question-assets/name.svg), either on a line of the stem
+or as a whole option; the SVG must exist in site/question-assets/.
 """
 import json
 import re
@@ -27,16 +33,21 @@ BANK = ROOT / 'QUESTION_BANK.md'
 SOURCES = ROOT / 'CONTENT_SOURCES.json'
 AB3_FILES = ROOT / 'AB3_FILES.txt'
 OUTPUT = ROOT / 'site' / 'questions-data.js'
+ASSETS = ROOT / 'site' / 'question-assets'
 PREFIX = 'globalThis.COURSE_QUESTIONS = '
 SNAPSHOT = '2026-11-11'
 AB3_COMMIT = '56d1ffb'
 
 ID_RE = re.compile(r'^W(\d+)\.(\d+)-(\d{2})$')
 SOURCE_ID_RE = re.compile(r'^W\d+\.\d+[a-z]+$')
-HEADING_RE = re.compile(r'^### (\S+) · (MCQ|MRQ)( · AB3)?$')
+HEADING_RE = re.compile(r'^### (\S+) · (MCQ|MRQ)( · AB3)?( · Tricky)?$')
 GROUP_RE = re.compile(r'^## (\[W(\d+)\.(\d+)\] .+)$')
 WEEK_RE = re.compile(r'^# Week (\d+)$')
-OPTION_RE = re.compile(r'^- ([A-E])\. (.+)$')
+OPTION_RE = re.compile(r'^- ([A-I])\. (.+)$')
+LETTERS = 'ABCDEFGHI'
+# A diagram: ![alt text](question-assets/name.svg). Alt text is required and plain.
+IMAGE_RE = re.compile(r'!\[([^\]\n`]+)\]\(([^)\s]*)\)')
+IMAGE_PATH_RE = re.compile(r'^question-assets/[a-z0-9-]+\.svg$')
 META_RE = re.compile(
     r'^\*\*Type:\*\* (?P<type>MCQ|MRQ)'
     r' · \*\*Topic:\*\* (?P<topic>.+?)'
@@ -131,7 +142,7 @@ def _parse_question(body, line_no, week, group, errors):
     if not heading:
         _fail(errors, line_no, f'bad question heading {body[0]!r}')
         return None
-    qid, qtype, ab3_tag = heading.group(1), heading.group(2), bool(heading.group(3))
+    qid, qtype, ab3_tag, tricky = heading.group(1), heading.group(2), bool(heading.group(3)), bool(heading.group(4))
     id_match = ID_RE.match(qid)
     if not id_match:
         _fail(errors, line_no, f'bad question ID {qid!r}')
@@ -202,7 +213,7 @@ def _parse_question(body, line_no, week, group, errors):
     options = []
     for offset, i in enumerate(option_lines):
         key, option_text = OPTION_RE.match(body[i]).groups()
-        if key != 'ABCDE'[offset]:
+        if offset >= len(LETTERS) or key != LETTERS[offset]:
             _fail(errors, line_no, f'{qid} option {key} is out of sequence')
         correct = option_text.endswith(CORRECT_MARK)
         if correct:
@@ -214,10 +225,18 @@ def _parse_question(body, line_no, week, group, errors):
     if len(set(texts)) != len(texts):
         _fail(errors, line_no, f'{qid} repeats an option')
     keys = [option['key'] for option in options if option['correct']]
-    if qtype == 'MCQ' and (len(options) != 4 or len(keys) != 1):
-        _fail(errors, line_no, f'{qid} MCQ needs 4 options and 1 correct (has {len(options)}, {len(keys)})')
-    if qtype == 'MRQ' and not (3 <= len(options) <= 5 and len(keys) >= 2):
-        _fail(errors, line_no, f'{qid} MRQ needs 3-5 options and at least 2 correct (has {len(options)}, {len(keys)})')
+    if tricky:
+        if qtype == 'MCQ' and (len(options) not in (4, 5) or len(keys) != 1):
+            _fail(errors, line_no, f'{qid} tricky MCQ needs 4-5 options and 1 correct (has {len(options)}, {len(keys)})')
+        if qtype == 'MRQ' and not (3 <= len(options) <= 9 and 1 <= len(keys) < len(options)):
+            _fail(errors, line_no, f'{qid} tricky MRQ needs 3-9 options and 1 to all-but-one correct (has {len(options)}, {len(keys)})')
+    else:
+        if qtype == 'MCQ' and (len(options) != 4 or len(keys) != 1):
+            _fail(errors, line_no, f'{qid} MCQ needs 4 options and 1 correct (has {len(options)}, {len(keys)})')
+        if qtype == 'MRQ' and not (3 <= len(options) <= 5 and len(keys) >= 2):
+            _fail(errors, line_no, f'{qid} MRQ needs 3-5 options and at least 2 correct (has {len(options)}, {len(keys)})')
+    for problem in _image_problems(stem, [option['text'] for option in options], tricky):
+        _fail(errors, line_no, f'{qid} {problem}')
     if answer != ', '.join(keys):
         _fail(errors, line_no, f'{qid} Answer {answer!r} does not match the ✅ marks {", ".join(keys)!r}')
     if any(line.strip() for line in body[answer_at + 1:explanation_at]) or any(line.strip() for line in body[explanation_at + 1:]):
@@ -242,7 +261,30 @@ def _parse_question(body, line_no, week, group, errors):
         'options': options,
         'explanation': explanation,
         'optional': group_name.endswith(': OPTIONAL'),
+        'tricky': tricky,
     }
+
+
+def _image_problems(stem, option_texts, tricky):
+    """Diagrams must be tricky-set only, use a local SVG, and stand on their own."""
+    problems = []
+    texts = [stem, *option_texts]
+    found = [match for text in texts for match in IMAGE_RE.finditer(text)]
+    if sum(text.count('![') for text in texts) != len(found):
+        problems.append('has a malformed diagram reference')
+    for match in found:
+        path = match.group(2)
+        if not tricky:
+            problems.append('uses a diagram, which only tricky questions may do')
+        if not IMAGE_PATH_RE.match(path) or not (ASSETS / path.split('/', 1)[-1]).is_file():
+            problems.append(f'refers to a missing or non-local diagram {path!r}')
+    for line in stem.split('\n'):
+        if IMAGE_RE.search(line) and IMAGE_RE.fullmatch(line.strip()) is None:
+            problems.append('must put a stem diagram on a line of its own')
+    for text in option_texts:
+        if IMAGE_RE.search(text) and IMAGE_RE.fullmatch(text) is None:
+            problems.append('must use a diagram as the whole option')
+    return problems
 
 
 def _summary_errors(text, questions):
@@ -253,7 +295,8 @@ def _summary_errors(text, questions):
     ab3 = sum(bool(q['ab3']) for q in questions)
     basis = Counter(q['basis'] for q in questions)
     expected = [
-        f'**{total} questions**: {by_type["MCQ"]} MCQ (four options, one correct) and {by_type["MRQ"]} MRQ',
+        f'**{total} questions**: {by_type["MCQ"]} MCQ and {by_type["MRQ"]} MRQ.',
+        f'**{sum(q["tricky"] for q in questions)} of them are tricky**',
         f'**{ab3} questions apply a topic to the AddressBook-Level3 (AB3) code base**',
         f'Of the {total} questions, {basis["bold"]} rest on bold text, {basis["body"]} on body text and {basis["panel"]} on panels.',
     ]

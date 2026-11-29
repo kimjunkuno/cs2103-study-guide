@@ -3,10 +3,8 @@ globalThis.COURSE_QUESTIONS = {
   "snapshot": "2026-11-11",
   "ab3Commit": "56d1ffb",
   "emptyGroups": [
-    "[W1.7] RCS: Getting Started with Git",
     "[W2.2] RCS: Getting Started with GitHub",
     "[W2.3] RCS: Doing More with Revision History",
-    "[W3.1] RCS: Branching",
     "[W3.2] RCS: Creating Pull Requests",
     "[W4.9] RCS: Managing Pull Requests I",
     "[W5.7] Java: Streams",
@@ -144,6 +142,10 @@ globalThis.COURSE_QUESTIONS = {
       "title": "Software Engineering → Introduction → Software Engineering: Then, Now, and Next",
       "url": "https://nus-cs2103-ay2627-s1.github.io/website/schedule/week1/topics.html#software-engineering-introduction-software-engineering-then-now-and-next"
     },
+    "W1.7a": {
+      "title": "Git-Mastery → Tour 1: Recording the History of a Folder",
+      "url": "https://nus-cs2103-ay2627-s1.github.io/website/schedule/week1/topics.html#git-mastery-tour-1-recording-the-history-of-a-folder"
+    },
     "W2.1a": {
       "title": "Project Management → SDLC Process Models → Introduction → What",
       "url": "https://nus-cs2103-ay2627-s1.github.io/website/schedule/week2/topics.html#project-management-sdlc-process-models-introduction-what"
@@ -175,6 +177,14 @@ globalThis.COURSE_QUESTIONS = {
     "W2.5d": {
       "title": "Quality Assurance → Testing → Test Automation → Automated testing of CLI applications",
       "url": "https://nus-cs2103-ay2627-s1.github.io/website/schedule/week2/topics.html#quality-assurance-testing-test-automation-automated-testing-of-cli-applications"
+    },
+    "W3.1a": {
+      "title": "Git-Mastery → Tour 6: Branching Locally",
+      "url": "https://nus-cs2103-ay2627-s1.github.io/website/schedule/week3/topics.html#git-mastery-tour-6-branching-locally"
+    },
+    "W3.1c": {
+      "title": "Git-Mastery → Tour 8: Working with Remote Branches",
+      "url": "https://nus-cs2103-ay2627-s1.github.io/website/schedule/week3/topics.html#git-mastery-tour-8-working-with-remote-branches"
     },
     "W3.3a": {
       "title": "Implementation → Integration → Introduction → What",
@@ -283,6 +293,10 @@ globalThis.COURSE_QUESTIONS = {
     "W4.3d": {
       "title": "Paradigms → OOP → Associations → Association classes",
       "url": "https://nus-cs2103-ay2627-s1.github.io/website/schedule/week4/topics.html#paradigms-oop-associations-association-classes"
+    },
+    "W4.3e": {
+      "title": "Tools → UML → Class Diagrams → Association Classes → Association classes",
+      "url": "https://nus-cs2103-ay2627-s1.github.io/website/schedule/week4/topics.html#tools-uml-class-diagrams-association-classes-association-classes"
     },
     "W4.3f": {
       "title": "Tools → UML → Stereotypes",
@@ -495,6 +509,10 @@ globalThis.COURSE_QUESTIONS = {
     "W6.1b": {
       "title": "Design → Modelling → Modelling Behaviors → Sequence diagrams - intermediate",
       "url": "https://nus-cs2103-ay2627-s1.github.io/website/schedule/week6/topics.html#design-modelling-modelling-behaviors-sequence-diagrams-intermediate"
+    },
+    "W6.1c": {
+      "title": "Design → Modelling → Modelling Behaviors → Sequence diagrams - advanced",
+      "url": "https://nus-cs2103-ay2627-s1.github.io/website/schedule/week6/topics.html#design-modelling-modelling-behaviors-sequence-diagrams-advanced"
     },
     "W6.2a": {
       "title": "Design → Architecture → Introduction → What",
@@ -1154,7 +1172,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "OOP is a programming paradigm — a way of analysing problems and structuring solutions — not a language. Languages such as Java, Python and JavaScript support multiple paradigms.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.1-02",
@@ -1192,7 +1211,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The course lists C as procedural, Haskell (with F# and Scala) as functional and Prolog as logic programming. Java is primarily an OOP language.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.1-03",
@@ -1230,7 +1250,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Every object has both state (data) and behavior (operations on data). The stored numbers are data; sum and divide are operations on that data.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.1-04",
@@ -1268,7 +1289,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "OOP solutions simulate the real-world scenario with a network of objects that interact by sending messages, but OOP does not demand that the virtual network follow the real world exactly (e.g. Pen and Paper might become a single `AgeList`).",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.1-05",
@@ -1306,7 +1328,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Every object has an interface (how other objects interact with it) and an implementation (the internals that support the interface, which may not be accessible to others).",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.1-06",
@@ -1345,7 +1368,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Objects are an abstraction mechanism because they let us abstract away lower-level details and work with larger units. Encapsulation is about packaging data with behavior and hiding the data behind the interface.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.1-07",
@@ -1383,7 +1407,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The two aspects are packaging and information hiding. Generalisation relates to inheritance and substitution to polymorphism.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.1-08",
@@ -1421,7 +1446,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Objects of the same kind hold the same type of data and have the same behavior, so the instructions for that kind are written once as a class and used to instantiate objects.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.1-09",
@@ -1459,7 +1485,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Constructors share the class name, omit `static` and have no return type; they can be overloaded, e.g. `Time()` and `Time(int, int, int)`.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.1-10",
@@ -1497,7 +1524,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "`this` refers to the current object, and `this(...)` can be used to call another constructor of the same class. Calling a superclass constructor uses `super(...)`.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.1-11",
@@ -1535,7 +1563,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "When a parameter has the same name as an instance variable it hides (shadows) it, so `this.hour` is used to refer to the instance variable of the current object.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.1-12",
@@ -1573,7 +1602,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Class-level attributes hold a value shared by all instances. The total of pending tasks is not something an individual `Task` should manage, whereas the others differ per instance.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.1-13",
@@ -1612,7 +1642,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Static fields are associated with the class, with one shared copy; they are referenced by the class name (e.g. `Bicycle.numberOfBicycles`), and `static final` defines constants. Static members can be used without creating any instance.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.1-14",
@@ -1650,7 +1681,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "`out` is a public class-level attribute of the `System` class, accessed through the class name; `println` is an instance method called on the object `out` refers to.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.1-15",
@@ -1688,7 +1720,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "An enumeration is a fixed set of values that can be considered a data type. With `int`, an invalid value such as 9 could be assigned; with an enum the compiler rejects anything outside the set.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.1-16",
@@ -1726,7 +1759,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "An enum type is defined with `enum`, its fields are constants named in uppercase, and Java enums can also have behaviors. The set of values is fixed.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.1-17",
@@ -1767,7 +1801,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Class-level methods are for behavior related to the class but not suited to being a message to a specific object. Here there is no `Name` instance yet to send a message to, and the method is accessed via the class name.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.1-18",
@@ -1808,7 +1843,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Private fields with getters hide the data behind the interface, and returning an unmodifiable view stops callers from changing the internal set directly.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.2-01",
@@ -1846,7 +1882,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A superclass is more general than its subclass, inheritance gives an is-a relationship, and chains of inheritance form hierarchies — so a Parrot is a Bird and an Animal. Changes to a superclass can affect its subclasses.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.2-02",
@@ -1884,7 +1921,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Multiple inheritance is when a class inherits directly from multiple classes; Python and C++ allow it, Java and C# do not. Having several subclasses, or a chain of ancestors, is not multiple inheritance.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.2-03",
@@ -1922,7 +1960,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Overloading needs the same name but a different type signature. The signature is the sequence of parameter types — order matters, but return type and parameter names are not part of it, so changing only those does not create an overload.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.2-04",
@@ -1960,7 +1999,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Overriding requires the same name and the same type signature as the inherited method (with the same or a subtype return type). A different parameter list makes it an overload.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.2-05",
@@ -2003,7 +2043,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Java has single inheritance among classes, rooted at `Object`. Constructors are not members and so are not inherited, but they can be invoked from the subclass with `super`.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.2-06",
@@ -2041,7 +2082,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "If a method overrides one of its superclass's methods, the overridden method can be invoked using the keyword `super`. The simple name or `this.` refers to the subclass's own version.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.2-07",
@@ -2079,7 +2121,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "If a constructor does not explicitly invoke a superclass constructor, the compiler inserts a call to the superclass's no-argument constructor; if there is none, compilation fails.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.2-08",
@@ -2121,7 +2164,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Inheritance defines a new class based on an existing one and yields an is-a relationship; the superclass (`Command`) is more general, and each subclass has it as its single direct superclass.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.2-09",
@@ -2161,7 +2205,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A subclass inherits fields and methods but not constructors; it can invoke a superclass constructor with `super(parameters)`.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.3-01",
@@ -2199,7 +2244,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Polymorphism is the ability of different objects to respond, each in its own way, to identical messages. Same-named methods in one class is overloading; hiding data is encapsulation.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.3-02",
@@ -2237,7 +2283,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Polymorphic code targeting the superclass is shorter, simpler and more flexible; the course does not claim it is faster. It relies on the subclasses overriding `speak()` to give different results.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.3-03",
@@ -2281,7 +2328,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Abstract classes cannot be instantiated but can be subclassed and used as types; they may contain concrete methods or none, and need not have abstract methods. A class containing an abstract method must itself be abstract.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.3-04",
@@ -2319,7 +2367,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A subclass that does not implement all inherited abstract methods must itself be abstract, so `Feline` cannot be instantiated. `DomesticCat` is concrete and can be assigned to an `Animal` reference.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.3-05",
@@ -2357,7 +2406,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "An interface is a behavior specification. A class that implements it is able to support the behaviors specified, which results in an is-a relationship just like class inheritance.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.3-06",
@@ -2400,7 +2450,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Interfaces can only be implemented by classes (or extended by other interfaces), can serve as types, allow multiple inheritance among themselves, and may hold constants and static methods. A class can implement multiple interfaces while extending one class.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.3-07",
@@ -2438,7 +2489,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A class inherits from a class with `extends` and supports an interface with `implements`. `extends` is also used when an interface inherits from another interface.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.3-08",
@@ -2476,7 +2528,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Every instance of a subclass is an instance of the superclass, but not vice versa. So a child object can be substituted where a parent is expected, not the other way round.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.3-09",
@@ -2514,7 +2567,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Overridden methods use dynamic (late) binding and resolve to the implementation in the object's actual type. Overloaded methods use static (early) binding.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.3-10",
@@ -2552,7 +2606,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Polymorphism is achieved by substitutability, operation overriding and dynamic binding. Overloading is resolved statically and is unrelated.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.3-11",
@@ -2593,7 +2648,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The variable of type `Command` can hold any subclass object (substitutability), each subclass overrides `execute`, and the call is bound at runtime to the actual object's implementation.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.3-12",
@@ -2634,7 +2690,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "An abstract class cannot be instantiated but can be a reference type; a concrete subclass must implement all inherited abstract methods or be declared abstract itself.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.3-13",
@@ -2676,7 +2733,52 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Interfaces cannot be instantiated, but they can be used as reference types; an object of a class that implements the interface can be assigned to such a reference.",
-      "optional": false
+      "optional": false,
+      "tricky": false
+    },
+    {
+      "id": "W1.3-14",
+      "type": "MCQ",
+      "week": 1,
+      "topic": "[W1.3] OOP: Polymorphism",
+      "topicId": "W1.3h",
+      "sources": [
+        "W1.3h"
+      ],
+      "subtopic": "Tricky: Overloads and static binding",
+      "basis": "body",
+      "ab3": [],
+      "stem": "What does this code print?\n```\nclass Animal { }\nclass Cat extends Animal { }\n\nclass Vet {\n    String treat(Animal a) { return \"A\"; }\n    String treat(Cat c) { return \"C\"; }\n}\n\nAnimal x = new Cat();\nSystem.out.print(new Vet().treat(x));\n```",
+      "options": [
+        {
+          "key": "A",
+          "text": "C",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "A",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "text": "AC",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "A compile error (ambiguous call)",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "A runtime error",
+          "correct": false
+        }
+      ],
+      "explanation": "Overloaded methods are resolved by static binding at compile time, using the declared type of `x`, which is `Animal`. Dynamic binding applies only to overridden methods, so the object's actual type (`Cat`) does not matter here.",
+      "optional": false,
+      "tricky": true
     },
     {
       "id": "W1.4-01",
@@ -2714,7 +2816,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The framework is a unified architecture consisting of interfaces, implementations and algorithms. The algorithms are polymorphic — the same method works on different implementations of an interface.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.4-02",
@@ -2752,7 +2855,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A `Set` cannot contain duplicate elements. A `List` is an ordered sequence that allows duplicates, a `Queue` holds elements prior to processing, and a `Map` maps keys to values.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.4-03",
@@ -2790,7 +2894,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Interfaces such as `List<E>` let collections be manipulated independently of their representation; `ArrayList<E>` and `LinkedList<E>` are concrete implementations.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.4-04",
@@ -2828,7 +2933,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A `Map` is an object that maps keys to values; it cannot contain duplicate keys, and each key maps to at most one value.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.4-05",
@@ -2866,7 +2972,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "`ArrayList` is a resizable-array implementation of `List`; `indexOf` returns the index of the first occurrence, or -1 if the item is absent.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.4-06",
@@ -2904,7 +3011,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A `HashMap` stores key–value pairs with unique keys; `put` on an existing key replaces its value.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.4-07",
@@ -2944,7 +3052,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "`Set` models the mathematical set abstraction with no duplicates; `HashSet` is the implementation behind the `Set` interface type.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.4-08",
@@ -2984,7 +3093,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Interfaces allow collections to be manipulated independently of the details of their representation; `HashMap<K, V>` is an implementation of `Map<K, V>`.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.5-01",
@@ -3022,7 +3132,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Exceptions deal with unusual but not entirely unexpected situations such as a network timeout or a corrupted file. Normal conditions should be handled with ordinary control flow and return statements.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.5-02",
@@ -3060,7 +3171,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Checked exceptions are exceptional conditions a well-written application should anticipate and recover from. Errors are external conditions it usually cannot recover from; runtime exceptions are internal conditions that usually indicate bugs.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.5-03",
@@ -3103,7 +3215,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Errors and runtime exceptions (and their subclasses) are collectively the unchecked exceptions. Everything else, including `IOException` and custom classes extending `Exception`, is checked.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.5-04",
@@ -3141,7 +3254,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The runtime looks for an exception handler starting with the method where the error occurred and proceeding back through the call stack. The program terminates only if the stack is exhausted without finding one.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.5-05",
@@ -3174,7 +3288,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Exceptions let error information propagate through the call stack and keep error handling apart from normal code. They handle problems; they cannot prevent problems in the environment.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.5-06",
@@ -3212,7 +3327,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The rest of the `try` block is skipped when the exception is thrown, the matching `catch` runs, the `finally` block is guaranteed to run, and execution then continues after the `try` statement.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.5-07",
@@ -3250,7 +3366,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Checked exceptions are subject to the Catch or Specify Requirement: handle it with `try`/`catch`, or declare it with `throws`. Unchecked exceptions are not required to follow it.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.5-08",
@@ -3288,7 +3405,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The `throw` statement requires a throwable object. `throws` is the clause in a method signature that specifies exceptions the method may throw.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.5-09",
@@ -3329,7 +3447,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "All exceptions are checked except `Error`, `RuntimeException` and their subclasses. Checked exceptions fall under the Catch or Specify Requirement; unchecked ones do not.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.5-10",
@@ -3370,7 +3489,52 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Code that encounters an exceptional situation can encapsulate the details in an exception object and throw it so that another piece of code — here in the UI — can catch it and deal with it.",
-      "optional": false
+      "optional": false,
+      "tricky": false
+    },
+    {
+      "id": "W1.5-11",
+      "type": "MCQ",
+      "week": 1,
+      "topic": "[W1.5] Exception Handling",
+      "topicId": "W1.5e",
+      "sources": [
+        "W1.5e"
+      ],
+      "subtopic": "Tricky: finally and return",
+      "basis": "body",
+      "ab3": [],
+      "stem": "What does this code print?\n```\nstatic int f() {\n    try {\n        return 1;\n    } finally {\n        System.out.print(\"F\");\n    }\n}\n\nSystem.out.print(f());\n```",
+      "options": [
+        {
+          "key": "A",
+          "text": "1",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "1F",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "F1",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "text": "F",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "A compile error (unreachable finally)",
+          "correct": false
+        }
+      ],
+      "explanation": "The finally block runs before `f()` actually returns its value, so \"F\" is printed first and the caller then prints 1. A finally block runs whether or not the try block completes normally.",
+      "optional": false,
+      "tricky": true
     },
     {
       "id": "W1.6-01",
@@ -3408,7 +3572,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Software engineering applies a systematic, disciplined, quantifiable approach to development, operation and maintenance — simply put, turning human needs into dependable software within limits such as time, money and people.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.6-02",
@@ -3446,7 +3611,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "As software grew, projects ran late, over budget or failed — the software crisis. A 1968 NATO conference used the title \"software engineering\" to express the hope of making software development systematic.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.6-03",
@@ -3484,7 +3650,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Brooks separated accidental complexity (from imperfect tools) from essential complexity (from the problem being solved) and argued the latter is most of the remaining work, so no single tool could give a tenfold improvement.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.6-04",
@@ -3522,7 +3689,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "SE spans studying needs, designing, building, testing, deploying and improving. Faster generation does not automatically mean better software; teams with clear goals, good tests and reviews benefit, while others may just create defects sooner.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.6-05",
@@ -3560,7 +3728,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "AI makes fundamentals more important, not less: deciding, designing, checking and taking responsibility become more valuable, and AI cannot take responsibility for the released system.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.6-06",
@@ -3598,7 +3767,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "AI-assisted SE has AI working inside a human-directed process; agentic SE gives AI multi-step tasks; AI-native SE redesigns the process for human–AI collaboration, with humans still setting direction and deciding what is safe to release.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W1.6-07",
@@ -3636,7 +3806,52 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Brooks's law states that adding manpower to a late software project makes it later. The book also warns about over-complex second systems and recommends prototyping.",
-      "optional": false
+      "optional": false,
+      "tricky": false
+    },
+    {
+      "id": "W1.7-01",
+      "type": "MCQ",
+      "week": 1,
+      "topic": "[W1.7] RCS: Getting Started with Git",
+      "topicId": "W1.7a",
+      "sources": [
+        "W1.7a"
+      ],
+      "subtopic": "Tricky: What a commit records",
+      "basis": "body",
+      "ab3": [],
+      "stem": "You edit `notes.txt`, run `git add notes.txt`, edit `notes.txt` again, then run `git commit -m \"Update notes\"` (no other options). What does the commit contain?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Both edits",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "Only the first edit",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "text": "Only the second edit",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "Nothing, since the file changed after it was staged",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "Git refuses to commit until the second edit is staged or discarded",
+          "correct": false
+        }
+      ],
+      "explanation": "A commit records what is staged. The second edit was made after `git add`, so it stays unstaged and is not part of the commit.",
+      "optional": false,
+      "tricky": true
     },
     {
       "id": "W2.1-01",
@@ -3674,7 +3889,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Code-and-fix has no explicit stages and no overhead, which is adequate for a small program by one person. As software and team grow there is no way to track progress, divide work or record decisions.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W2.1-02",
@@ -3712,7 +3928,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Reaching users is not the end of the lifecycle; deployment, operation and maintenance count too, and what happens then becomes input to later work.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W2.1-03",
@@ -3755,7 +3972,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The waterfall model goes through the stages in order, passing artifacts forward; strictly, it never goes back. Because each stage's output is checked mainly by the next stage, feedback arrives late. A working product appears only near the end.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W2.1-04",
@@ -3793,7 +4011,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The sequential model can work well when the problem is well understood, since requirements stay stable and effort can be estimated accurately. Real-world projects that are not well understood at the start are unsuitable for it.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W2.1-05",
@@ -3831,7 +4050,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A sequential stage (e.g. 'testing') ends when that activity is finished for the whole product. An iteration is a bounded cycle that runs through several activities and ends in a result the team can learn from.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W2.1-06",
@@ -3869,7 +4089,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A depth-first iteration fleshes out only some components or functionality areas, so early iterations might not yield a working product. Breadth-first evolves all major components in parallel and yields a working product each iteration.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W2.1-07",
@@ -3907,7 +4128,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "To iterate is to rework what exists based on feedback; to increment is to add to it. Most projects do both, hence 'iterative and incremental'. What an iteration delivers — a usable improvement or addition — is called an increment.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W2.1-08",
@@ -3945,7 +4167,52 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "An early iteration is a chance to find out you were wrong while changing course is still cheap, so the assumptions whose failure would cost the most belong early.",
-      "optional": false
+      "optional": false,
+      "tricky": false
+    },
+    {
+      "id": "W2.1-09",
+      "type": "MCQ",
+      "week": 2,
+      "topic": "[W2.1] SDLC Process Models: Basics",
+      "topicId": "W2.1c",
+      "sources": [
+        "W2.1c"
+      ],
+      "subtopic": "Tricky: Iterations and increments",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Which statement is incorrect?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To iterate is to rework something that exists, in the light of feedback.",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "To increment is to add to the product.",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "An increment is any new version of the code that an iteration produces.",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "text": "Breadth-first iterations produce a working product at the end of each iteration.",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "Early depth-first iterations might not produce a working product.",
+          "correct": false
+        }
+      ],
+      "explanation": "An increment is a usable improvement or addition to the product, not merely a new version of the code. To iterate is to rework in the light of feedback, and to increment is to add. Breadth-first iterations end with a working product, while early depth-first ones might not.",
+      "optional": false,
+      "tricky": true
     },
     {
       "id": "W2.4-01",
@@ -3983,7 +4250,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "IDEs support most development-related work within one tool: a source code editor, compiler/interpreter with build automation support, a debugger and other tools.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W2.4-02",
@@ -4021,7 +4289,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "IDEs typically provide an editor with highlighting, completion and navigation, build support, a debugger, and further tools such as testing and version management support. They do not gather requirements, and code that compiles can still have bugs.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W2.5-01",
@@ -4059,7 +4328,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A test case specifies how to perform a test; at a minimum it gives the input to the SUT and the expected behavior. Identifiers, names and objectives are optional extras.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W2.5-02",
@@ -4097,7 +4367,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A test case failure is a mismatch between expected and actual behavior. It points to a potential defect, since the test case — for example its expected output — could be the thing that is wrong.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W2.5-03",
@@ -4135,7 +4406,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Test cases can be determined from the specification, from similar existing systems, or by comparison with the SUT's past behavior.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W2.5-04",
@@ -4173,7 +4445,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Regression testing is re-testing to detect regressions — unintended, undesirable effects of a modification. It is more effective when done frequently, which is more practical when automated, but it does not have to be automated.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W2.5-05",
@@ -4211,7 +4484,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "An automated test case is both executed and judged by a program, which cuts the effort of repeated runs and avoids the human error manual testing is prone to.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W2.5-06",
@@ -4249,7 +4523,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Input/output redirection semi-automates CLI testing with no change to the app: `<` redirects a file as input and `>` redirects output to a file. The comparison with the expected output is a separate step using a diff tool.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W2.5-07",
@@ -4287,7 +4562,101 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The technique suits CLI apps whose exact output can be predetermined. If the output varies from run to run, such as with a time stamp, the comparison fails and more sophisticated automation is needed.",
-      "optional": true
+      "optional": true,
+      "tricky": false
+    },
+    {
+      "id": "W3.1-01",
+      "type": "MRQ",
+      "week": 3,
+      "topic": "[W3.1] RCS: Branching",
+      "topicId": "W3.1a",
+      "sources": [
+        "W3.1a"
+      ],
+      "subtopic": "Tricky: Merge, revert and hashes",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Commits `a`, `b`, `c` are on `master` (checked out). Branch `feature` points to `d`, whose parent is `b`. Which statements are correct? Select all that apply.\n![Git graph: commits a, b, c in a line, with master and HEAD at c; commit d branches off b and has the label feature.](question-assets/tricky-git-graph.svg)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Merging `feature` into `master` can be done as a fast-forward.",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "Merging `feature` into `master` creates a merge commit whose parents are `c` and `d`.",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "text": "Reverting `c` removes `c` from `master`'s history.",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "Checking out commit `d` directly (not the branch) results in a 'detached HEAD'.",
+          "correct": true
+        },
+        {
+          "key": "E",
+          "text": "Changing the commit message of `b` also changes the commit hash of `d`.",
+          "correct": true
+        },
+        {
+          "key": "F",
+          "text": "Adding a tag to `c` changes the commit hash of `c`.",
+          "correct": false
+        }
+      ],
+      "explanation": "The branches have diverged, so the merge cannot fast-forward and creates a merge commit with parents c and d. A revert adds a new commit instead of removing one. Checking out a commit rather than a branch detaches HEAD. Each commit's hash depends on its parent, so changing b changes d's hash too, even on another branch, while a tag is only a label.",
+      "optional": false,
+      "tricky": true
+    },
+    {
+      "id": "W3.1-02",
+      "type": "MCQ",
+      "week": 3,
+      "topic": "[W3.1] RCS: Branching",
+      "topicId": "W3.1c",
+      "sources": [
+        "W3.1c"
+      ],
+      "subtopic": "Tricky: Fetch, pull, push, fork, clone",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Which statement is incorrect?",
+      "options": [
+        {
+          "key": "A",
+          "text": "`git fetch` downloads new commits without changing your working directory.",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "`git pull` is, roughly, a fetch followed by a merge.",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "A fork is a copy of a remote repository, created on the hosting site (e.g., GitHub).",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "`git push` to a remote automatically pushes all your local branches.",
+          "correct": true
+        },
+        {
+          "key": "E",
+          "text": "Cloning creates a local copy of a repository.",
+          "correct": false
+        }
+      ],
+      "explanation": "A push sends the branch you specify (or the current one); other branches and tags are not pushed automatically. Fetch downloads commits without touching your working files, pull is roughly fetch plus merge, a fork is a copy on the hosting site, and a clone is a local copy.",
+      "optional": false,
+      "tricky": true
     },
     {
       "id": "W3.3-01",
@@ -4325,7 +4694,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Combining parts of a product to form a whole is called integration — and it is one of the more troublesome tasks, as it rarely goes smoothly.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W3.3-02",
@@ -4363,7 +4733,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Build tools such as Gradle, Maven, Ant and Make automate steps like compiling, testing and packaging via build scripts; Maven and Gradle also manage third-party dependencies. Running automated tests is typically one of the build steps.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W3.3-03",
@@ -4401,7 +4772,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "In CI, integration, building and testing happen automatically after each code change. CD is the natural extension where changes are also deployed to end users at the same time.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W3.3-04",
@@ -4441,7 +4813,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "CI is the application of build automation in which integration, building and testing happen automatically after each change. The workflow does not deliver the app to end users, so it is not CD.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W3.3-05",
@@ -4481,7 +4854,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Build automation tools automate build steps through build scripts, and some — including Gradle and Maven — also fetch the correct versions of third-party libraries the project depends on.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W3.4-01",
@@ -4519,7 +4893,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "JavaDoc generates HTML API documentation from specially formatted comments (`/** … */`); modern IDEs also use these comments for tooltips.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W3.4-02",
@@ -4557,7 +4932,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The minimal method comment starts with a summary, followed by `@param`, `@return` and, where relevant, `@throws` tags. There is no date tag in the example.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W3.4-03",
@@ -4595,7 +4971,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A `FileWriter` overwrites by default; passing `true` as the additional boolean parameter makes it append. In both cases `close()` must be called for the writing to be completed.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W3.4-04",
@@ -4633,7 +5010,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "`File` represents a file object and its properties, a `Scanner` with a `File` source reads content, `FileWriter` writes, and `Files` (with `Paths`) is a utility class for operations such as copying and deleting.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W3.4-05",
@@ -4676,7 +5054,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Packages need a package statement first in each file, match the folder structure, and use lower-case names. Packages do not behave as hierarchies: `import a.b.*` does not import classes in `a.b.c`. A static import brings in static members of a type so they can be used without the type name.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W3.4-06",
@@ -4714,7 +5093,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "To use a public package member from outside its package you either use its fully qualified name or import the member or its package.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W3.4-07",
@@ -4752,7 +5132,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "`private` limits access to the class; no modifier (package-private) to the package; `protected` to the package plus subclasses in other packages; `public` to everywhere.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W3.4-08",
@@ -4790,7 +5171,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "At the class level, `public` makes the class visible everywhere; no modifier (package-private, the default) makes it visible only within its own package.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W3.4-09",
@@ -4828,7 +5210,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Java applications are typically delivered as JAR (Java Archive) files containing classes and other resources; an executable JAR is run with `java -jar`.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W3.4-10",
@@ -4868,7 +5251,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The package of a type should match the folder path of the source file relative to the source folder, written in lower case with dots as separators.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W3.4-11",
@@ -4908,7 +5292,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A static import imports static members of a type so that they can be used without specifying the type name.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W3.5-01",
@@ -4946,7 +5331,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Following a consistent style is an essential way to improve code quality; a coding standard (style guide) aims to make the whole code base look like one person's work.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W3.5-02",
@@ -4984,7 +5370,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The whole team should use the same standard, so a newcomer should adopt the one already in use rather than an individual style.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W3.5-03",
@@ -5025,7 +5412,72 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Checkstyle checks the code against the project's style rules, helping the team follow a strict coding standard so the code base looks as if written by one person.",
-      "optional": false
+      "optional": false,
+      "tricky": false
+    },
+    {
+      "id": "W3.5-04",
+      "type": "MRQ",
+      "week": 3,
+      "topic": "[W3.5] Code Quality: Coding Standards",
+      "topicId": "W3.5b",
+      "sources": [
+        "W3.5b"
+      ],
+      "subtopic": "Tricky: Spotting coding standard violations",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Which five lines contain coding standard violations (not general code quality issues), according to the coding standard used in the module? Ignore indentation and spacing. Select all that apply.\n```\n1  import java.util.*;\n2\n3  public class contactChecker {\n4      private static final int maxContacts = 100;\n5\n6      /**\n7       * Returns true if the given contacts contain a duplicate.\n8       */\n9      public boolean hasDuplicate(List<Contact> contacts) {\n10         int seen[] = new int[maxContacts];\n11         boolean isFound = false;\n12         for (int i = 0; i < contacts.size(); i++) {\n13             if (contacts.get(i).isDuplicate()) isFound = true;\n14         }\n15         return isFound;\n16     }\n17 }\n```",
+      "options": [
+        {
+          "key": "A",
+          "text": "Line 1",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "text": "Line 3",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "text": "Line 4",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "text": "Line 7",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "Line 9",
+          "correct": false
+        },
+        {
+          "key": "F",
+          "text": "Line 10",
+          "correct": true
+        },
+        {
+          "key": "G",
+          "text": "Line 11",
+          "correct": false
+        },
+        {
+          "key": "H",
+          "text": "Line 12",
+          "correct": false
+        },
+        {
+          "key": "I",
+          "text": "Line 13",
+          "correct": true
+        }
+      ],
+      "explanation": "Imports should list classes explicitly (line 1), class names are PascalCase (line 3), constants are ALL_CAPS (line 4), the array specifier goes with the type as in `int[] seen` (line 10), and if-blocks need braces (line 13). The Javadoc's \"Returns ...\" is correct, and `i` is fine as a loop variable. These rules come from the module's Java coding standard.",
+      "optional": false,
+      "tricky": true
     },
     {
       "id": "W3.6-01",
@@ -5063,7 +5515,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Developer testing is the testing done by the developers themselves; it enables early testing.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W3.6-02",
@@ -5101,7 +5554,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The course lists a larger search space for the cause of a failure, major rework, bugs hiding other bugs and delayed delivery, which is why early testing is preferred: the earlier a bug is found, the easier and cheaper it is to fix. Late testing does not make fixes cheaper, and it does not prevent automation.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W3.6-03",
@@ -5139,7 +5593,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The rule of thumb is that earlier is cheaper, since late-found bugs can require major rework, especially if they stem from design or requirements.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W3.7-01",
@@ -5177,7 +5632,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A test driver is the code that exercises the software under test for the purpose of testing; JUnit is a tool for automating such tests in Java.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W3.7-02",
@@ -5215,7 +5671,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Unit testing targets individual units (methods, classes, subsystems) in isolation.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W3.7-03",
@@ -5253,7 +5710,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Test methods sometimes follow the convention `unitBeingTested_descriptionOfTestInputs_expectedOutcome` instead of plain camelCase.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W3.7-04",
@@ -5291,7 +5749,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "`fail()` sits right after the call that should throw. If execution reaches it, no exception was thrown, so the test fails; otherwise control jumps to the `catch` block, which verifies the message.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W3.7-05",
@@ -5329,7 +5788,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A proper unit test requires the unit to be tested in isolation from its dependencies. Replacing `DatabaseStorage` with a stub removes the influence of bugs outside the unit.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W3.7-06",
@@ -5372,7 +5832,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A stub shares the interface of the real component but has a trivial implementation that returns hard-coded responses for a few predetermined inputs, rather than computing or retrieving them.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W3.7-07",
@@ -5410,7 +5871,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "`@BeforeEach` runs before each test method, `@BeforeAll` once for the whole class and `@AfterEach` after each test method. `@BeforeTest` is not a JUnit 5 annotation.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W3.7-08",
@@ -5450,7 +5912,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Stubs isolate the SUT from its dependencies. Because the stub has the same interface (`Model`), it can be substituted for the real component so bugs in `ModelManager` cannot affect the `AddCommand` unit test.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W3.7-09",
@@ -5491,7 +5954,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The name follows the `unitBeingTested_descriptionOfTestInputs_expectedOutcome` convention, and the `FooTest` class naming for the class `Foo` under test.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.1-01",
@@ -5529,7 +5993,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Models are abstractions: each omits some aspects, which is why several models may be needed. A class diagram, for instance, captures structure but not behavior.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.1-02",
@@ -5567,7 +6032,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Data abstraction abstracts away lower-level data items to think in terms of bigger entities. Control abstraction hides the details of control flow to focus on higher-level tasks.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.1-03",
@@ -5605,7 +6071,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Models help to analyze, to communicate and to serve as blueprints. They are not described as a substitute for testing.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.1-04",
@@ -5643,7 +6110,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "MDD strives to exploit models as blueprints, creating the system as models and converting them to code through code generation.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.1-05",
@@ -5681,7 +6149,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "UML is a graphical notation, unified from the earlier notations of Rumbaugh, Booch and Jacobson; it is not a language you execute, a process, or a specific tool.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.1-06",
@@ -5721,7 +6190,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Each diagram captures one aspect — high-level structure, a component's class structure, or behavior over time — and omits the rest, which is what makes them abstractions.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.2-01",
@@ -5759,7 +6229,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "An OO solution is a network of objects whose structure can change over time, following rules that can be illustrated as a class structure. UML object diagrams model the former, class diagrams the latter.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.2-02",
@@ -5797,7 +6268,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Classes form the basis of class diagrams and associations are the main connections among them; the most basic class diagram is classes with solid lines between them.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.2-03",
@@ -5835,7 +6307,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Associations can show labels, roles, multiplicity and navigability. Return types and default values belong to methods and attributes, not to associations.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.2-04",
@@ -5873,7 +6346,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Object diagrams show objects such as `jake:Employee` underlined, and omit methods and multiplicities — each association line connects to exactly one object. Links are still solid lines.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.2-05",
@@ -5911,7 +6385,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Each object diagram shows 'an instance of' the class diagram, and many different object structures can follow the same class structure.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.2-06",
@@ -5949,7 +6424,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "When the class diagram has inheritance, the object diagram shows an object of the parent class or the child class but not both, because there is only one object.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.2-07",
@@ -5989,7 +6465,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Underlined `name:Class` is the notation for an object. The series shows how the object structure changes over time while the class structure stays the same.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.2-08",
@@ -6029,7 +6506,189 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "These numbers are multiplicities, one of the decorations on an association: `0..1` means zero or one object, `1` means exactly one.",
-      "optional": false
+      "optional": false,
+      "tricky": false
+    },
+    {
+      "id": "W4.2-09",
+      "type": "MCQ",
+      "week": 4,
+      "topic": "[W4.2] Class/Object Diagrams: Basics",
+      "topicId": "W4.2b",
+      "sources": [
+        "W4.2b"
+      ],
+      "subtopic": "Tricky: Multiplicity from an array",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Given the code below, which multiplicities are correct for the `subtasks` self-association of `Task`?\n```\n// Additional information:\n// - Every Task (including subtasks) belongs to exactly one Project, and cannot exist without it.\n// - A Task is a subtask of at most one other Task.\n// - Every Project has exactly one lead Member; a Member leads at most one Project. lead and ledProject represent the same relationship.\n// - Storage is another class in the system. LocalDate and String are library classes; show them as attribute types only.\n\nenum Priority { LOW, HIGH }\n\ninterface Schedulable {\n    void schedule();\n}\n\nabstract class Task implements Schedulable {\n    private static int nextId = 1;\n    protected String title;\n    Priority priority;\n    private Task[] subtasks = new Task[3];\n\n    abstract boolean isDone();\n\n    public void schedule() {\n        // ...\n    }\n}\n\nclass Deadline extends Task {\n    private LocalDate by;\n\n    @Override\n    boolean isDone() {\n        // ...\n    }\n}\n\nclass Project {\n    private List<Task> tasks = new ArrayList<>();\n    private Member lead;\n\n    void add(Task t) {\n        tasks.add(t);\n    }\n\n    static Project load(Storage s) {\n        String raw = s.read();\n        // ...\n    }\n}\n\nclass Member {\n    private Project ledProject;\n}\n```",
+      "options": [
+        {
+          "key": "A",
+          "text": "3 at the subtasks end; 1 at the other end",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "0..3 at the subtasks end; * at the other end",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "`*` at both ends, because self-associations cannot have bounded multiplicities",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "0..3 at the subtasks end; 0..1 at the other end",
+          "correct": true
+        },
+        {
+          "key": "E",
+          "text": "0..1 at the subtasks end; 0..3 at the other end",
+          "correct": false
+        }
+      ],
+      "explanation": "A fixed-size array sets an upper bound but not a lower bound, since slots can be null, so the subtasks end is 0..3. The other end is the parent: a Task is a subtask of at most one other Task, and a top-level task has none, so it is 0..1. Swapping the two ends is a common slip.",
+      "optional": false,
+      "tricky": true
+    },
+    {
+      "id": "W4.2-10",
+      "type": "MCQ",
+      "week": 4,
+      "topic": "[W4.2] Class/Object Diagrams: Basics",
+      "topicId": "W4.2b",
+      "sources": [
+        "W4.2b"
+      ],
+      "subtopic": "Tricky: Bidirectional association",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Given the code below, which is the best way to show the `lead` / `ledProject` relationship in a class diagram?\n```\n// Additional information:\n// - Every Task (including subtasks) belongs to exactly one Project, and cannot exist without it.\n// - A Task is a subtask of at most one other Task.\n// - Every Project has exactly one lead Member; a Member leads at most one Project. lead and ledProject represent the same relationship.\n// - Storage is another class in the system. LocalDate and String are library classes; show them as attribute types only.\n\nenum Priority { LOW, HIGH }\n\ninterface Schedulable {\n    void schedule();\n}\n\nabstract class Task implements Schedulable {\n    private static int nextId = 1;\n    protected String title;\n    Priority priority;\n    private Task[] subtasks = new Task[3];\n\n    abstract boolean isDone();\n\n    public void schedule() {\n        // ...\n    }\n}\n\nclass Deadline extends Task {\n    private LocalDate by;\n\n    @Override\n    boolean isDone() {\n        // ...\n    }\n}\n\nclass Project {\n    private List<Task> tasks = new ArrayList<>();\n    private Member lead;\n\n    void add(Task t) {\n        tasks.add(t);\n    }\n\n    static Project load(Storage s) {\n        String raw = s.read();\n        // ...\n    }\n}\n\nclass Member {\n    private Project ledProject;\n}\n```",
+      "options": [
+        {
+          "key": "A",
+          "text": "Two separate arrows: Project to Member (role lead, 1) and Member to Project (role ledProject, 0..1)",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "One association line with arrowheads at both ends; 1 at the Member end and 0..1 at the Project end",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "text": "One association line with arrowheads at both ends; 0..1 at the Member end and 1 at the Project end",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "A composition diamond at Project, as a Project needs its lead to exist",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "A dashed arrow from Project to Member, as Member appears just as a field type",
+          "correct": false
+        }
+      ],
+      "explanation": "Both classes hold a reference for the same relationship, so it is one bidirectional association; two opposite arrows would describe two different associations. Multiplicity is written at the far end: each Project has exactly one lead, so 1 goes next to Member, and a Member leads at most one Project, so 0..1 goes next to Project. Nothing makes a Member part of a Project, and a field gives an association, not a dependency.",
+      "optional": false,
+      "tricky": true
+    },
+    {
+      "id": "W4.2-11",
+      "type": "MCQ",
+      "week": 4,
+      "topic": "[W4.2] Class/Object Diagrams: Basics",
+      "topicId": "W4.2d",
+      "sources": [
+        "W4.2d"
+      ],
+      "subtopic": "Tricky: Object diagram notation",
+      "basis": "body",
+      "ab3": [],
+      "stem": "An object diagram for the code below shows Project `p` led by Member `m`, containing two Deadline objects, `d1` (title \"Report\") and `d2` (title \"Draft\"), where `d2` is a subtask of `d1`. Which statement about this object diagram is incorrect?\n```\n// Additional information:\n// - Every Task (including subtasks) belongs to exactly one Project, and cannot exist without it.\n// - A Task is a subtask of at most one other Task.\n// - Every Project has exactly one lead Member; a Member leads at most one Project. lead and ledProject represent the same relationship.\n// - Storage is another class in the system. LocalDate and String are library classes; show them as attribute types only.\n\nenum Priority { LOW, HIGH }\n\ninterface Schedulable {\n    void schedule();\n}\n\nabstract class Task implements Schedulable {\n    private static int nextId = 1;\n    protected String title;\n    Priority priority;\n    private Task[] subtasks = new Task[3];\n\n    abstract boolean isDone();\n\n    public void schedule() {\n        // ...\n    }\n}\n\nclass Deadline extends Task {\n    private LocalDate by;\n\n    @Override\n    boolean isDone() {\n        // ...\n    }\n}\n\nclass Project {\n    private List<Task> tasks = new ArrayList<>();\n    private Member lead;\n\n    void add(Task t) {\n        tasks.add(t);\n    }\n\n    static Project load(Storage s) {\n        String raw = s.read();\n        // ...\n    }\n}\n\nclass Member {\n    private Project ledProject;\n}\n```",
+      "options": [
+        {
+          "key": "A",
+          "text": "`d1` may be shown as `d1:Task` if the reader does not need to know it is a Deadline.",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "`d1`'s title can be shown as `title = \"Report\"`.",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "No multiplicities are shown on the links.",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "`d1` should be drawn twice, once as a Deadline object and once as a Task object.",
+          "correct": true
+        },
+        {
+          "key": "E",
+          "text": "A role (or navigability arrowhead) on the d1–d2 link helps show which object is the subtask.",
+          "correct": false
+        }
+      ],
+      "explanation": "One object is drawn as one box. It can be shown as its own class or, if the subclass does not matter to the diagram, as its parent class, so `d1:Task` is acceptable even though Task is abstract. Object diagrams show attribute values such as title = \"Report\" and no multiplicities. Roles can usually be omitted, but on a self-association the link alone does not say which object is the subtask.",
+      "optional": false,
+      "tricky": true
+    },
+    {
+      "id": "W4.2-12",
+      "type": "MRQ",
+      "week": 4,
+      "topic": "[W4.2] Class/Object Diagrams: Basics",
+      "topicId": "W4.2d",
+      "sources": [
+        "W4.2d"
+      ],
+      "subtopic": "Tricky: Object structures allowed by a class diagram",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Which object structures are compliant with the class diagram for the code below? Select all that apply.\n```\n// Additional information:\n// - Every Task (including subtasks) belongs to exactly one Project, and cannot exist without it.\n// - A Task is a subtask of at most one other Task.\n// - Every Project has exactly one lead Member; a Member leads at most one Project. lead and ledProject represent the same relationship.\n// - Storage is another class in the system. LocalDate and String are library classes; show them as attribute types only.\n\nenum Priority { LOW, HIGH }\n\ninterface Schedulable {\n    void schedule();\n}\n\nabstract class Task implements Schedulable {\n    private static int nextId = 1;\n    protected String title;\n    Priority priority;\n    private Task[] subtasks = new Task[3];\n\n    abstract boolean isDone();\n\n    public void schedule() {\n        // ...\n    }\n}\n\nclass Deadline extends Task {\n    private LocalDate by;\n\n    @Override\n    boolean isDone() {\n        // ...\n    }\n}\n\nclass Project {\n    private List<Task> tasks = new ArrayList<>();\n    private Member lead;\n\n    void add(Task t) {\n        tasks.add(t);\n    }\n\n    static Project load(Storage s) {\n        String raw = s.read();\n        // ...\n    }\n}\n\nclass Member {\n    private Project ledProject;\n}\n```",
+      "options": [
+        {
+          "key": "A",
+          "text": "`p:Project` linked to `m:Member`, with no Task objects at all",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "text": "`p:Project` linked to two Members, `m1` and `m2`",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "`d1:Deadline` linked to four subtasks",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "`d2:Deadline` linked as a subtask of both `d1` and `d3`",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "`p` contains `d1:Deadline` and `d2:Deadline`; `d1` is a subtask of `d2` and `d2` is a subtask of `d1`",
+          "correct": true
+        },
+        {
+          "key": "F",
+          "text": "`d1:Deadline` that is not linked to any Project",
+          "correct": false
+        }
+      ],
+      "explanation": "An empty project led by one member breaks no multiplicity, and neither do two tasks that are each other's subtask: each has one parent (at most 1) and one subtask (at most 3). The class diagram has no constraint against cycles; that would need a note. Two leads break the multiplicity of 1, four subtasks break 0..3, a task with two parents breaks 0..1, and a task outside every Project breaks the 1 at the Project end of the composition.",
+      "optional": false,
+      "tricky": true
     },
     {
       "id": "W4.3-01",
@@ -6068,7 +6727,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "UML notes augment diagrams with additional information; a constraint can be given inside a note within curly braces, in natural language or a formal notation such as OCL.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.3-02",
@@ -6106,7 +6766,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A class diagram can show inheritance, compositions, aggregations and dependencies, as well as class-like entities such as enumerations, abstract classes and interfaces. The order of method calls belongs in sequence diagrams, and concurrency is not a relationship between classes.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.3-03",
@@ -6144,7 +6805,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Multiplicities are read literally, including the lower bound: `3..5` excludes two. The number at the `Snake` end says how many Snakes one Board is linked to.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.3-04",
@@ -6182,7 +6844,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "An association class represents additional information about an association. The rental period belongs to the driver–car pairing, whereas total mileage and engine are properties of the car and the licence a property of the driver.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.3-05",
@@ -6220,7 +6883,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "There is no special way to implement an association class: it is a normal class (e.g. `Transaction` with `seller`, `buyer` and `date`) that plays a special role from a design point of view.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.3-06",
@@ -6258,7 +6922,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Stereotypes are a lightweight extension mechanism adding domain-specific meaning without changing the element. `<<interface>>` and `<<enumeration>>` are built-in classifier kinds that indicate the element's true type.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.3-07",
@@ -6299,7 +6964,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A class diagram can show class-like entities such as abstract classes and interfaces. The dashed line with a triangle is interface realisation, with the triangle at the interface; the code has `public abstract class Command` and `LogicManager implements Logic`.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.3-08",
@@ -6339,7 +7005,274 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Stereotypes add domain-specific meaning to existing UML elements — here to a dependency — without changing the underlying structure of the model.",
-      "optional": false
+      "optional": false,
+      "tricky": false
+    },
+    {
+      "id": "W4.3-09",
+      "type": "MCQ",
+      "week": 4,
+      "topic": "[W4.3] Class Diagrams: Beyond Basics",
+      "topicId": "W4.3c",
+      "sources": [
+        "W4.3c"
+      ],
+      "subtopic": "Tricky: Composition from code",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Given the code below, which partial class diagram is the best match for the association between `Project` and `Task`?\n```\n// Additional information:\n// - Every Task (including subtasks) belongs to exactly one Project, and cannot exist without it.\n// - A Task is a subtask of at most one other Task.\n// - Every Project has exactly one lead Member; a Member leads at most one Project. lead and ledProject represent the same relationship.\n// - Storage is another class in the system. LocalDate and String are library classes; show them as attribute types only.\n\nenum Priority { LOW, HIGH }\n\ninterface Schedulable {\n    void schedule();\n}\n\nabstract class Task implements Schedulable {\n    private static int nextId = 1;\n    protected String title;\n    Priority priority;\n    private Task[] subtasks = new Task[3];\n\n    abstract boolean isDone();\n\n    public void schedule() {\n        // ...\n    }\n}\n\nclass Deadline extends Task {\n    private LocalDate by;\n\n    @Override\n    boolean isDone() {\n        // ...\n    }\n}\n\nclass Project {\n    private List<Task> tasks = new ArrayList<>();\n    private Member lead;\n\n    void add(Task t) {\n        tasks.add(t);\n    }\n\n    static Project load(Storage s) {\n        String raw = s.read();\n        // ...\n    }\n}\n\nclass Member {\n    private Project ledProject;\n}\n```",
+      "options": [
+        {
+          "key": "A",
+          "text": "![Filled diamond at Project; 1 at the Project end; * and role tasks at the Task end; arrowhead at Task](question-assets/tricky-composition-1.svg)",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "text": "![Filled diamond at Task; * at the Project end; 1 and role tasks at the Task end; no arrowhead](question-assets/tricky-composition-2.svg)",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "![Hollow diamond at Project; 1 at the Project end; * and role tasks at the Task end; arrowhead at Task](question-assets/tricky-composition-3.svg)",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "![Filled diamond at Project; 0..1 at the Project end; 1..* and role tasks at the Task end; arrowhead at Task](question-assets/tricky-composition-4.svg)",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "![Filled diamond at Project; * at the Project end; 1 and role tasks at the Task end; arrowhead at Task](question-assets/tricky-composition-5.svg)",
+          "correct": false
+        }
+      ],
+      "explanation": "The diamond goes at the whole (Project) and is filled, because a Task cannot exist without its Project; a hollow diamond would lose that. A Task belongs to exactly one Project, so the Project end is 1, not 0..1. `tasks` starts as an empty list, so the Task end is *, not 1..*. Multiplicities sit at the far end, so 1 goes next to Project and * next to Task, not the other way round. Task has no field pointing back to Project, so the only arrowhead points to Task.",
+      "optional": false,
+      "tricky": true
+    },
+    {
+      "id": "W4.3-10",
+      "type": "MCQ",
+      "week": 4,
+      "topic": "[W4.3] Class Diagrams: Beyond Basics",
+      "topicId": "W4.3c",
+      "sources": [
+        "W4.3c"
+      ],
+      "subtopic": "Tricky: Class box from code",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Given the code below, assume the `subtasks` association is drawn as a line and `priority` is shown as an attribute. Which `Task` class box is the best match?\n```\n// Additional information:\n// - Every Task (including subtasks) belongs to exactly one Project, and cannot exist without it.\n// - A Task is a subtask of at most one other Task.\n// - Every Project has exactly one lead Member; a Member leads at most one Project. lead and ledProject represent the same relationship.\n// - Storage is another class in the system. LocalDate and String are library classes; show them as attribute types only.\n\nenum Priority { LOW, HIGH }\n\ninterface Schedulable {\n    void schedule();\n}\n\nabstract class Task implements Schedulable {\n    private static int nextId = 1;\n    protected String title;\n    Priority priority;\n    private Task[] subtasks = new Task[3];\n\n    abstract boolean isDone();\n\n    public void schedule() {\n        // ...\n    }\n}\n\nclass Deadline extends Task {\n    private LocalDate by;\n\n    @Override\n    boolean isDone() {\n        // ...\n    }\n}\n\nclass Project {\n    private List<Task> tasks = new ArrayList<>();\n    private Member lead;\n\n    void add(Task t) {\n        tasks.add(t);\n    }\n\n    static Project load(Storage s) {\n        String raw = s.read();\n        // ...\n    }\n}\n\nclass Member {\n    private Project ledProject;\n}\n```",
+      "options": [
+        {
+          "key": "A",
+          "text": "![{abstract} Task with -nextId: int = 1 underlined, #title: String, ~priority: Priority; ~isDone(): boolean in italics, +schedule()](question-assets/tricky-task-box-1.svg)",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "text": "![{abstract} Task with -nextId: int = 1 not underlined, #title: String, ~priority: Priority; ~isDone(): boolean in italics, +schedule()](question-assets/tricky-task-box-2.svg)",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "![{abstract} Task with -nextId: int = 1 underlined, #title: String, ~priority: Priority, -subtasks: Task array; ~isDone(): boolean in italics, +schedule()](question-assets/tricky-task-box-3.svg)",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "![{abstract} Task with -nextId: int = 1 underlined, #title: String, ~priority: Priority; #isDone(): boolean in italics, +schedule()](question-assets/tricky-task-box-4.svg)",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "![Task (not abstract) with -nextId: int = 1 underlined, #title: String, ~priority: Priority; ~isDone(): boolean, +schedule()](question-assets/tricky-task-box-5.svg)",
+          "correct": false
+        }
+      ],
+      "explanation": "Static members such as `nextId` are underlined. `isDone()` has no access modifier, so it is package-private (~), not protected (#). The abstract class and its abstract method are marked with {abstract} or italics. Since `subtasks` is drawn as an association line, it must not also appear as an attribute.",
+      "optional": false,
+      "tricky": true
+    },
+    {
+      "id": "W4.3-11",
+      "type": "MRQ",
+      "week": 4,
+      "topic": "[W4.3] Class Diagrams: Beyond Basics",
+      "topicId": "W4.3c",
+      "sources": [
+        "W4.3c"
+      ],
+      "subtopic": "Tricky: Dependencies from code",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Given the code below, which plain dashed dependency arrows (open arrowhead, no triangle) should appear in the class diagram? Select all that apply.\n```\n// Additional information:\n// - Every Task (including subtasks) belongs to exactly one Project, and cannot exist without it.\n// - A Task is a subtask of at most one other Task.\n// - Every Project has exactly one lead Member; a Member leads at most one Project. lead and ledProject represent the same relationship.\n// - Storage is another class in the system. LocalDate and String are library classes; show them as attribute types only.\n\nenum Priority { LOW, HIGH }\n\ninterface Schedulable {\n    void schedule();\n}\n\nabstract class Task implements Schedulable {\n    private static int nextId = 1;\n    protected String title;\n    Priority priority;\n    private Task[] subtasks = new Task[3];\n\n    abstract boolean isDone();\n\n    public void schedule() {\n        // ...\n    }\n}\n\nclass Deadline extends Task {\n    private LocalDate by;\n\n    @Override\n    boolean isDone() {\n        // ...\n    }\n}\n\nclass Project {\n    private List<Task> tasks = new ArrayList<>();\n    private Member lead;\n\n    void add(Task t) {\n        tasks.add(t);\n    }\n\n    static Project load(Storage s) {\n        String raw = s.read();\n        // ...\n    }\n}\n\nclass Member {\n    private Project ledProject;\n}\n```",
+      "options": [
+        {
+          "key": "A",
+          "text": "Project to Task, because `add(Task t)` takes a Task parameter",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "Deadline to Task",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "Project to Storage",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "text": "Task to Priority",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "Storage to Project",
+          "correct": false
+        }
+      ],
+      "explanation": "Storage appears only as a parameter of `load`, so Project depends on Storage, with the arrow pointing from the user to the used class. Project already has an association with Task, which supersedes a dependency. Deadline to Task is inheritance (solid line, hollow triangle), and Task's `priority` field is an association or attribute, not a dependency.",
+      "optional": false,
+      "tricky": true
+    },
+    {
+      "id": "W4.3-12",
+      "type": "MRQ",
+      "week": 4,
+      "topic": "[W4.3] Class Diagrams: Beyond Basics",
+      "topicId": "W4.3c",
+      "sources": [
+        "W4.3c",
+        "W4.3f"
+      ],
+      "subtopic": "Tricky: Enumerations in class diagrams",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Given the code below, which of these are acceptable in its class diagram? Select all that apply.\n```\n// Additional information:\n// - Every Task (including subtasks) belongs to exactly one Project, and cannot exist without it.\n// - A Task is a subtask of at most one other Task.\n// - Every Project has exactly one lead Member; a Member leads at most one Project. lead and ledProject represent the same relationship.\n// - Storage is another class in the system. LocalDate and String are library classes; show them as attribute types only.\n\nenum Priority { LOW, HIGH }\n\ninterface Schedulable {\n    void schedule();\n}\n\nabstract class Task implements Schedulable {\n    private static int nextId = 1;\n    protected String title;\n    Priority priority;\n    private Task[] subtasks = new Task[3];\n\n    abstract boolean isDone();\n\n    public void schedule() {\n        // ...\n    }\n}\n\nclass Deadline extends Task {\n    private LocalDate by;\n\n    @Override\n    boolean isDone() {\n        // ...\n    }\n}\n\nclass Project {\n    private List<Task> tasks = new ArrayList<>();\n    private Member lead;\n\n    void add(Task t) {\n        tasks.add(t);\n    }\n\n    static Project load(Storage s) {\n        String raw = s.read();\n        // ...\n    }\n}\n\nclass Member {\n    private Project ledProject;\n}\n```",
+      "options": [
+        {
+          "key": "A",
+          "text": "A box «enumeration» Priority listing LOW and HIGH",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "text": "Both an attribute `~priority: Priority` in Task and an association line from Task to Priority labelled priority",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "An attribute `~priority: Priority` in Task, with no line to Priority",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "text": "A Priority box without «enumeration», since stereotypes are optional information",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "An association line from Task to Priority labelled priority, with no priority attribute in Task",
+          "correct": true
+        }
+      ],
+      "explanation": "An association can be shown as a line or as an attribute, but not both at once. «enumeration» looks like a stereotype but works like a keyword: removing it turns the element into an ordinary class, unlike an optional stereotype such as «Singleton».",
+      "optional": false,
+      "tricky": true
+    },
+    {
+      "id": "W4.3-13",
+      "type": "MCQ",
+      "week": 4,
+      "topic": "[W4.3] Class Diagrams: Beyond Basics",
+      "topicId": "W4.3d",
+      "sources": [
+        "W4.3d",
+        "W4.3e"
+      ],
+      "subtopic": "Tricky: Association classes",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Which statement about association classes is incorrect?",
+      "options": [
+        {
+          "key": "A",
+          "text": "An association class is linked to its association line by a dashed line.",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "`Loan` can be an association class for the association 'User borrows Book'.",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "If Mileage meant the miles a particular driver drove a particular car, it could be an association class between Driver and Car.",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "It can be implemented as a normal class with variables for the two ends of the association.",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "In Java, an association class must be nested inside one of the two classes it links.",
+          "correct": true
+        }
+      ],
+      "explanation": "There is no special way to implement an association class; it is an ordinary class with variables for the two ends, linked to the association by a dashed line. The course rejects Mileage only because a car's total mileage belongs to the Car; miles driven by a particular driver in a particular car do describe the association.",
+      "optional": false,
+      "tricky": true
+    },
+    {
+      "id": "W4.3-14",
+      "type": "MCQ",
+      "week": 4,
+      "topic": "[W4.3] Class Diagrams: Beyond Basics",
+      "topicId": "W4.3f",
+      "sources": [
+        "W4.3f"
+      ],
+      "subtopic": "Tricky: Stereotypes versus keywords",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Which statement is incorrect?",
+      "options": [
+        {
+          "key": "A",
+          "text": "«Singleton» on a class gives optional information about the role it plays.",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "Removing «interface» from a box turns it into a regular class.",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "«interface» and «enumeration» use stereotype syntax but behave like keywords.",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "Removing «Singleton» from the Logic class turns it into a different kind of UML element.",
+          "correct": true
+        },
+        {
+          "key": "E",
+          "text": "Stereotypes do not change the fundamental structure of a model.",
+          "correct": false
+        }
+      ],
+      "explanation": "Stereotypes add optional meaning without changing the element, so removing «Singleton» leaves Logic an ordinary class. Only the built-in kinds «interface» and «enumeration» change the element's type when removed.",
+      "optional": false,
+      "tricky": true
     },
     {
       "id": "W4.4-01",
@@ -6377,7 +7310,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "JavaFX is a GUI technology that was once bundled with Java and has since become a third-party dependency, maintained by OpenJDK.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.4-02",
@@ -6417,7 +7351,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "JavaFX is no longer part of Java itself, so a project that builds its GUI with it has to declare it as a dependency.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.5-01",
@@ -6455,7 +7390,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Varargs is syntactic sugar that lets a method take a variable number of arguments, including none.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.5-02",
@@ -6496,7 +7432,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The `Prefix...` parameter is a variable-arguments parameter, so callers can pass any number of `Prefix` values.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.6-01",
@@ -6534,7 +7471,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Classes and variables should be nouns and methods verbs, so `CheckLimit` (a verb phrase) and `result()` (a noun) are the poor choices.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.6-02",
@@ -6572,7 +7510,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A plural name signals a collection and a singular one a single value, so `students` for a list of persons is clear.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.6-03",
@@ -6610,7 +7549,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A name should explain the entity accurately and in enough detail, with words in a sensible order. Numbers (or case) should not be used to tell names apart.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.6-04",
@@ -6648,7 +7588,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Names tied to private jokes or passing popular culture do not explain themselves to other readers or at other times.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.6-05",
@@ -6686,7 +7627,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Related things should be named similarly, while unrelated things should not. `colorBlue` looks like the colour values but is a count, and `hexForRed` is a colour value named differently; `hexForBlack`, `hexForWhite`, `hexForRed` and `blueColorCount` would be clearer.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.6-06",
@@ -6724,7 +7666,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Names should not be lengthy, yet too-short names are worse. Abbreviations, if needed, should be used consistently and explained somewhere obvious.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.6-07",
@@ -6764,7 +7707,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Classes are named with nouns or noun phrases and methods with verbs (or question-like forms such as `hasPerson` for booleans).",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.7-01",
@@ -6802,7 +7746,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Static analysis examines code without running it and can find things such as unused variables, unhandled exceptions and style errors. Analysis that needs execution is dynamic analysis.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.7-02",
@@ -6840,7 +7785,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Static analysis can reveal unused variables, style errors and, with higher-end analyzers, potential bugs. Performance characteristics require dynamic analysis, where the code is executed.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.7-03",
@@ -6878,7 +7824,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Linters are static analyzers focused specifically on making code cleaner; analyzers in general can also locate potential bugs, memory leaks and inefficient structures.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.7-04",
@@ -6919,7 +7866,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Static analysis examines code without executing it, as Checkstyle does. Information that requires running the code, such as which lines the tests executed, is dynamic.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.8-01",
@@ -6957,7 +7905,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Code review is a systematic examination of code to find improvements; it can take the form of pull request reviews, pair programming or formal inspections.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.8-02",
@@ -6995,7 +7944,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Pair programming has two programmers at one workstation, with an implicit review by the navigator of everything the driver writes.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.8-03",
@@ -7038,7 +7988,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A formal inspection has an author (creator of the artifact), a moderator (plans and runs the meeting), a secretary (records findings) and inspectors/reviewers. 'Driver' is a pair programming role.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W4.8-04",
@@ -7076,7 +8027,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Reviews can examine things testing cannot, such as non-code artifacts and incomplete code, and need no test scaffolding. They cannot measure run-time behavior such as performance, and they are a manual process and therefore error-prone.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.1-01",
@@ -7114,7 +8066,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A brownfield project replaces or updates an existing product; a greenfield project develops a new system from scratch. Whether individual features are new, or requirements need gathering, does not decide the type — requirements are gathered in both.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.1-02",
@@ -7152,7 +8105,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A stakeholder is any individual or organization involved in, or potentially affected by, the project: users, developers and sponsors, and less obvious parties such as regulators. An unrelated company is neither involved nor affected, and a programming language is not an individual or organization.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.1-03",
@@ -7195,7 +8149,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Functional requirements specify what the system should do; non-functional requirements specify the constraints under which it is developed and operated. Response time, capacity limits and constraints on how the project is run are NFRs, while things a user type can do are functional.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.1-04",
@@ -7233,7 +8188,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Stakeholders tend to think of functional requirements first, so NFRs are easier to miss, and sometimes they are critical — a product that is too slow or insecure is unlikely to succeed even with the right functionality.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.1-05",
@@ -7271,7 +8227,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Essential requirements must be fulfilled or users will not accept the product; Typical ones are found in most similar systems but are not vital; Novel ones are differentiators.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.1-06",
@@ -7309,7 +8266,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "An unambiguous, testable requirement specifies an observable result that determines whether it has been met. The other three rely on judgments ('modern', 'helpful', 'usable') that people can disagree about.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.1-07",
@@ -7347,7 +8305,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The three reasons given are that stakeholders refine their wants once they see something concrete, the environment changes (e.g. new regulation, competitors), and the team discovers real costs. Requirements are recorded during the project, not after it.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.1-08",
@@ -7385,7 +8344,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Every change is also a decision about what will not be built: a late requirement competes with those already agreed, so priorities are revisited rather than settled once. An out-of-date specification becomes misleading, so it must still be maintained.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.1-09",
@@ -7425,7 +8385,96 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "It does not state something the system should do; it states a performance/capacity constraint under which the system operates, so it is an NFR. AB3 lists it in its Non-Functional Requirements section.",
-      "optional": false
+      "optional": false,
+      "tricky": false
+    },
+    {
+      "id": "W5.1-10",
+      "type": "MRQ",
+      "week": 5,
+      "topic": "[W5.1] Requirements: Intro",
+      "topicId": "W5.1b",
+      "sources": [
+        "W5.1b"
+      ],
+      "subtopic": "Tricky: What counts as an NFR",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Which of these are non-functional requirements for a Minesweeper project? Select all that apply.",
+      "options": [
+        {
+          "key": "A",
+          "text": "The size of the minefield cannot be smaller than five.",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "text": "The player can flag a cell as a suspected mine.",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "System testers are available only during the last month of the project.",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "text": "The player can undo the last move.",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "The project should deliver a feature set every month.",
+          "correct": true
+        }
+      ],
+      "explanation": "The course gives a business rule (minimum minefield size), a constraint (when testers are available) and a process requirement (monthly delivery) as non-functional requirements. NFRs are not only about performance or usability. Flagging a cell and undoing a move are things the system does, so they are functional.",
+      "optional": false,
+      "tricky": true
+    },
+    {
+      "id": "W5.1-11",
+      "type": "MCQ",
+      "week": 5,
+      "topic": "[W5.1] Requirements: Intro",
+      "topicId": "W5.1d",
+      "sources": [
+        "W5.1d"
+      ],
+      "subtopic": "Tricky: Implementation-free requirements",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Which requirement is the best written, considering that requirements should be implementation-free?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Contacts are stored in a HashMap keyed by name.",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "Search uses binary search over a sorted list of contacts.",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "Finding a contact by name among 1000 contacts takes at most one second.",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "text": "Contacts are cached in memory at startup to speed up search.",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "The search box is a text field at the top of the main window.",
+          "correct": false
+        }
+      ],
+      "explanation": "Requirements should be implementation-free as well as testable. Finding a contact among 1,000 within a second states an observable result; a HashMap, binary search, caching or a text field at the top of the window prescribes a design or UI decision instead.",
+      "optional": false,
+      "tricky": true
     },
     {
       "id": "W5.2-01",
@@ -7463,7 +8512,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "In brainstorming there are no \"bad\" ideas: the aim is to generate a large number of diverse ideas, not to validate or eliminate them. Group size and seniority are not defining features.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.2-02",
@@ -7503,7 +8553,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Surveys solicit responses and opinions from a large number of stakeholders. Focus groups and interviews involve small numbers of people, and observation watches users in their natural work environment rather than asking for opinions.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.2-03",
@@ -7541,7 +8592,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Focus groups are a kind of informal interview within an interactive group setting, where a group such as potential users is asked about their understanding of an issue, process or product.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.2-04",
@@ -7584,7 +8636,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The advice includes opening with something concrete, asking about problems and workarounds, and playing answers back. What you hear should be treated as claims to be checked rather than requirements to be recorded, and you should find out what the person is responsible for before meeting them.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.2-05",
@@ -7622,7 +8675,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The course advises asking what goes wrong today and what people do instead, because workarounds such as a private spreadsheet reveal needs the current system does not meet.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.2-06",
@@ -7665,7 +8719,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A prototype is a mock-up, scaled-down version or partial system built to get feedback, validate a technical concept, preview or compare alternatives, or field-test early. It is not described as the final product.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.2-07",
@@ -7703,7 +8758,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Prototyping can uncover requirements, in particular those related to how users interact with the system — which is why UI prototypes (wireframes) are used to get quick feedback.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.2-08",
@@ -7741,7 +8797,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Validation checks that what was written down matches what the stakeholder meant, for example by stating the requirement back in their words or showing a sketch. It is not a later testing activity, and it is not tied to a particular notation or requirement type.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.2-09",
@@ -7779,7 +8836,52 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "If stakeholders do not agree that a stated observable result would make the requirement 'met', the requirement is not ready. It is recorded as an open question, or becomes the next thing to prototype.",
-      "optional": false
+      "optional": false,
+      "tricky": false
+    },
+    {
+      "id": "W5.2-10",
+      "type": "MCQ",
+      "week": 5,
+      "topic": "[W5.2] Requirements: Gathering",
+      "topicId": "W5.2h",
+      "sources": [
+        "W5.2h"
+      ],
+      "subtopic": "Tricky: Validating requirements",
+      "basis": "body",
+      "ab3": [],
+      "stem": "After an interview, a team reads each noted requirement back to the stakeholder in the stakeholder's own words, and shows a rough mock-up of one feature. This is mainly:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Verification",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "Acceptance testing",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "Validating requirements",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "text": "Brainstorming",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "A product survey",
+          "correct": false
+        }
+      ],
+      "explanation": "Validating requirements checks that what was noted down is what the stakeholder meant, for example by stating it back in their words or showing a mock-up. Verification asks whether requirements are implemented correctly, and acceptance testing needs a working system.",
+      "optional": false,
+      "tricky": true
     },
     {
       "id": "W5.3-01",
@@ -7817,7 +8919,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Prose is especially useful for abstract ideas such as product vision, although lengthy prose should be avoided because it is hard to follow. The other needs are better served by feature lists, use cases and a glossary.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.3-02",
@@ -7855,7 +8958,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "User stories are told from the perspective of the person who desires the capability, usually a user or customer. This one follows the format but describes an implementation choice from the developer's viewpoint.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.3-03",
@@ -7899,7 +9003,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "User stories are short descriptions of a feature from the user's perspective, written on cards/sticky notes or in tools; the benefit may be omitted when obvious, and big stories (epics or themes) are broken into normal-sized ones. Despite the name they are not anecdotes about other systems, and they are distinct from use cases.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.3-04",
@@ -7937,7 +9042,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Conditions of satisfaction specify what must be true for the implementation to be accepted as 'done'; they are more widely known as acceptance criteria.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.3-05",
@@ -7975,7 +9081,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "User stories differ mainly in the level of detail; details are worked out later in discussion with the customer. They can also capture NFRs, because even NFRs must benefit some stakeholder.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.3-06",
@@ -8018,7 +9125,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The recipe is: clear your mind of preconceived product ideas, define the persona, define the problem scope (including what is excluded), list scenarios as a user journey, then list stories supporting the scenarios. Stories are not evaluated during brainstorming, and implementation details are not discussed.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.3-07",
@@ -8056,7 +9164,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Together, the scenarios form a user journey: a chronological narrative of a persona's interaction with the product. It helps to find user stories but does not replace them; the user profile is the persona.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.3-08",
@@ -8094,7 +9203,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A glossary ensures all stakeholders share a common understanding of noteworthy terms, abbreviations and acronyms. Requirements that do not fit elsewhere go in a supplementary requirements section, not the glossary.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.3-09",
@@ -8132,7 +9242,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A supplementary requirements section captures requirements that do not fit elsewhere, and is typically where most NFRs are listed.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.3-10",
@@ -8172,7 +9283,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The {benefit} part of a user story can be omitted if it is obvious, as it is for adding a person to an address book. The course still recommends confirming that a concrete benefit exists.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.4-01",
@@ -8210,7 +9322,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Programs are read and modified by others, and even your own code becomes unfamiliar over time. Readability is about human understanding, not run-time speed or compilation.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.4-02",
@@ -8249,7 +9362,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Long methods hold more than a reader can process at once, so shortening should be considered beyond 30 lines of code. Deep nesting makes logic hard to track, and arrowhead-style code in particular is to be avoided.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.4-03",
@@ -8287,7 +9401,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Complicated expressions, especially with negations and nested parentheses, should be evaluated in steps using named intermediate values (e.g. `isValidCode && isUrgent`). A comment explaining HOW would be redundant once the code is self-explanatory.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.4-04",
@@ -8325,7 +9440,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A literal that does not explain its own meaning is a magic literal; this applies to strings as well as numbers. Defining a named constant such as `PI` or using `MAX_SIZE` is the recommended fix, not a violation.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.4-05",
@@ -8363,7 +9479,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Explicit conversions, explicit grouping and enumerations make intent obvious. Dropping parentheses that show grouping, or encoding states as bare integers, hides meaning; an enum such as `SystemState` is preferred.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.4-06",
@@ -8406,7 +9523,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The course lists unused parameters, similar things that look different, different things that look similar, multiple statements per line and data flow anomalies. Header comments and splitting long methods into smaller ones are encouraged.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.4-07",
@@ -8444,7 +9562,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "KISS (\"keep it simple, stupid\") says not to write 'clever' code or dismiss a simple solution for a complicated one because of supposed benefits such as reusability, unless strongly justified.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.4-08",
@@ -8482,7 +9601,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The three stated drawbacks are not knowing the real bottlenecks, added complexity that affects correctness and readability, and making the compiler's job harder. Testability is not among them.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.4-09",
@@ -8520,7 +9640,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Incorrect code has no value however fast it is, so correctness comes first. The course notes there are cases where optimizing takes priority (e.g. resource-constrained environments); the guideline is a caution to optimize only when needed.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.4-10",
@@ -8558,7 +9679,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "SLAP says to avoid multiple levels of abstraction within a code fragment. The chosen fragment has three steps at the same high level; the others mix high-level calls with low-level calculations.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.4-11",
@@ -8596,7 +9718,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Control abstraction hides the details of the actual control flow so you can focus on the task at a higher level. Data abstraction hides lower-level data items so you can think in terms of bigger entities.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.4-12",
@@ -8634,7 +9757,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Guard clauses deal with unusual conditions immediately (e.g. by returning or throwing), so the reader need not keep them in mind and the path taken when everything goes well stays clear and un-indented.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.4-13",
@@ -8672,7 +9796,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Always include a default branch, and use it for the intended default action rather than just to execute the last option. If there is no default action, the default branch should detect errors.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.4-14",
@@ -8710,7 +9835,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The parameter `length` is reused to hold the area. The course says to use one variable for one purpose and not to reuse formal parameters as local variables; a separate `area` variable should be declared.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.4-15",
@@ -8755,7 +9881,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Dead code should be deleted (it can be recovered from revision control), variables should be defined in the least possible scope, and globals minimized. Empty catch blocks silently ignore errors and should be avoided.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.4-16",
@@ -8793,7 +9920,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "DRY requires every piece of knowledge to have a single, unambiguous, authoritative representation. The same timeout value defined in multiple places duplicates knowledge; calling one method from many places is reuse, not duplication.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.4-17",
@@ -8831,7 +9959,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Comments should explain WHAT the code is supposed to do and WHY it is implemented that way, not HOW it works. The chosen comment gives a rationale; the others repeat the obvious, explain mechanics, or are private notes rather than writing for the reader.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.4-18",
@@ -8869,7 +9998,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A WHAT comment is the specification of what the code is supposed to do; here it reveals that the implementation (which trims only leading and trailing spaces) does not match the intent.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.4-19",
@@ -8909,7 +10039,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The default branch throws `ParseException(MESSAGE_UNKNOWN_COMMAND)` instead of doubling as the handler for some valid command, which is the course's advice when there is no intended default action.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.4-20",
@@ -8949,7 +10080,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The unusual case (invalid index) is handled as soon as it is detected, so the main path — get the person, delete, return the result — stays un-nested.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.4-21",
@@ -8990,7 +10122,96 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Each command word is a named constant defined once in its command class, so the literal's meaning is explicit and it has a single authoritative definition.",
-      "optional": false
+      "optional": false,
+      "tricky": false
+    },
+    {
+      "id": "W5.4-22",
+      "type": "MCQ",
+      "week": 5,
+      "topic": "[W5.4] Code Quality: Readability, Unsafe Practices, Code Comments",
+      "topicId": "W5.4n",
+      "sources": [
+        "W5.4n"
+      ],
+      "subtopic": "Tricky: What the final else means",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Shapes can currently only be `CIRCLE` or `SQUARE`. Which change best follows the course's guidance for this code?\n```\nif (shape == CIRCLE) {\n    drawCircle();\n} else {\n    drawSquare();\n}\n```",
+      "options": [
+        {
+          "key": "A",
+          "text": "Leave it as is, since there are only two shapes.",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "Test `shape == SQUARE` explicitly; make the final `else` report an error.",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "text": "Replace it with a switch that has no default branch.",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "Add a comment saying the else branch means SQUARE.",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "Swap the branches so that the more common shape comes first.",
+          "correct": false
+        }
+      ],
+      "explanation": "The final else should mean 'everything else', not the last remaining option, and else should not be used when its condition can be stated explicitly. Stating the square case explicitly and treating anything else as an error catches shapes added later.",
+      "optional": false,
+      "tricky": true
+    },
+    {
+      "id": "W5.4-23",
+      "type": "MCQ",
+      "week": 5,
+      "topic": "[W5.4] Code Quality: Readability, Unsafe Practices, Code Comments",
+      "topicId": "W5.4l",
+      "sources": [
+        "W5.4l"
+      ],
+      "subtopic": "Tricky: Making the happy path prominent",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Which guideline does this method violate most clearly?\n```\nvoid register(User u) {\n    if (u != null) {\n        if (u.isVerified()) {\n            save(u);\n            sendWelcome(u);\n        } else {\n            showError(\"unverified\");\n        }\n    } else {\n        showError(\"null user\");\n    }\n}\n```",
+      "options": [
+        {
+          "key": "A",
+          "text": "SLAP",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "Avoid magic numbers",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "Law of Demeter",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "Make the happy path prominent",
+          "correct": true
+        },
+        {
+          "key": "E",
+          "text": "Avoid premature optimization",
+          "correct": false
+        }
+      ],
+      "explanation": "The happy path (saving and welcoming the user) is nested under the unusual cases. Guard clauses would handle the null and unverified cases first and return, leaving the main path un-indented.",
+      "optional": false,
+      "tricky": true
     },
     {
       "id": "W5.5-01",
@@ -9028,7 +10249,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Refactoring is restructuring code in small steps without modifying its external behavior. Rewriting is not done in small steps, and bug fixes and new features change external behavior.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.5-02",
@@ -9066,7 +10288,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Refactoring has secondary benefits such as revealing bugs and sometimes better performance, and refactorings may add or remove methods and classes. Even IDE-aided refactoring can cause regressions, so each small refactoring should be followed by regression testing.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.5-03",
@@ -9104,7 +10327,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Consolidate Duplicate Conditional Fragments applies when the same fragment is in all branches of a conditional: it is moved outside. Extract Method turns a groupable fragment into a method; Consolidate Conditional Expression merges conditions that lead to the same result; guard clauses flatten nested conditionals.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.5-04",
@@ -9142,7 +10366,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Code smells are quick-to-spot surface indications that usually correspond to a deeper problem in the code, and are one way to identify refactoring opportunities — but they do not always indicate a problem.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.5-05",
@@ -9180,7 +10405,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Costs and benefits depend on context, which is why some refactorings are opposites of each other (e.g. Extract Method and Inline Method). Refactoring should stop when it no longer pays off.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.5-06",
@@ -9218,7 +10444,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Technical debt is the accumulated deficiency in internal quality that makes code harder to modify; the extra effort to add features is the 'interest'. Periodic refactoring pays the debt down.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.5-07",
@@ -9258,7 +10485,52 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Extract Method takes a fragment that can be grouped together and turns it into a method whose name explains its purpose — here, whether all required prefixes are present.",
-      "optional": false
+      "optional": false,
+      "tricky": false
+    },
+    {
+      "id": "W5.5-08",
+      "type": "MCQ",
+      "week": 5,
+      "topic": "[W5.5] Refactoring",
+      "topicId": "W5.5a",
+      "sources": [
+        "W5.5a"
+      ],
+      "subtopic": "Tricky: What is a refactoring",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Which of these changes is a refactoring?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rewriting the messy Parser class from scratch",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "Making `sort()` work correctly for empty lists",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "Rewording an error message so that it is clearer to users",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "Replacing nested conditionals with guard clauses, without changing behavior",
+          "correct": true
+        },
+        {
+          "key": "E",
+          "text": "Adding a parameter so callers can choose ascending or descending order",
+          "correct": false
+        }
+      ],
+      "explanation": "Refactoring restructures code in small steps without changing external behavior, such as replacing nested conditionals with guard clauses. Rewriting a class from scratch is not done in small steps, fixing the empty-list case is a bug fix, rewording an error message changes what users see, and a new sort-order parameter adds a feature.",
+      "optional": false,
+      "tricky": true
     },
     {
       "id": "W5.6-01",
@@ -9296,7 +10568,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "An assertion states an assumption about program state; if the runtime finds it violated, that indicates a possible bug. Problems caused by users or the environment are handled with exceptions.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.6-02",
@@ -9334,7 +10607,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "An assertion failure means the code has reached a state that violates an assumption — a possible bug — so stopping early is the safer response.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.6-03",
@@ -9372,7 +10646,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Java's `assert` is off by default and is switched on with `-ea`; it can be turned on or off without touching the code. The risk is believing assertions are being verified when they are not.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.6-04",
@@ -9410,7 +10685,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The course recommends JUnit assertions in test code and Java `assert` in functional code. JUnit assertions are more powerful and are not disabled by default.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.6-05",
@@ -9448,7 +10724,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Assertions can be disabled, in which case the expression is never evaluated and `writeFile()` is not called. Assertions should not be used to do work.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.6-06",
@@ -9486,7 +10763,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Assertion failures indicate that the programmer made a mistake; exceptions are for unusual but foreseeable conditions created by the user or environment. Invalid input reaching an assertion means the code failed to handle it properly.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.6-07",
@@ -9529,7 +10807,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The course lists internal invariants, control-flow invariants, preconditions, postconditions and class invariants. User input is an external condition to be handled with exceptions.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.6-08",
@@ -9569,7 +10848,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Exceptions handle unusual conditions created by the user or environment; assertions verify assumptions that hold unless the programmer has made an error. `createEditedPerson` is only reached after `execute` has validated the index.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W5.6-09",
@@ -9609,7 +10889,53 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Java disables assertions by default; they are verified only when the JVM is started with `-enableassertions`/`-ea`. This is why assertions must not be relied on to do work.",
-      "optional": false
+      "optional": false,
+      "tricky": false
+    },
+    {
+      "id": "W5.6-10",
+      "type": "MCQ",
+      "week": 5,
+      "topic": "[W5.6] Assertions",
+      "topicId": "W5.6c",
+      "sources": [
+        "W5.6c",
+        "W5.6b"
+      ],
+      "subtopic": "Tricky: Assertions versus exceptions",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Which statement is incorrect?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Java disables assertions by default.",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "Use JUnit assertions in test code and Java `assert` in functional code.",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "Assertions can be disabled without modifying the code.",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "Assertions should replace exceptions for invalid user input, since both signal errors.",
+          "correct": true
+        },
+        {
+          "key": "E",
+          "text": "An assertion failure suggests that the programmer made a mistake.",
+          "correct": false
+        }
+      ],
+      "explanation": "Exceptions signal unusual conditions caused by the user or environment, such as invalid input; assertions check the programmer's assumptions and can be disabled, so they must not handle user input. The two are complementary. Java disables assertions by default, and JUnit assertions belong in test code.",
+      "optional": false,
+      "tricky": true
     },
     {
       "id": "W6.1-01",
@@ -9647,7 +10973,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Sequence diagrams capture interactions for a specific scenario, for example to verify that the designed internal interactions can produce the expected outcome. Structure is the business of class and object diagrams.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.1-02",
@@ -9680,7 +11007,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Both component-level and object-level interactions can be shown. Multiplicities belong to class diagrams.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.1-03",
@@ -9718,7 +11046,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "An arrow from a lifeline back to itself is a self-invocation. Loops are shown with a frame, and object creation by an arrow to a new object.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.1-04",
@@ -9759,7 +11088,240 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Sequence diagrams model interactions in a specific scenario; AB3 uses one to trace a single command through the Logic objects. The class structure is shown separately in the Logic class diagram.",
-      "optional": false
+      "optional": false,
+      "tricky": false
+    },
+    {
+      "id": "W6.1-05",
+      "type": "MCQ",
+      "week": 6,
+      "topic": "[W6.1] Modeling: Sequence Diagrams",
+      "topicId": "W6.1a",
+      "sources": [
+        "W6.1a",
+        "W6.1b"
+      ],
+      "subtopic": "Tricky: Where lifelines start",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Consider a sequence diagram for the call `m.process(orders)` in the code below. Which partial diagram is the best match for where the lifelines start?\n```\n// An external caller invokes m.process(orders) on an existing Manager m.\n// m's field v refers to a Validator object v that already exists.\nclass Manager {\n    private Validator v;\n\n    void process(List<Order> orders) {\n        Report r = new Report();\n        for (Order o : orders) {\n            if (v.check(o)) {\n                r.add(o);\n            } else {\n                log(o);\n            }\n        }\n        Printer.print(r.summary());   // print(String) is static\n    }\n\n    private void log(Order o) {\n        // ...\n    }\n}\n\nclass Report {\n    void add(Order o) { /* ... */ }\n    String summary() { /* ... */ }\n}\n```",
+      "options": [
+        {
+          "key": "A",
+          "text": "![m:Manager, v:Validator and «class» Printer start at the top; r:Report starts lower](question-assets/tricky-lifelines-1.svg)",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "text": "![m:Manager, v:Validator, r:Report and «class» Printer all start at the top](question-assets/tricky-lifelines-2.svg)",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "![m:Manager, v:Validator and :Printer start at the top; r:Report starts lower](question-assets/tricky-lifelines-3.svg)",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "![m:Manager and «class» Printer start at the top; v:Validator and r:Report start lower](question-assets/tricky-lifelines-4.svg)",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "![m:Manager, v:Validator and «class» Printer start at the top; r:Report starts lower; object names underlined](question-assets/tricky-lifelines-5.svg)",
+          "correct": false
+        }
+      ],
+      "explanation": "`m`, `v` and the «class» Printer exist before the call, so their lifelines start at the top, even though `v` is first called later. `r` is created during `process`, so its box is lower, where the constructor arrow reaches it. A static call goes to a «class» Printer lifeline, not a Printer object, and object names are not underlined in sequence diagrams.",
+      "optional": false,
+      "tricky": true
+    },
+    {
+      "id": "W6.1-06",
+      "type": "MCQ",
+      "week": 6,
+      "topic": "[W6.1] Modeling: Sequence Diagrams",
+      "topicId": "W6.1b",
+      "sources": [
+        "W6.1b"
+      ],
+      "subtopic": "Tricky: Calls inside conditions",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Consider a sequence diagram for the call `m.process(orders)` in the code below. Where should the `check(o)` call arrow be drawn?\n```\n// An external caller invokes m.process(orders) on an existing Manager m.\n// m's field v refers to a Validator object v that already exists.\nclass Manager {\n    private Validator v;\n\n    void process(List<Order> orders) {\n        Report r = new Report();\n        for (Order o : orders) {\n            if (v.check(o)) {\n                r.add(o);\n            } else {\n                log(o);\n            }\n        }\n        Printer.print(r.summary());   // print(String) is static\n    }\n\n    private void log(Order o) {\n        // ...\n    }\n}\n\nclass Report {\n    void add(Order o) { /* ... */ }\n    String summary() { /* ... */ }\n}\n```",
+      "options": [
+        {
+          "key": "A",
+          "text": "Inside the [true] partition of the alt frame",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "Before the loop frame, as it decides whether the loop continues",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "In both partitions of the alt frame",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "Nowhere, because its result is only used as a condition",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "Inside the loop frame, before (outside) the alt frame",
+          "correct": true
+        }
+      ],
+      "explanation": "`check(o)` runs once per iteration, before the branch is chosen, so it sits inside the loop and above the alt frame. A call in an if-condition is still a call and must be shown; inside one partition it would only happen when that branch is taken.",
+      "optional": false,
+      "tricky": true
+    },
+    {
+      "id": "W6.1-07",
+      "type": "MRQ",
+      "week": 6,
+      "topic": "[W6.1] Modeling: Sequence Diagrams",
+      "topicId": "W6.1b",
+      "sources": [
+        "W6.1b"
+      ],
+      "subtopic": "Tricky: Sequence diagram from code",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Consider a sequence diagram for the call `m.process(orders)` in the code below. Which statements about the expected diagram are correct? Select all that apply.\n```\n// An external caller invokes m.process(orders) on an existing Manager m.\n// m's field v refers to a Validator object v that already exists.\nclass Manager {\n    private Validator v;\n\n    void process(List<Order> orders) {\n        Report r = new Report();\n        for (Order o : orders) {\n            if (v.check(o)) {\n                r.add(o);\n            } else {\n                log(o);\n            }\n        }\n        Printer.print(r.summary());   // print(String) is static\n    }\n\n    private void log(Order o) {\n        // ...\n    }\n}\n\nclass Report {\n    void add(Order o) { /* ... */ }\n    String summary() { /* ... */ }\n}\n```",
+      "options": [
+        {
+          "key": "A",
+          "text": "Each Order object needs its own lifeline, since `o` is passed to `check()` and `add()`.",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "`log(o)` is a self-call on m, with a nested activation bar, in the [else] partition.",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "text": "`print(...)` arrives at a lifeline headed `:Printer`.",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "`summary()` is called on r before `print(...)` is called.",
+          "correct": true
+        },
+        {
+          "key": "E",
+          "text": "The alt frame could be replaced by an opt frame without losing information.",
+          "correct": false
+        },
+        {
+          "key": "F",
+          "text": "The alt frame is drawn inside the loop frame.",
+          "correct": true
+        }
+      ],
+      "explanation": "No method is called on an Order, so Orders need no lifeline. `r.summary()` is an argument, so it runs before `print`. The static `print` goes to a «class» Printer lifeline. An opt frame has no else partition, so it cannot show the `log(o)` path, which is a self-call nested in `process`. The alt sits inside the loop because the if is inside the for.",
+      "optional": false,
+      "tricky": true
+    },
+    {
+      "id": "W6.1-08",
+      "type": "MCQ",
+      "week": 6,
+      "topic": "[W6.1] Modeling: Sequence Diagrams",
+      "topicId": "W6.1c",
+      "sources": [
+        "W6.1c"
+      ],
+      "subtopic": "Tricky: Parallel frames",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Consider a sequence diagram for the call `m.process(orders)` in the code below. Which statement about the expected diagram is incorrect?\n```\n// An external caller invokes m.process(orders) on an existing Manager m.\n// m's field v refers to a Validator object v that already exists.\nclass Manager {\n    private Validator v;\n\n    void process(List<Order> orders) {\n        Report r = new Report();\n        for (Order o : orders) {\n            if (v.check(o)) {\n                r.add(o);\n            } else {\n                log(o);\n            }\n        }\n        Printer.print(r.summary());   // print(String) is static\n    }\n\n    private void log(Order o) {\n        // ...\n    }\n}\n\nclass Report {\n    void add(Order o) { /* ... */ }\n    String summary() { /* ... */ }\n}\n```",
+      "options": [
+        {
+          "key": "A",
+          "text": "The `new Report()` arrow points to the `r:Report` box.",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "The return arrow of `check(o)` may be omitted if this causes no ambiguity.",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "A par frame should surround the loop, because each Order is processed independently.",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "text": "`log(o)`'s activation bar is nested within the activation bar of `process(orders)`.",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "The constructor call appears above the loop frame.",
+          "correct": false
+        }
+      ],
+      "explanation": "A par frame means the paths run in parallel, which in Java usually means several threads. This loop handles the Orders one after another; independent is not the same as parallel. The other statements describe the expected diagram correctly.",
+      "optional": false,
+      "tricky": true
+    },
+    {
+      "id": "W6.1-09",
+      "type": "MRQ",
+      "week": 6,
+      "topic": "[W6.1] Modeling: Sequence Diagrams",
+      "topicId": "W6.1a",
+      "sources": [
+        "W6.1a",
+        "W6.1b"
+      ],
+      "subtopic": "Tricky: Sequence diagram notation errors",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Which of these are notation errors in a sequence diagram, as per the textbook? Select all that apply.",
+      "options": [
+        {
+          "key": "A",
+          "text": "A static method call drawn to a lifeline headed «class» Parser",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "A lifeline headed `p:Parser` with the name underlined",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "text": "A constructor arrow that ends on the dashed lifeline below the new object's box",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "text": "A return arrow omitted where this causes no ambiguity",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "A frame (e.g., alt) whose label box is a plain rectangle, without the cut-off corner",
+          "correct": true
+        },
+        {
+          "key": "F",
+          "text": "A self-call whose nested activation bar is drawn slightly to the right on the same lifeline",
+          "correct": false
+        }
+      ],
+      "explanation": "Object names are not underlined in sequence diagrams, a constructor arrow ends at the new object's box, and a frame's label box has a cut-off corner. A «class» lifeline for static calls, omitting unambiguous returns, and an offset nested bar for a self-call are all correct notation.",
+      "optional": false,
+      "tricky": true
     },
     {
       "id": "W6.2-01",
@@ -9797,7 +11359,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Architecture identifies the major parts, their responsibilities, how they interact and how they are deployed. It is more than a diagram and deliberately leaves out most of what is inside each part.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.2-02",
@@ -9835,7 +11398,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Architecture and detailed design differ in how far a decision reaches: an architectural decision constrains the other parts and is expensive to reverse. What goes on inside a component is normally detailed design.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.2-03",
@@ -9878,7 +11442,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "An unplanned system still has parts and dependencies. Architecture is a technical decision of the development team, is revised deliberately as requirements change, and is concerned with the externally visible side of the parts rather than their private details.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.2-04",
@@ -9916,7 +11481,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The listed attributes are modifiability, performance (how quickly it responds), reliability, security (protecting data and resisting misuse) and deployability (how easily a new version reaches users).",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.2-05",
@@ -9954,7 +11520,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "For example, splitting a system across machines helps scaling but is slower and adds network failures. The aim is an architecture that fits the qualities and likely changes that matter for the system.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.2-06",
@@ -9992,7 +11559,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A useful architecture limits how far many changes spread, but it does not restrain every change. A field that is entered, validated, held and saved touches every responsibility.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.2-07",
@@ -10030,7 +11598,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A component is a major part with one coherent responsibility, not a special programming construct. A dependency arrow describes reliance — it may be a call, a message or a network request — and dependencies have a direction.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.2-08",
@@ -10068,7 +11637,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A logical view shows the major parts and their dependencies; a deployment view shows where the parts actually run. Keeping them separate prevents confusing the two statements.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.2-09",
@@ -10106,7 +11676,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A system context diagram shows the system with its users and neighbouring systems; a container diagram shows its applications and data stores; a component diagram zooms into one container; a code diagram zooms into one component.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.2-10",
@@ -10144,7 +11715,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Neither is a notation: 4+1 organizes different kinds of architectural information and C4 gives zoom levels for static structure, and both can use UML or informal boxes and arrows. Both are meant for large systems.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.2-11",
@@ -10182,7 +11754,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The four questions, in order, are: what view is this, what are the major parts, what is each part responsible for, and what do the relationships mean.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.2-12",
@@ -10223,7 +11796,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Each component is a major part with one coherent responsibility: UI is the user interface, Logic is the command executor, Model holds the app's data in memory, and Storage reads and writes data on the hard disk.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.2-13",
@@ -10265,7 +11839,53 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "An interface states how the rest of the system may use a component. The Developer Guide notes that using the interface rather than the concrete class prevents outside components from being coupled to the implementation.",
-      "optional": false
+      "optional": false,
+      "tricky": false
+    },
+    {
+      "id": "W6.2-14",
+      "type": "MCQ",
+      "week": 6,
+      "topic": "[W6.2] Architecture Diagrams",
+      "topicId": "W6.2c",
+      "sources": [
+        "W6.2c",
+        "W6.2a"
+      ],
+      "subtopic": "Tricky: Reading architecture diagrams",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Which statement about architecture diagrams is incorrect?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Architecture and detailed design differ in how far a decision reaches, not merely its size.",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "Deciding that Storage uses one class per file format is a detailed design decision.",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "A dependency arrow in an architecture diagram always represents a method call.",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "text": "A component can be a package, a library, or a separate program.",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "A component named Storage is better than one named JsonFileHandler.",
+          "correct": false
+        }
+      ],
+      "explanation": "A dependency arrow shows reliance; whether it is a method call, a message or a network request is usually explained in the legend. Architecture and detailed design differ in how far a decision reaches, components can be packages, libraries or separate programs, and names should describe responsibility (Storage) rather than implementation.",
+      "optional": false,
+      "tricky": true
     },
     {
       "id": "W6.3-01",
@@ -10303,7 +11923,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Logging records information — typically to a log file — so that it can be consulted later, for example when troubleshooting.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.3-02",
@@ -10341,7 +11962,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Logs can be used to find out how the system behaved before and during an incident, so that action can be taken to prevent a recurrence.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.3-03",
@@ -10379,7 +12001,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Each message has a level, and messages below the configured level are not logged. This is how logging systems let you change the logging intensity without editing the code.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.3-04",
@@ -10420,7 +12043,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Most programming environments come with logging systems that allow logging to be enabled, disabled or changed in intensity easily; AB3 centralises this in `LogsCenter`, built on `java.util.logging`.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.4-01",
@@ -10458,7 +12082,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Debugging starts from a known problem. The hard part is usually the diagnosis rather than the correction.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.4-02",
@@ -10496,7 +12121,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The mistake is the human act (the wrong belief), the defect is the resulting error in the software (the loop), the infection is the resulting error in the program state at run time, and the failure is the externally visible wrong behavior.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.4-03",
@@ -10534,7 +12160,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The crash site is not always the crime scene, state is too large to inspect fully, and wrong assumptions persist — which is why debugging must be driven by evidence from the running program. Defects can also lie in configuration, data, dependencies or requirements, and a debugger pauses a program without changing its code.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.4-04",
@@ -10572,7 +12199,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Stare-and-hope, shotgun debugging, fixing the symptom and keeping no record all generate activity without information. A productive debugging step is one that rules something out.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.4-05",
@@ -10610,7 +12238,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "TRAFFIC is a map rather than a mandatory sequence. The most common mistake is jumping straight to C (Correct).",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.4-06",
@@ -10648,7 +12277,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Without a statement of the correct behavior, in testable form, there is nothing to compare against — and sometimes the fault turns out to be in the test rather than the code.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.4-07",
@@ -10691,7 +12321,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Halving can fail when the failure needs two elements that the halving separates. An unreproducible failure can still be investigated through stack traces, logs and dumps, aiming to make it more observable or more frequent.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.4-08",
@@ -10729,7 +12360,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Candidate origins are not equally likely, and the checking order decides how long the search takes. The bias is a starting point, not a rule.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.4-09",
@@ -10767,7 +12399,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Bisecting the commit history finds when the code stopped working. Binary search over the execution instead pauses a single run partway to find when the state first becomes infected.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.4-10",
@@ -10805,7 +12438,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Isolating means running one check, discarding what it rules out and repeating. Changing several things at once makes the result uninformative.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.4-11",
@@ -10848,7 +12482,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The cheapest bug to debug is the one that announces itself. Fail-fast checks, small scopes, immutability, incremental development, static checks and boundary logging all help. Silently swallowing exceptions hides the infection, while public fields and variables reused for several purposes widen the scope in which state can be corrupted.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.4-12",
@@ -10886,7 +12521,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Logging is the disciplined, permanent form of printing: leveled, filterable and still there when the failure happens on a user's machine. A debugger suits problems that are reproducible and local.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.4-13",
@@ -10924,7 +12560,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A debugger attaches to the program and asks the runtime to pause it; the code is untouched and the paused program keeps all its state, so further questions cost seconds. Breakpoints take effect only when the program runs under the debugger.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.4-14",
@@ -10962,7 +12599,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A conditional breakpoint pauses only when its condition holds. A line breakpoint would pause on every pass, an exception breakpoint pauses when an exception is thrown, and a field watchpoint pauses when a field's value changes.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.4-15",
@@ -11000,7 +12638,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Step into moves into the method called on the current line. Step over runs the line, including the calls it makes, as one step; step out finishes the current method; resume runs to the next breakpoint.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.4-16",
@@ -11038,7 +12677,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A field watchpoint pauses when a field's value changes. Emptying the list mutates the object but leaves the field pointing at the same object.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.4-17",
@@ -11076,7 +12716,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The topmost frame overall is usually library code. The topmost frame in your code is where the failure surfaced in your program; the cause is often in a caller further down that passed the bad value.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.4-18",
@@ -11114,7 +12755,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "AI assistants are useful for explaining error messages and proposing hypotheses, but unreliable at diagnosing defects in code they cannot run — they can be confident, fluent and incorrect.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.4-19",
@@ -11157,7 +12799,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Keep the reproduction as a regression test that fails before the fix and passes after. The fix should be committed on its own, apart from unrelated cleanup, so that the history stays bisectable. Deliberately added assertions and logging can stay.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.4-20",
@@ -11195,7 +12838,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Special-casing a failing input or clamping a bad value hides the symptom. One should not settle on a fix until the whole failure can be explained.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W6.4-21",
@@ -11233,7 +12877,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A Heisenbug changes or vanishes when you try to observe it, because observation perturbs timing or memory layout. Concurrency bugs are a related category that depends on timing and scheduling.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W6.4-22",
@@ -11271,7 +12916,98 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Delta debugging automates simplification and copes with cases where plain halving fails. Recording the execution is tracing, and searching versions is bisecting.",
-      "optional": true
+      "optional": true,
+      "tricky": false
+    },
+    {
+      "id": "W6.4-23",
+      "type": "MCQ",
+      "week": 6,
+      "topic": "[W6.4] Debugging",
+      "topicId": "W6.4a",
+      "sources": [
+        "W6.4a"
+      ],
+      "subtopic": "Tricky: Mistake, defect, infection, failure",
+      "basis": "body",
+      "ab3": [],
+      "stem": "A developer misremembers that list indices start at 1, so a loop starts at index 1. At run time, the variable `total` ends up too small, and the user sees a wrong total on screen. Which is the infection?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The developer misremembering how indices work",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "The loop starting at the wrong index",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "The wrong total shown on the screen",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "`total` holding a too-small value at run time",
+          "correct": true
+        },
+        {
+          "key": "E",
+          "text": "The bug report the user files",
+          "correct": false
+        }
+      ],
+      "explanation": "An infection is the wrong program state at run time, here `total` holding a too-small value. The chain is mistake (misremembering indices), defect (the loop's wrong start), infection (the wrong state) and failure (the wrong total the user sees).",
+      "optional": false,
+      "tricky": true
+    },
+    {
+      "id": "W6.4-24",
+      "type": "MRQ",
+      "week": 6,
+      "topic": "[W6.4] Debugging",
+      "topicId": "W6.4a",
+      "sources": [
+        "W6.4a",
+        "W6.4d",
+        "W6.4c"
+      ],
+      "subtopic": "Tricky: Defects and fixes",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Which statements are correct? Select all that apply.",
+      "options": [
+        {
+          "key": "A",
+          "text": "A defect can sit in code that runs daily for months without being noticed.",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "text": "A defect is always located in the source code.",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "Special-casing the failing input is a good fix, as long as the failure disappears.",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "A fix you intend to keep should come with a causal account that explains every observed behavior.",
+          "correct": true
+        },
+        {
+          "key": "E",
+          "text": "Java `assert` statements run during tests even if assertions are not enabled.",
+          "correct": false
+        }
+      ],
+      "explanation": "An infection becomes a failure only if it propagates to something observable, so defects can hide for months. Defects can also be in configuration, data, dependencies, deployment or requirements. A fix you keep needs a causal account of every observed behavior; special-casing the failing input only removes the symptom. Java `assert` does nothing unless enabled; only JUnit assertions always run.",
+      "optional": false,
+      "tricky": true
     },
     {
       "id": "W7.1-01",
@@ -11309,7 +13045,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A use case describes a set of action sequences, including variants, that yields an observable result of value to an actor. The role–function–benefit statement is a user story.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.1-02",
@@ -11347,7 +13084,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Use cases capture functional requirements. They are not good for requirements that do not involve a user interacting with the system, and performance requirements do not belong in a use case.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.1-03",
@@ -11390,7 +13128,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "An actor is a role, not a person: one person may be a Student, a Guest and a Tutor, and many kinds of people may play Student. An actor can take part in many use cases, and actors can be other systems.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.1-04",
@@ -11428,7 +13167,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Use cases can be specified at various levels of detail. The advice is to start high-level, work towards lower levels, and not mix levels.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.1-05",
@@ -11466,7 +13206,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A use case describes only externally visible behavior, and a step gives the actor's intention, not the mechanics. UI details and internal workings are left out.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.1-06",
@@ -11504,7 +13245,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The MSS (also called the Basic Course of Action or Main Flow of Events) should be self-contained and give a complete usage scenario. Extensions are add-ons describing exceptional or alternative flows.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.1-07",
@@ -11542,7 +13284,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "By the convention used, `3a`, `3b` are extensions that can occur just after step 3, with sub-steps `3a1`, `3a2`; `*a` can occur at any time, such as the user cancelling.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.1-08",
@@ -11580,7 +13323,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "\"User is logged in\" is a typical precondition. Guarantees state the observable result that decides whether the interaction did its job, as acceptance criteria do for user stories.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.1-09",
@@ -11618,7 +13362,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Extensions describe alternative or exceptional flows the system can respond to. Catastrophic failures are not listed.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.1-10",
@@ -11656,7 +13401,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Some use 'System' as an actor for system-initiated behavior, but the course recommends the other camp: a use case such as 'view daily report' qualifies, while 'generate daily report' does not.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.1-11",
@@ -11694,7 +13440,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Use cases use plain English that users can give feedback on, and identifying extensions encourages considering all situations. They decouple user intention from mechanism rather than fixing UI details. Their main disadvantage is that they are not good for requirements without a user interacting with the system, so they should not be the sole means of specifying requirements.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.1-12",
@@ -11732,7 +13479,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A use case diagram is a brief visual summary — a 'table of contents' — while the text carries the detail. It is not correct to say one format is better than another; it depends on context.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.1-13",
@@ -11772,7 +13520,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Extensions are add-ons to the MSS for exceptional or alternative flows; the number shows the step they follow, and they end with either \"Use case ends\" or a resume point.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.1-14",
@@ -11812,7 +13561,96 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Omitting UI details leaves flexibility to the UI designer and keeps the use case about externally visible interaction.",
-      "optional": false
+      "optional": false,
+      "tricky": false
+    },
+    {
+      "id": "W7.1-15",
+      "type": "MCQ",
+      "week": 7,
+      "topic": "[W7.1] Requirements: Use Cases",
+      "topicId": "W7.1c",
+      "sources": [
+        "W7.1c"
+      ],
+      "subtopic": "Tricky: Error handling in the MSS",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Which step in this use case should not be in the MSS?\n```\nSystem: ShopEZ\nUse case: UC07 - Redeem voucher\nActor: Customer\nMSS:\n  1. Customer requests to redeem a voucher.\n  2. ShopEZ requests for the voucher code.\n  3. Customer enters the voucher code.\n  4. If the code has expired, ShopEZ shows an error message.\n  5. ShopEZ applies the voucher and shows the new total.\n  Use case ends.\n```",
+      "options": [
+        {
+          "key": "A",
+          "text": "Step 1",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "Step 2",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "Step 3",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "Step 4",
+          "correct": true
+        },
+        {
+          "key": "E",
+          "text": "Step 5",
+          "correct": false
+        }
+      ],
+      "explanation": "The MSS assumes nothing goes wrong. The expired-code case is an exceptional flow, so it belongs in an extension after step 3. No step here has UI or internal details; the trap is error handling inside the MSS.",
+      "optional": false,
+      "tricky": true
+    },
+    {
+      "id": "W7.1-16",
+      "type": "MCQ",
+      "week": 7,
+      "topic": "[W7.1] Requirements: Use Cases",
+      "topicId": "W7.1c",
+      "sources": [
+        "W7.1c"
+      ],
+      "subtopic": "Tricky: Use case extensions",
+      "basis": "body",
+      "ab3": [],
+      "stem": "These extensions belong to a ShopEZ use case whose MSS is: 1. Customer requests to redeem a voucher. 2. ShopEZ requests for the voucher code. 3. Customer enters the voucher code. 4. ShopEZ shows the order summary. 5. ShopEZ applies the voucher and shows the new total. Which statement about the extensions below is incorrect?\n```\nExtensions:\n  3a. ShopEZ detects an invalid code.\n      3a1. ShopEZ requests for a valid code.\n      3a2. Customer enters a new code.\n      Steps 3a1-3a2 are repeated until the code is valid.\n      Use case resumes from step 4.\n  *a. At any time, Customer chooses to cancel.\n      *a1. ShopEZ cancels the redemption.\n      Use case ends.\n  5a. ShopEZ crashes while applying the voucher.\n      5a1. ShopEZ restarts.\n      Use case resumes from step 5.\n```",
+      "options": [
+        {
+          "key": "A",
+          "text": "3a can happen just after step 3.",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "*a can happen at any step.",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "5a is useful because it covers a situation the MSS ignores.",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "text": "The 3a numbering style is a widely used convention, not a universal rule.",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "A loop can be described by a note on which steps repeat and what ends the repetition.",
+          "correct": false
+        }
+      ],
+      "explanation": "Crashes and power failures are not useful extensions, because the system cannot function beyond such catastrophic failures. An extension like 3a happens just after its step, *a can happen at any step, the numbering is a convention, and loops are described by a note on which steps repeat.",
+      "optional": false,
+      "tricky": true
     },
     {
       "id": "W7.2-01",
@@ -11850,7 +13688,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Requirements are documented in different formats suited to different purposes. A glossary settles what shared terms mean. A feature list supports scope and delivery discussions; cross-cutting requirements go in supplementary requirements.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.2-02",
@@ -11888,7 +13727,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Product-led teams usually write a PRD or product brief. The SRS is its more formal, heavier and more structured counterpart, used where requirements must be agreed precisely, audited or contracted.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.2-03",
@@ -11926,7 +13766,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A requirements document explains the problem and required outcomes; a specification defines the system's behavior precisely enough to implement and verify it.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.2-04",
@@ -11964,7 +13805,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The detailed specification is the single source of truth for what to build; the approach is especially relevant when most of the work is done by AI agents.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.2-05",
@@ -12004,7 +13846,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Prose, user stories, use cases, supplementary requirements and a glossary each serve a purpose; AB3 keeps them together in one place.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.3-01",
@@ -12042,7 +13885,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Product (external) design is about the external behavior that meets users' requirements; implementation (internal) design is about how the product will be implemented to give that behavior.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.3-02",
@@ -12080,7 +13924,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Multi-level design can be done top-down, bottom-up or as a mix. Bottom-up is not usually scalable for bigger systems but may be preferable when there are many components to reuse.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.3-03",
@@ -12118,7 +13963,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Agile design does just enough initial modeling to get going and lets the overall design emerge over time, although the architecture is expected to stay relatively stable.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.3-04",
@@ -12159,7 +14005,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "External design is the product's behavior as users see it; internal design is how the product is implemented to deliver that behavior.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.4-01",
@@ -12197,7 +14044,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Abstraction deals with complexity by establishing a level of interest and suppressing the details below it. It can be applied repeatedly and is not limited to data or control abstraction.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.4-02",
@@ -12235,7 +14083,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Coupling measures dependence; low coupling means a component depends less on others. How related and focused a component's responsibilities are is cohesion.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.4-03",
@@ -12273,7 +14122,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "High coupling makes maintenance, integration, testing and reuse harder. Integration gets harder, not easier: more components must be integrated at once, or more drivers and stubs are needed.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.4-04",
@@ -12316,7 +14166,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "X is coupled to Y if some changes to Y may require changes in X. A child class is coupled to its parent, not the other way round, and authorship has nothing to do with coupling.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.4-05",
@@ -12354,7 +14205,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Control coupling is when one module controls the flow of another by passing it information on what to do, such as a flag. Passing plain data as parameters is data coupling.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W7.4-06",
@@ -12392,7 +14244,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Common/global coupling is two modules sharing the same global data. Content coupling is one module modifying or relying on the internal workings of another.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W7.4-07",
@@ -12430,7 +14283,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "External coupling is when two modules share an externally imposed convention such as a data format, communication protocol or device interface.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W7.4-08",
@@ -12468,7 +14322,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Cohesion measures how strongly related and focused the responsibilities of a component are. Low cohesion lowers understandability, maintainability and reusability.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.4-09",
@@ -12506,7 +14361,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A highly cohesive component keeps related functionalities together and keeps unrelated things out; showing dialogs is unrelated to the payroll responsibility.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.4-10",
@@ -12544,7 +14400,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The three forms named are grouping by concept, by time of invocation and by the data structure manipulated.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.4-11",
@@ -12586,7 +14443,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Logic still depends on the Model and Storage APIs, but the Developer Guide notes that interacting through the interface rather than the concrete class prevents coupling to that component's implementation.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.4-12",
@@ -12627,7 +14485,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The flags are information about what to do next, which steers the UI's control flow — the course's example of control coupling is passing a flag.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W7.4-13",
@@ -12668,7 +14527,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Subclass coupling arises when a class inherits from another; the child is coupled to the parent, not the other way round.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W7.4-14",
@@ -12710,7 +14570,97 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Cohesion is about how strongly related and focused a component's responsibilities are; keeping unrelated tasks in separate classes raises it.",
-      "optional": false
+      "optional": false,
+      "tricky": false
+    },
+    {
+      "id": "W7.4-15",
+      "type": "MRQ",
+      "week": 7,
+      "topic": "[W7.4] Design: Fundamentals",
+      "topicId": "W7.4c",
+      "sources": [
+        "W7.4c"
+      ],
+      "subtopic": "Tricky: What creates coupling",
+      "basis": "panel",
+      "ab3": [],
+      "stem": "Which of these mean that component X is coupled to component Y? Select all that apply.",
+      "options": [
+        {
+          "key": "A",
+          "text": "X and Y are written by the same developer.",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "Y inherits from X.",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "X and Y must follow the same data file format.",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "text": "X receives a Y object as the return value of a call.",
+          "correct": true
+        },
+        {
+          "key": "E",
+          "text": "X and Y both depend on the same global variable.",
+          "correct": true
+        }
+      ],
+      "explanation": "X is coupled to Y if some changes to Y may need changes in X: sharing a data format, receiving a Y object, or depending on the same global variable all qualify. Being written by the same developer does not. A child class is coupled to its parent, not the other way round, so if Y inherits from X, Y is coupled to X rather than X to Y.",
+      "optional": false,
+      "tricky": true
+    },
+    {
+      "id": "W7.4-16",
+      "type": "MCQ",
+      "week": 7,
+      "topic": "[W7.4] Design: Fundamentals",
+      "topicId": "W7.4e",
+      "sources": [
+        "W7.4e",
+        "W7.4f"
+      ],
+      "subtopic": "Tricky: What cohesion measures",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Which statement about cohesion is incorrect?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Keeping all system-initialization code together is a form of cohesion.",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "A class that writes to the database and also shows an error dialog when the database is unreachable is not cohesive.",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "A class with more methods is necessarily less cohesive than one with fewer methods.",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "text": "Low cohesion can force several modules to change for one small behavior change.",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "Low cohesion lowers reusability, as modules do not represent logical units.",
+          "correct": false
+        }
+      ],
+      "explanation": "Cohesion measures how strongly related and focused a component's responsibilities are, not how many methods it has. The course lists keeping code that runs close together in time, such as initialization, as a form of cohesion. A class that handles the database and also shows dialogs to the user mixes unrelated responsibilities.",
+      "optional": false,
+      "tricky": true
     },
     {
       "id": "W7.6-01",
@@ -12748,7 +14698,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Waiting until all components are complete and integrating near the end surfaces incompatibilities late. Integrating early and frequently, in small steps, avoids this.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.6-02",
@@ -12786,7 +14737,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Early and frequent integration means integrating early and evolving each part in parallel in small steps, re-integrating frequently.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.6-03",
@@ -12824,7 +14776,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Big-bang integrates all (or too many) components at once. Incremental integration brings in a few at a time, surfacing problems in a manageable way.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.6-04",
@@ -12862,7 +14815,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "In top-down integration higher-level components come first, so stubs stand in for lower-level ones. In bottom-up, the UI may not exist yet, so drivers are needed to test the lower-level components.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W7.6-05",
@@ -12900,7 +14854,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Based on the order of integration, incremental integration can be top-down, bottom-up or sandwich, which does both.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W7.6-06",
@@ -12940,7 +14895,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Building and testing after each change means integration problems surface in small steps and soon after they are introduced, rather than near the end of the project.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.7-01",
@@ -12978,7 +14934,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A milestone marks significant progress — for example each intermediate product release — and dependencies and priorities are considered in deciding what goes into each.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.7-02",
@@ -13016,7 +14973,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A buffer is time set aside to absorb unforeseen delays. Explicit buffers make incorrect effort estimates easier to detect, which is feedback for improving future estimates.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.7-03",
@@ -13054,7 +15012,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Kanban boards give a simple visual way to track task status as cards move across columns; a crowded column signals a buildup. Issue trackers are commonly used to track task assignment and progress.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.7-04",
@@ -13092,7 +15051,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "All tasks should be well-defined: it should be clear when the task is considered done. \"Some more\" gives no such criterion.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.7-05",
@@ -13130,7 +15090,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A WBS breaks complex tasks into subtasks with estimates and prerequisites; effort is traditionally measured in person hours, days or months. Bars against time describe a Gantt chart.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.7-06",
@@ -13169,7 +15130,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A PERT chart uses nodes for task effort estimates and arrows for precedence, showing which tasks can run concurrently and the shortest completion time. A Gantt chart is a 2-D bar chart of time versus tasks.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.7-07",
@@ -13207,7 +15169,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The critical path is the path in which any delay directly affects the project duration. A small delay in a non-critical task leaves the duration unchanged, whereas a delay on the critical path extends it.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W7.7-08",
@@ -13245,7 +15208,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The egoless team tends to find good solutions to hard problems because everyone contributes, but risks falling apart for lack of an authority figure to resolve conflicts.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W7.7-09",
@@ -13283,7 +15247,52 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The chief programmer makes decisions such as the architecture, and success relies heavily on that person's technical and managerial skills. A strict hierarchy instead has a rigidly defined organization in which each member reports to a single boss.",
-      "optional": false
+      "optional": false,
+      "tricky": false
+    },
+    {
+      "id": "W7.7-10",
+      "type": "MCQ",
+      "week": 7,
+      "topic": "[W7.7] Project Mgt: Scheduling and Tracking",
+      "topicId": "W7.7g",
+      "sources": [
+        "W7.7g"
+      ],
+      "subtopic": "Tricky: Egoless teams",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Which statement about team structures is incorrect?",
+      "options": [
+        {
+          "key": "A",
+          "text": "An egoless team is also called a democratic team.",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "An egoless team usually finds a good solution to a relatively hard problem.",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "In an egoless team, the most senior member decides when consensus cannot be reached.",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "text": "An egoless team is at higher risk of falling apart, as it has no authority figure.",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "In a chief programmer team, major decisions such as the architecture are made by the chief programmer.",
+          "correct": false
+        }
+      ],
+      "explanation": "In an egoless (democratic) team every member is equal, and decisions need consensus; the lack of an authority figure is why it risks falling apart. In a chief programmer team, the chief programmer makes major decisions.",
+      "optional": false,
+      "tricky": true
     },
     {
       "id": "W8.1-01",
@@ -13321,7 +15330,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A label names the association, a role names what an end plays in it, and a multiplicity says how many objects take part at that end. All are optional decorations on an association.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.1-02",
@@ -13359,7 +15369,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Object diagrams show actual objects and links; methods and multiplicities are left out, and names are underlined with a colon before the class name.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.1-03",
@@ -13397,7 +15408,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Association labels and roles can be omitted unless they add value. With two associations between the same classes (say major and minor), a link without a label is ambiguous.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.1-04",
@@ -13435,7 +15447,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Multiple object diagrams can correspond to one class diagram, and here both class diagrams allow one Unit to be linked to one Item.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.1-05",
@@ -13476,7 +15489,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Associations are the main connections among classes in a class diagram, and a reference held as a field is typically modelled as an association — here with multiplicity 1, since an AddressBook has exactly one such list.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.2-01",
@@ -13514,7 +15528,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "An association can be shown as an attribute instead of a line, in the form `name: type [multiplicity] = default value` — but as either an attribute or a line, not both. A line is preferred as it is easier to spot.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.2-02",
@@ -13553,7 +15568,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Notes augment diagrams with additional information; a constraint is given inside a note within curly braces, in natural language or a formal notation such as OCL.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.2-03",
@@ -13591,7 +15607,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A class diagram can show enumerations, abstract classes and interfaces, and relationships such as inheritance, composition, aggregation and dependency. Use cases belong to use case diagrams, and lifelines to sequence diagrams.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.2-04",
@@ -13629,7 +15646,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A single number means exactly that many. \"100 or fewer\" would be written `0..100`.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.2-05",
@@ -13667,7 +15685,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "An association class represents additional information about an association. It is implemented as a normal class holding references to the two ends.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.2-06",
@@ -13708,7 +15727,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Class diagrams can show interfaces, and a dashed line with a triangle pointing at the interface denotes that the class implements it. A solid line with a triangle would be class inheritance.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.3-01",
@@ -13746,7 +15766,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Reference frames help to break complicated sequence diagrams into parts, or simply to leave out details that are not of interest.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.3-02",
@@ -13784,7 +15805,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "UML uses `par` frames for parallel paths. A normal Java program cannot do several things at the same time, so parallel paths suggest multi-threading.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.3-03",
@@ -13822,7 +15844,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The chained expression is 'unrolled' into object creation followed by the method call. The `if` without an `else` makes it an optional path, and since the object is not kept in a variable it can be considered deleted soon after.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.3-04",
@@ -13863,7 +15886,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The parser object is created, used once and not stored, so the sequence diagram shows creation, one call, and deletion. The diagram models this one scenario of interactions.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.4-01",
@@ -13901,7 +15925,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Integration testing checks whether different parts integrate as expected; such bugs often come from a mismatch between what a part is assumed to do and what it actually does.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.4-02",
@@ -13939,7 +15964,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Integration tests are additional test cases aimed at interactions. In practice developers often use a hybrid of unit and integration tests to minimise the need for stubs.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.4-03",
@@ -13977,7 +16003,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The hybrid approach drops the step of unit testing `Car` with stubs and tests it with the real, already unit-tested dependencies, so no stubs are needed and the risk from the dependencies is small.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.4-04",
@@ -14015,7 +16042,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "System testing is whole-system testing against the system specification, typically by a QA team, with test cases based on the specified external behavior rather than the code's structure. It covers non-functional aspects such as performance, load, security, compatibility, usability and portability.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.4-05",
@@ -14053,7 +16081,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Load testing (also called stress or scalability testing) checks behavior under heavy load. Usability testing looks at ease of use, portability at different platforms and compatibility at working with other systems.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.4-06",
@@ -14091,7 +16120,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "GUIs support many operations in arbitrary order, are harder to automate and can look or behave differently across environments. With logic moved out, most testing can bypass the GUI through the API.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.4-07",
@@ -14129,7 +16159,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "UAT gives the customer assurance that the system does what it is intended to do; it is often a prerequisite to project sign-off.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.4-08",
@@ -14172,7 +16203,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "System testing is done by the project's testers on a test bed with positive and negative cases; acceptance testing by a team representing the customer, at or near the deployment site. Passing system tests does not necessarily mean passing acceptance testing.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.4-09",
@@ -14210,7 +16242,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Flaws in the system design, or subtle differences between the test bed and the deployment environment, can let a system pass system tests but not meet user requirements.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.4-10",
@@ -14248,7 +16281,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Beta testing is done by a selected subset of target users in their natural work setting. Alpha testing is done by users under controlled conditions set by the development team; dogfooding is the creators themselves using the product.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.4-11",
@@ -14286,7 +16320,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Dogfooding is when creators use their own product to experience it as end users do. Long-term, authentic use can reveal what short, simulated testing misses — provided observations are deliberately collected.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.4-12",
@@ -14324,7 +16359,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "In scripted testing, test cases are written first from the expected behavior and then performed. Exploratory testing is simultaneous learning, test design and test execution; it is usually, but not by definition, manual.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.4-13",
@@ -14367,7 +16403,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Reactive testing, error guessing, attack-based testing and bug hunting are all names for exploratory testing. Regression testing is re-testing to detect unintended effects of changes.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.4-14",
@@ -14405,7 +16442,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Scripted testing is likely to find more bugs given enough time but costs more to set up. Exploratory testing can find problems quickly but should not be the sole means of testing a critical system.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.4-15",
@@ -14446,7 +16484,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Rather than testing a unit with stubs and then again with real dependencies, the hybrid approach tests it together with its real dependencies and includes its unit-level cases.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.4-16",
@@ -14487,7 +16526,52 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "With little logic in the GUI, the GUI can be bypassed and the rest tested through automated API-level tests, leaving fewer test cases that must go through the GUI.",
-      "optional": false
+      "optional": false,
+      "tricky": false
+    },
+    {
+      "id": "W8.4-17",
+      "type": "MCQ",
+      "week": 8,
+      "topic": "[W8.4] Testing: Types",
+      "topicId": "W8.4b",
+      "sources": [
+        "W8.4b"
+      ],
+      "subtopic": "Tricky: Hybrid integration testing",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Class `Car` uses `Engine` and `Wheel`. Which statement is incorrect?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Integration tests are not just the unit tests re-run with real dependencies.",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "Integration tests target bugs in the 'glue code' between parts.",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "In pure integration testing, Engine and Wheel are unit tested before Car.",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "In the hybrid unit+integration approach, stubs for Engine and Wheel are still needed.",
+          "correct": true
+        },
+        {
+          "key": "E",
+          "text": "In the hybrid approach, Car is never tested in isolation from its dependencies.",
+          "correct": false
+        }
+      ],
+      "explanation": "The hybrid approach tests Car together with the real Engine and Wheel, so no stubs are needed; the downside is that Car is never tested in isolation, which is acceptable because its dependencies are already unit tested. Integration tests are extra cases aimed at the glue code, not unit tests rerun.",
+      "optional": false,
+      "tricky": true
     },
     {
       "id": "W8.5-01",
@@ -14525,7 +16609,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Dependency injection replaces a dependency with another object; it is often used to inject stubs so the SUT can be tested in isolation. It is not a technique for increasing dependencies.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.5-02",
@@ -14563,7 +16648,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Polymorphism can be used to implement dependency injection: the stub is a subtype of the dependency, so it can be passed where the real object is expected and its overridden methods are the ones called.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W8.5-03",
@@ -14601,7 +16687,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Testability indicates how easy it is to test an SUT and depends on design and implementation. A method that reads the clock itself can be tested for the afternoon case only in the afternoon or by tampering with the clock.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.5-04",
@@ -14639,7 +16726,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Decision coverage needs the whole expression to be true once and false once. Condition coverage needs each sub-expression to be true and false at least once; because of short-circuiting, `x < 44` is evaluated only when `x > 2` is true, so three cases are needed.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.5-05",
@@ -14677,7 +16765,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Test coverage measures the extent to which testing exercises the code. Entry/exit coverage is based on the possible calls to, and exits from, the operations in the SUT.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.5-06",
@@ -14715,7 +16804,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "100% path coverage means all possible paths have been executed, which is close to exhaustive testing and very hard to reach, especially with loops. Even so, it cannot cover paths the programmer forgot to write.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.5-07",
@@ -14753,7 +16843,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "There are three paths: the early return for zero, the negative-cap return and the final return — triggered, for example, by 0, -5 and 8.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.5-08",
@@ -14791,7 +16882,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Coverage is usually measured with coverage analysis tools, and gaps in coverage point to where more test cases are needed.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.5-09",
@@ -14835,7 +16927,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "TDD advocates writing each test before the SUT code it covers, in small steps — not writing all tests up front. Tools like JUnit work with or without TDD.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.5-10",
@@ -14877,7 +16970,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Because the command depends on the `Model` interface and receives it from outside, a test can inject a stub that implements the same interface, isolating `AddCommand` from the real model.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W8.5-11",
@@ -14917,7 +17011,96 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Test coverage is a metric of the extent to which testing exercises the code, usually measured with a coverage analysis tool such as JaCoCo.",
-      "optional": false
+      "optional": false,
+      "tricky": false
+    },
+    {
+      "id": "W8.5-12",
+      "type": "MCQ",
+      "week": 8,
+      "topic": "[W8.5] Testing: Intermediate Concepts",
+      "topicId": "W8.5d",
+      "sources": [
+        "W8.5d"
+      ],
+      "subtopic": "Tricky: Condition coverage with short-circuiting",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Which set of inputs `(age, hasConsent)` achieves 100% condition coverage with the fewest test cases?\n```\nvoid enrol(int age, boolean hasConsent) {\n    if (age >= 18 || hasConsent) {\n        admit();\n    } else {\n        reject();\n    }\n}\n```",
+      "options": [
+        {
+          "key": "A",
+          "text": "(20, true), (10, false)",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "(20, false), (10, true)",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "(20, false), (10, true), (10, false)",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "text": "(10, true), (10, false)",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "(20, true), (10, true), (17, true)",
+          "correct": false
+        }
+      ],
+      "explanation": "With short-circuiting, `hasConsent` is evaluated only when `age >= 18` is false, so it needs two cases with age under 18 (consent true and false) plus one case with age 18 or over. Two cases can give full branch coverage, and would give condition coverage without short-circuiting, but here `hasConsent` would not be evaluated as both true and false.",
+      "optional": false,
+      "tricky": true
+    },
+    {
+      "id": "W8.5-13",
+      "type": "MCQ",
+      "week": 8,
+      "topic": "[W8.5] Testing: Intermediate Concepts",
+      "topicId": "W8.5d",
+      "sources": [
+        "W8.5d"
+      ],
+      "subtopic": "Tricky: Path coverage without loops",
+      "basis": "body",
+      "ab3": [],
+      "stem": "What is the smallest number of test cases needed for 100% path coverage of this method?\n```\nint fee(int age, boolean isMember) {\n    int fee = 10;\n    if (age < 12) {\n        fee = 5;\n    }\n    if (isMember) {\n        fee = fee - 2;\n    }\n    return fee;\n}\n```",
+      "options": [
+        {
+          "key": "A",
+          "text": "1",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "2",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "3",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "4",
+          "correct": true
+        },
+        {
+          "key": "E",
+          "text": "Unbounded, so full path coverage is impractical",
+          "correct": false
+        }
+      ],
+      "explanation": "Two independent if statements give 2 × 2 = 4 paths, and there is no loop, so the count is bounded. Two test cases suffice for full branch coverage, but not for path coverage.",
+      "optional": false,
+      "tricky": true
     },
     {
       "id": "W9.1-01",
@@ -14955,7 +17138,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Domain modeling helps in understanding the problem domain. It can use a domain-specific notation, UML, or other general-purpose notations such as an organization chart.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.1-02",
@@ -14993,7 +17177,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Both use class diagram notation and both show structure, not behavior. CCDs, also called OO domain models, do not contain solution-specific classes such as `DatabaseConnection`.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.1-03",
@@ -15031,7 +17216,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "CCDs represent the class structure of the problem domain, with methods and navigability left out. To show behavior, other diagrams such as sequence diagrams are used.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.1-04",
@@ -15071,7 +17257,52 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "CCDs model only the problem domain and omit navigability and methods. Classes like `ModelManager` exist only in the software solution.",
-      "optional": false
+      "optional": false,
+      "tricky": false
+    },
+    {
+      "id": "W9.1-05",
+      "type": "MCQ",
+      "week": 9,
+      "topic": "[W9.1] Conceptual Class Diagrams (aka OODMs)",
+      "topicId": "W9.1a",
+      "sources": [
+        "W9.1a"
+      ],
+      "subtopic": "Tricky: Class diagram or CCD",
+      "basis": "panel",
+      "ab3": [],
+      "stem": "A diagram uses class diagram notation. It contains only problem-domain classes (Member, Book, Loan) and no methods, but its associations have arrowheads. What is it best described as?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A conceptual class diagram, because every class is a problem-domain class",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "A conceptual class diagram, as long as no attributes are shown",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "Either, because CCD and class diagram notation are identical",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "An object diagram",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "A class diagram",
+          "correct": true
+        }
+      ],
+      "explanation": "CCD notation is a subset of class diagram notation that omits methods and navigability. The arrowheads show navigability, so this is a class diagram, even though every class comes from the problem domain.",
+      "optional": false,
+      "tricky": true
     },
     {
       "id": "W9.2-01",
@@ -15109,7 +17340,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Software projects often involve workflows, such as processing an insurance claim or the execution flow of an algorithm, and understanding them matters for project success.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.2-02",
@@ -15147,7 +17379,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Parallel paths require every branch to finish before execution passes the point where they join. Alternate paths, such as paying by voucher or by cash, take only one branch.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.2-03",
@@ -15188,7 +17421,57 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "It models a workflow with an alternate path, which is what activity diagrams are for.",
-      "optional": false
+      "optional": false,
+      "tricky": false
+    },
+    {
+      "id": "W9.2-04",
+      "type": "MRQ",
+      "week": 9,
+      "topic": "[W9.2] Activity Diagrams",
+      "topicId": "W9.2a",
+      "sources": [
+        "W9.2a"
+      ],
+      "subtopic": "Tricky: Forks, branches and loops",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Which action sequences are allowed by this activity diagram? Select all that apply.\n![Activity diagram: start, a merge node, then action P, then a fork into two paths. Path one is a branch with guard x to Q and guard else to R, then a merge. Path two is S. The paths join, then action T, then a branch: guard again goes back to the merge before P, and guard else goes to the end.](question-assets/tricky-activity.svg)",
+      "options": [
+        {
+          "key": "A",
+          "text": "P Q S T",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "text": "P Q R S T",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "P S R T",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "text": "P S T Q",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "P R S T P S Q T",
+          "correct": true
+        },
+        {
+          "key": "F",
+          "text": "P Q T S",
+          "correct": false
+        }
+      ],
+      "explanation": "After the fork, the two paths may interleave in any order, but T must wait for both to finish at the join. The left path runs exactly one of Q or R. After T, the [again] guard loops back to P, and the second pass may choose differently. A sequence with both Q and R, or with T before both paths finish, is not allowed.",
+      "optional": false,
+      "tricky": true
     },
     {
       "id": "W9.3-01",
@@ -15226,7 +17509,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Modeling sample interactions shows whether the planned classes can deliver the behavior, what API each class needs, and whether more classes are needed.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.3-02",
@@ -15265,7 +17549,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Each modelled interaction reveals methods the participating classes must offer. The same technique works for architecture-level APIs.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.3-03",
@@ -15303,7 +17588,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "It is not necessary to draw elaborate diagrams capturing all details of the design.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W9.4-01",
@@ -15341,7 +17627,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Arrow directions should be used meaningfully; indiscriminate double-headed arrows hide which dependencies are one-way and which are genuinely bidirectional.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.4-02",
@@ -15379,7 +17666,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A name based on responsibility survives implementation changes; a name based on the current implementation becomes inaccurate.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.4-03",
@@ -15417,7 +17705,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "An architecture diagram should show only what is architecturally relevant, which is usually a handful of components.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.4-04",
@@ -15457,7 +17746,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "`Storage` remains an accurate name even if the JSON implementation is replaced.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.5-01",
@@ -15495,7 +17785,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Applying SoC reduces functional overlaps among code sections and limits the ripple effect of changes. It applies at class level and at higher levels, and should lead to higher cohesion and lower coupling.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.5-02",
@@ -15533,7 +17824,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The single responsibility principle says a class should have one, and only one, reason to change.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.5-03",
@@ -15571,7 +17863,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "LSP says derived classes must be substitutable for their base classes. Code written against `Staff` could pass 150 and break when given an `Academic`, even though Java allows the substitution at the language level.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.5-04",
@@ -15609,7 +17902,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "OCP: a module should be open for extension but closed for modification. In OOP this often requires separating a module's specification (interface) from its implementation.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.5-05",
@@ -15647,7 +17941,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "LoD aims to prevent objects from navigating the internal structure of other objects. Calling a method on a parameter, on one's own field or on an object one created is fine; reaching through `mf` to a `Cell` inside it is talking to a stranger.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.5-06",
@@ -15685,7 +17980,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "\"Don't add people to a late project\" paraphrases Brooks' law and \"You aren't gonna need it\" is YAGNI.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.5-07",
@@ -15723,7 +18019,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "ISP: no client should be forced to depend on methods it does not use.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W9.5-08",
@@ -15761,7 +18058,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Replacing dependencies with test doubles is dependency injection, a different idea. DIP changes the direction of dependencies rather than necessarily reducing their number.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W9.5-09",
@@ -15799,7 +18097,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "SOLID stands for Single responsibility, Open-closed, Liskov substitution, Interface segregation and Dependency inversion.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.5-10",
@@ -15837,7 +18136,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "YAGNI — You Aren't Gonna Need It: do not add code simply because you might need it in the future, since predictions about the future often fail and the work may be wasted.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W9.5-11",
@@ -15875,7 +18175,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "DRY requires every piece of knowledge to have a single, unambiguous, authoritative representation. A functionality implemented twice violates it even if the implementations differ.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W9.5-12",
@@ -15913,7 +18214,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Brooks' law: adding people to a late project will make it later. New members need time to learn the project and existing members spend time helping them.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W9.5-13",
@@ -15954,7 +18256,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "OCP says a module's behavior should be extendable without modifying it. `LogicManager` works with any `Command` subclass, whereas the parser's switch has to be edited for each new command.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.5-14",
@@ -15994,7 +18297,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Rather than the higher-level `LogicManager` depending directly on concrete lower-level classes, both sides depend on the `Model` and `Storage` abstractions.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W9.5-15",
@@ -16035,7 +18339,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Saving only needs to read the data, so it depends on a narrow read-only interface instead of the full `AddressBook` class.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W9.5-16",
@@ -16077,7 +18382,96 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Each class addresses one concern and has one reason to change, which also raises cohesion.",
-      "optional": false
+      "optional": false,
+      "tricky": false
+    },
+    {
+      "id": "W9.5-17",
+      "type": "MRQ",
+      "week": 9,
+      "topic": "[W9.5] Design Principles",
+      "topicId": "W9.5e",
+      "sources": [
+        "W9.5e"
+      ],
+      "subtopic": "Tricky: Law of Demeter in code",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Which lines violate the Law of Demeter? Select all that apply.\n```\nclass Checkout {\n    private Cart cart;\n    private Timer timer;\n\n    void pay(Wallet w) {\n        timer.start();                          // L1\n        w.getCard().charge(cart.total());       // L2\n        Receipt r = new Receipt();\n        r.print();                              // L3\n        Discount d = cart.getDiscount();\n        d.apply();                              // L4\n        w.debit(5);                             // L5\n    }\n}\n```",
+      "options": [
+        {
+          "key": "A",
+          "text": "L1",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "L2",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "text": "L3",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "L4",
+          "correct": true
+        },
+        {
+          "key": "E",
+          "text": "L5",
+          "correct": false
+        }
+      ],
+      "explanation": "`w.getCard().charge(...)` talks to an object obtained from a parameter. `d.apply()` is the same violation split across two lines: `d` came from `cart`, so it is a friend of a friend. Calls on `cart` (a direct association), `timer` (a field), `w` (a parameter) and `r` (created in the method) are allowed.",
+      "optional": false,
+      "tricky": true
+    },
+    {
+      "id": "W9.5-18",
+      "type": "MCQ",
+      "week": 9,
+      "topic": "[W9.5] Design Principles",
+      "topicId": "W9.5c",
+      "sources": [
+        "W9.5c"
+      ],
+      "subtopic": "Tricky: LSP versus substitutability",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Which statement is incorrect?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Java lets you substitute a subclass object where a superclass object is expected.",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "If the code compiles with a subclass object substituted, LSP is satisfied.",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "text": "LSP implies a subclass should not be more restrictive than the behavior its superclass specifies.",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "A subclass that accepts a wider range of inputs than the superclass specifies does not violate LSP.",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "Violating LSP can break code that depends on the superclass even though it compiles.",
+          "correct": false
+        }
+      ],
+      "explanation": "LSP goes beyond the substitutability Java checks at compile time: the substituted object must also behave as the superclass specifies, so a subclass must not be more restrictive. Code can compile and still break when an LSP-violating subclass is substituted.",
+      "optional": false,
+      "tricky": true
     },
     {
       "id": "W9.6-01",
@@ -16115,7 +18509,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The sequential model is also called the waterfall model. It is contrasted with the iterative model.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.6-02",
@@ -16153,7 +18548,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Neither model is definitively better; the iterative model typically adapts better to changing requirements, while the sequential model can work well for well-understood problems.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.6-03",
@@ -16191,7 +18587,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "An iterative project can fall back on the version from the previous iteration, though not all promised features are guaranteed. A sequential project that overruns has no deliverable product yet.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.6-04",
@@ -16229,7 +18626,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Each iteration produces a new version and feedback for later iterations; ideally it also answers a question that matters, such as whether an approach or estimate holds.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.6-05",
@@ -16267,7 +18665,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Defect reports, actual usage and requests for new capability become inputs to later work. Process models differ in how they partition and name these activities.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.7-01",
@@ -16305,7 +18704,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The manifesto values individuals and interactions, working software, customer collaboration and responding to change over processes and tools, comprehensive documentation, contract negotiation and following a plan. The latter still have value; the former are valued more.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.7-02",
@@ -16343,7 +18743,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Agile approaches depend on conditions such as a customer who can give continuous feedback and the ability to ship changes cheaply; without these they are not a good fit.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.7-03",
@@ -16381,7 +18782,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A Scrum team has three accountabilities: the Product Owner, the Scrum Master (accountable for the team using Scrum well) and the Developers (a cross-functional group doing analysis, design, implementation and testing).",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.7-04",
@@ -16419,7 +18821,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Sprints are time-boxed and keep the same length. The Sprint must end on time, and incomplete work returns to the Product Backlog; the next Sprint begins immediately after the previous one.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.7-05",
@@ -16457,7 +18860,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Work comes from the Product Backlog, which covers the product as a whole; the items chosen for the current Sprint form the Sprint Backlog.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.7-06",
@@ -16495,7 +18899,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Within a Sprint the Sprint Goal stays fixed, but the plan for reaching it does not.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.7-07",
@@ -16533,7 +18938,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The Review is about the product; the Retrospective is about the team's way of working.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.7-08",
@@ -16571,7 +18977,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Issues that need solving are identified and taken up separately.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.7-09",
@@ -16614,7 +19021,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The five are communication, simplicity, feedback, respect and courage.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.7-10",
@@ -16652,7 +19060,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Practices such as frequent releases, continuous integration, test-driven development, constant refactoring and pair programming were already considered good; XP pushes each to happen all the time.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.7-11",
@@ -16695,7 +19104,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "UP is a customizable framework, not a single fixed process, and it does not require UML. Phases and iterations are different things: a phase says where the project is in its overall arc, while an iteration is one pass of work through several workflows.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W9.7-12",
@@ -16733,7 +19143,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Inception is about understanding the problem and planning; elaboration refines requirements and determines the high-level design; construction is the major implementation effort; transition readies the system for production use.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W9.7-13",
@@ -16776,7 +19187,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Other listed questions are how stable the requirements are likely to be and how large and experienced the team is. No approach is best for every project.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.7-14",
@@ -16814,7 +19226,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Stable, prescribed requirements, very expensive post-release change and external demands for signed-off evidence all point towards a sequential approach.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.7-15",
@@ -16852,7 +19265,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A team's process can itself be assessed and deliberately improved. CMMI, from the Software Engineering Institute at Carnegie Mellon University, defines maturity levels from ad hoc to continuously improving.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W9.7-16",
@@ -16892,7 +19306,96 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "XP pushes integration to happen continuously instead of near the end. The workflow does not by itself show that tests were written before the code, so it is not evidence of TDD.",
-      "optional": false
+      "optional": false,
+      "tricky": false
+    },
+    {
+      "id": "W9.7-17",
+      "type": "MCQ",
+      "week": 9,
+      "topic": "[W9.7] SDLC Process Models (continued)",
+      "topicId": "W9.7b",
+      "sources": [
+        "W9.7b"
+      ],
+      "subtopic": "Tricky: Sprint rules",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Which statement about Scrum is incorrect?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Every Sprint in a project has the same length.",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "Within a Sprint, the Sprint Goal stays fixed, but the plan for reaching it can change.",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "A Sprint can be extended if its Sprint Goal has not been reached yet.",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "text": "The Sprint Review inspects the Increment; the Sprint Retrospective inspects how the team worked.",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "The Sprint Backlog is the set of Product Backlog items selected for the current Sprint.",
+          "correct": false
+        }
+      ],
+      "explanation": "A Sprint is time-boxed and must end on time; unfinished work returns to the Product Backlog. Every Sprint has the same length, and the plan, but not the Sprint Goal, can change within it.",
+      "optional": false,
+      "tricky": true
+    },
+    {
+      "id": "W9.7-18",
+      "type": "MCQ",
+      "week": 9,
+      "topic": "[W9.7] SDLC Process Models (continued)",
+      "topicId": "W9.7a",
+      "sources": [
+        "W9.7a"
+      ],
+      "subtopic": "Tricky: Reading the Agile Manifesto",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Which statement about the Agile Manifesto is incorrect?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It values individuals and interactions over processes and tools.",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "It values working software over comprehensive documentation.",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "It values responding to change over following a plan.",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "It values customer collaboration over contract negotiation.",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "It says items on the right, like documentation, have no value.",
+          "correct": true
+        }
+      ],
+      "explanation": "The manifesto says that while there is value in the items on the right, the items on the left are valued more. It does not say documentation, plans, contracts or processes have no value.",
+      "optional": false,
+      "tricky": true
     },
     {
       "id": "W9.8-01",
@@ -16930,7 +19433,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Developer-as-user documentation, such as API documentation and tutorials, explains how to use a component. Developer-as-maintainer documentation explains its internals.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.8-02",
@@ -16968,7 +19472,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Tutorials are learning-oriented, how-to guides goal-oriented, explanation understanding-oriented and reference information-oriented: a lesson, a series of steps, background and context, and an accurate and complete description.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.8-03",
@@ -17006,7 +19511,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Text formats work well with revision control; writer-friendly source formats, static site generators and text-based diagramming tools such as PlantUML support this.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.8-04",
@@ -17049,7 +19555,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Accuracy and comprehensiveness are not enough. Diagrams should appear where they explain something; separate sections per artifact type signal a misunderstanding of the documentation's purpose, and repetition adds no value.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.8-05",
@@ -17087,7 +19594,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A top-down document is structured like an upside-down tree, from the overall system to components, so readers need not understand the whole system.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.8-06",
@@ -17125,7 +19633,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Writing and maintaining documentation has a cost; documentation should complement the code rather than restate it.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.8-07",
@@ -17165,7 +19674,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A top-down description starts with the high-level view and drills down, so a reader interested in one component can skip to it.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W9.8-08",
@@ -17205,7 +19715,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Minimal-but-sufficient documentation avoids repeating chunks of text when several designs are similar.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W10.1-01",
@@ -17243,7 +19754,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Design patterns are refined solutions to recurring design problems; the term was popularised by the book by the \"Gang of Four\", but the concept is not limited to techniques they proposed.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W10.1-02",
@@ -17286,7 +19798,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Context, problem and solution are the core. Anti-patterns, consequences and other useful information (code examples, known uses, related patterns) are optional.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W10.1-03",
@@ -17324,7 +19837,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The Singleton context is that certain classes should have no more than one instance. A private constructor is part of the solution, not the reason; hiding internals is the Facade pattern.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W10.1-04",
@@ -17363,7 +19877,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The constructor is private so others cannot instantiate the class at will; the instance is kept in a private static variable and reached through a public static method, which creates it on first use.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W10.1-05",
@@ -17401,7 +19916,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Singleton is easy to apply and effective, but it has significant cons: global-variable-like coupling, objects that are hard to replace with stubs, and data carried from one test to another. Speed is not among them. The course suggests using it only when multiple instances could be created by mistake and that would have real negative consequences.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W10.1-06",
@@ -17439,7 +19955,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The Facade pattern places a class between a component's internals and its users so that all access to the component goes through the facade, without exposing internal details.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W10.1-07",
@@ -17477,7 +19994,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The pattern lets some part of the code execute commands without knowing each command type, via polymorphism: the invoker treats every command as the general type and calls `execute()`.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W10.1-08",
@@ -17515,7 +20033,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The Client creates a ConcreteCommand and passes it to the Invoker; the Invoker issues the request by calling `execute()`; the Receiver is what the command acts on.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W10.1-09",
@@ -17553,7 +20072,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A single class duplicates data and invites inconsistency; a class per title is the anti-pattern. The solution represents each copy by two objects, separating common and unique information.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W10.1-10",
@@ -17591,7 +20111,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A `Car` is an occurrence of a `CarModel`, and an issue is an occurrence of a magazine. A wheel is part of a car and a member is part of a club — 'part of', not 'occurrence of'.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W10.1-11",
@@ -17632,7 +20153,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The Command pattern has a general command type that can be executed without knowledge of the specific command. The parser plays the client that creates concrete commands, and the model is what the commands act on.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W10.1-12",
@@ -17673,7 +20195,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The Facade pattern lets other components use a component's functionality through a class that sits in front of its internals.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W10.1-13",
@@ -17713,7 +20236,52 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Because dependencies are handed in through constructors and typed as interfaces, tests can supply stubs — something that is difficult when code reaches a singleton through a static method.",
-      "optional": false
+      "optional": false,
+      "tricky": false
+    },
+    {
+      "id": "W10.1-14",
+      "type": "MCQ",
+      "week": 10,
+      "topic": "[W10.1] Design Patterns",
+      "topicId": "W10.1e",
+      "sources": [
+        "W10.1e"
+      ],
+      "subtopic": "Tricky: When to use Singleton",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Which is the strongest reason to apply the Singleton pattern to a class?",
+      "options": [
+        {
+          "key": "A",
+          "text": "You want to access the object easily from anywhere in the code.",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "You want a class with a private constructor.",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "You want to replace the object with a stub easily during testing.",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "You want one class to hold all the functionality of a component.",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "A second instance created by mistake would cause real harm.",
+          "correct": true
+        }
+      ],
+      "explanation": "Singleton has real costs: it acts like a global variable that increases coupling, makes stubbing harder because static methods cannot be overridden, and carries data between tests. The course recommends it only when one instance is required, more could be created by mistake, and that would have real negative consequences. Easy global access is a pro, not a reason on its own.",
+      "optional": false,
+      "tricky": true
     },
     {
       "id": "W10.2-01",
@@ -17751,7 +20319,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A defensive programmer proactively tries to eliminate any room for things to go wrong — for example by returning a defensive copy instead of an internal object.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W10.2-02",
@@ -17789,7 +20358,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Returning a defensive copy removes the possibility that code outside the class changes internal state that was not meant to be modified.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W10.2-03",
@@ -17827,7 +20397,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "When an association is compulsory, a defensive programmer enforces it in code: the constructor requires a guarantor and both constructor and setter reject `null`.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W10.2-04",
@@ -17865,7 +20436,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A bidirectional association is emulated with a variable in each class. If the two are not kept consistent, object references disagree — referential integrity is violated. Defensive setters update both ends.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W10.2-05",
@@ -17903,7 +20475,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "It is not necessary to be 100% defensive all the time. The suitable degree depends on how critical the system is, who else will use the code, language support and the overhead.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W10.2-06",
@@ -17941,7 +20514,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "DbC requires formal, precise and verifiable interface specifications. In the defensive approach the code first checks whether preconditions are met and typically throws exceptions if not.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W10.2-07",
@@ -17979,7 +20553,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "DbC is an approach to specifying interfaces and can be used within an OOP solution. Eiffel supports it natively; languages without built-in support, such as Java and C++, can use assertions.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W10.2-08",
@@ -18019,7 +20594,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "For a compulsory association that cannot change once formed, the defensive approach is a constructor that rejects null and no setter.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W10.2-09",
@@ -18059,7 +20635,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Defensive programming leaves no room for things to go wrong: by returning a copy, callers cannot corrupt the multimap's own state.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W10.2-10",
@@ -18100,7 +20677,53 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Under DbC the operation's behavior is specified precisely in the API, including preconditions, and the caller is responsible for ensuring they hold.",
-      "optional": true
+      "optional": true,
+      "tricky": false
+    },
+    {
+      "id": "W10.2-11",
+      "type": "MCQ",
+      "week": 10,
+      "topic": "[W10.2] Defensive Programming",
+      "topicId": "W10.2a",
+      "sources": [
+        "W10.2a",
+        "W10.2e"
+      ],
+      "subtopic": "Tricky: How defensive to be",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Which statement is incorrect?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Returning a copy of an internal object stops callers from changing the internal state.",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "Defensive code can be more complicated and slower.",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "How defensive to be depends on factors such as how critical the system is.",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "Code used only by its author should be as defensive as a public library.",
+          "correct": true
+        },
+        {
+          "key": "E",
+          "text": "Checking for null in both the constructor and the setter enforces a compulsory association.",
+          "correct": false
+        }
+      ],
+      "explanation": "You need not be fully defensive all the time: how defensive to be depends on factors such as how critical the system is and whether other programmers will use the code. Defensive copies protect internal state, and null checks in the constructor and setter enforce a compulsory association, at some cost in complexity and speed.",
+      "optional": false,
+      "tricky": true
     },
     {
       "id": "W10.3-01",
@@ -18138,7 +20761,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Every test case adds to the cost of testing, so test cases must be designed to make the best use of testing resources.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W10.3-02",
@@ -18176,7 +20800,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Effectiveness is the percentage of existing bugs found, which is equal here. Efficiency is the rate of success — bugs found per test case — which is higher for A.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W10.3-03",
@@ -18214,7 +20839,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A test that targets a fault already covered adds cost without adding fault-finding ability.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W10.3-04",
@@ -18252,7 +20878,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A negative test case is designed to produce a behavior indicating an invalid or unexpected situation; a positive one is designed to produce expected, valid behavior.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W10.3-05",
@@ -18290,7 +20917,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Black-box is also called specification-based or responsibility-based; white-box is also called glass-box, structured or implementation-based. Gray-box design uses some important information about the implementation.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W10.3-06",
@@ -18328,7 +20956,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Gray-box design uses some important information about the implementation, without designing the tests entirely from the code.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W10.3-07",
@@ -18366,7 +20995,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Use cases do not specify exact data, so the tester still chooses data using equivalence partitions and boundary values; one use case can yield many test cases.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W10.3-08",
@@ -18406,7 +21036,52 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "White-box design uses what is known about the SUT's code; here it is used to avoid redundant test cases, which also makes the testing more efficient.",
-      "optional": false
+      "optional": false,
+      "tricky": false
+    },
+    {
+      "id": "W10.3-09",
+      "type": "MCQ",
+      "week": 10,
+      "topic": "[W10.3] Test Cases: Intro",
+      "topicId": "W10.3c",
+      "sources": [
+        "W10.3c"
+      ],
+      "subtopic": "Tricky: Gray-box test design",
+      "basis": "body",
+      "ab3": [],
+      "stem": "A tester learns that `sort()` uses one algorithm for lists shorter than 1000 items and another for longer lists. The tester then adds test cases for both sizes. Which approach is this?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Black-box",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "Gray-box",
+          "correct": true
+        },
+        {
+          "key": "C",
+          "text": "White-box",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "Exploratory",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "Scripted",
+          "correct": false
+        }
+      ],
+      "explanation": "Gray-box test design uses some important information about the implementation without basing every test on the code. This is the course's own gray-box example.",
+      "optional": false,
+      "tricky": true
     },
     {
       "id": "W10.4-01",
@@ -18444,7 +21119,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A range of inputs is treated the same way inside the SUT; an equivalence partition is a group of test inputs likely to be processed in the same way.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W10.4-02",
@@ -18482,7 +21158,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Testing many inputs from the same partition is unlikely to find new bugs, while missing a partition can let bugs go unnoticed. EPs are usually derived from the specification.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W10.4-03",
@@ -18520,7 +21197,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The values below the range, in the range and above the range are each likely to be processed in the same way. EP is a heuristic, so another tester might merge the two invalid partitions.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W10.4-04",
@@ -18558,7 +21236,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The 50- and 40-character strings both fall in the valid partition, so testing both adds least. Between them, the boundary value (50) is the more useful one to keep.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W10.4-05",
@@ -18596,7 +21275,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Partitions group inputs processed alike, which need not be contiguous. When an input has few possible values each handled uniquely (such as an enum), each value can be a partition by itself.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W10.4-06",
@@ -18634,7 +21314,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Everything that can influence the method's behavior counts: for `push`, the stack (full or not full), the argument (null or not null) and a global `FREEZE` flag (true or false).",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W10.4-07",
@@ -18674,7 +21355,52 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Equivalence partitioning groups inputs likely to be processed in the same way, so all partitions get tested without testing many inputs from the same one.",
-      "optional": false
+      "optional": false,
+      "tricky": false
+    },
+    {
+      "id": "W10.4-08",
+      "type": "MCQ",
+      "week": 10,
+      "topic": "[W10.4] Test Cases: Equivalence Partitioning",
+      "topicId": "W10.4b",
+      "sources": [
+        "W10.4b"
+      ],
+      "subtopic": "Tricky: Partitions for a fixed set of values",
+      "basis": "panel",
+      "ab3": [],
+      "stem": "`isValidFlag(String s)` returns true if `s` is one of \"F\", \"T\" or \"D\". The comparison is case-sensitive. Which equivalence partitions are most appropriate?",
+      "options": [
+        {
+          "key": "A",
+          "text": "[\"F\", \"T\", \"D\"] [any other string]",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "[\"F\"] [\"T\"] [\"D\"] [any other string]",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "[\"F\", \"T\", \"D\", \"f\", \"t\", \"d\"] [any other string] [null]",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "[\"F\"] [\"T\"] [\"D\"] [\"f\", \"t\", \"d\"] [any other string] [null]",
+          "correct": true
+        },
+        {
+          "key": "E",
+          "text": "[strings of length 1] [strings of other lengths]",
+          "correct": false
+        }
+      ],
+      "explanation": "Each valid value may be handled in its own way, lower-case versions are a likely error-prone group because the comparison is case-sensitive, and null is a separate partition. This is the course's own example.",
+      "optional": false,
+      "tricky": true
     },
     {
       "id": "W10.5-01",
@@ -18712,7 +21438,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "End points of partitions are often used in branching instructions (e.g. `x > 0` written instead of `x >= 0`), so values near boundaries are more likely to find bugs.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W10.5-02",
@@ -18751,7 +21478,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "BVA merely suggests that values on and around a boundary are more likely to cause errors. You should still test non-boundary values.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W10.5-03",
@@ -18789,7 +21517,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The boundary values are 1 and 12; values just below and just above each boundary are tested as well.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W10.5-04",
@@ -18827,7 +21556,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Boundaries follow the dimension of interest; for length they are the shortest and longest possible strings. Some partitions, such as prime numbers, have no specific boundary.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W10.5-05",
@@ -18868,7 +21598,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "BVA suggests picking values at and next to partition boundaries; a 2-digit and a 3-digit number probe the minimum-length boundary directly.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.1-01",
@@ -18906,7 +21637,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "MVC addresses the high coupling that results from the interlinked nature of storing, displaying and changing information.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.1-02",
@@ -18944,7 +21676,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The Model maintains the application state and operations on it; the View presents information and UI elements; the Controller interprets input and invokes operations on the model or updates to the view. The UI is typically the View plus the Controller.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.1-03",
@@ -18982,7 +21715,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "In the Observer pattern the observed object keeps a list of observers typed by an interface and calls `update()` on each when its data changes, without knowing their concrete classes.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.1-04",
@@ -19020,7 +21754,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The Observable is unaware of the exact nature of its observers; it deals with them only through the Observer interface, and any number can subscribe.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.1-05",
@@ -19058,7 +21793,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The Gang of Four book contains 23 patterns in three categories: creational, structural and behavioral.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W11.1-06",
@@ -19096,7 +21832,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Singleton is creational, Facade is structural, and Observer and Command are behavioral.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W11.1-07",
@@ -19134,7 +21871,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Patterns bring overhead such as more classes or levels of abstraction, so they should not be overused. Before applying one, check that it gives a substantial improvement and that the trade-offs are acceptable; a pattern can be overkill.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W11.1-08",
@@ -19172,7 +21910,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The course's stock inventory case study combines Abstraction Occurrence, Facade, MVC and Observer, with Singleton applicable to the facade class.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W11.1-09",
@@ -19210,7 +21949,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Design principles vary in formality — rules, opinions, rules of thumb, observations and axioms — and are more general than patterns.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W11.1-10",
@@ -19248,7 +21988,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Patterns exist for analysis, design, testing, architecture and project management. Abstraction Occurrence is described as more of an analysis pattern, and MVC as more of an architectural pattern.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W11.1-11",
@@ -19289,7 +22030,140 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The UI observes the model's data and is notified of changes, while the observed side is not coupled to its observers. JavaFX has built-in support for the Observer pattern.",
-      "optional": false
+      "optional": false,
+      "tricky": false
+    },
+    {
+      "id": "W11.1-12",
+      "type": "MCQ",
+      "week": 11,
+      "topic": "[W11.1] More Design Patterns",
+      "topicId": "W11.1b",
+      "sources": [
+        "W11.1b"
+      ],
+      "subtopic": "Tricky: Observer coupling",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Which statement about the Observer pattern is incorrect?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The observed object does not want to be coupled to the objects observing it.",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "Communication is forced through an interface known to both parties.",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "After being notified, observers may pull the data they need from the observed object.",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "The observed object must know each observer's concrete class so it can call the right update method.",
+          "correct": true
+        },
+        {
+          "key": "E",
+          "text": "Observers subscribe (e.g., via an `addUi(Observer)` method) to receive updates.",
+          "correct": false
+        }
+      ],
+      "explanation": "In the Observer pattern the observed object knows only the Observer interface, never the concrete observer classes; that is how it avoids being coupled to them. Observers subscribe, are notified through the interface, and may then pull the data they need.",
+      "optional": false,
+      "tricky": true
+    },
+    {
+      "id": "W11.1-13",
+      "type": "MCQ",
+      "week": 11,
+      "topic": "[W11.1] More Design Patterns",
+      "topicId": "W11.1a",
+      "sources": [
+        "W11.1a"
+      ],
+      "subtopic": "Tricky: MVC responsibilities",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Which statement about MVC is incorrect?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The UI is typically the combination of the View and the Controller.",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "In a simple UI with only one view, the Controller and the View can be one class.",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "The Model may notify interested components when its state changes.",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "The Controller interprets user input and invokes operations on the Model.",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "The View must never read from the Model; all data must come through the Controller.",
+          "correct": true
+        }
+      ],
+      "explanation": "The View presents information it pulls from the Model or from data supplied by the Controller, depending on the design. The UI is typically View plus Controller, which can be one class in a simple UI.",
+      "optional": false,
+      "tricky": true
+    },
+    {
+      "id": "W11.1-14",
+      "type": "MRQ",
+      "week": 11,
+      "topic": "[W11.1] More Design Patterns",
+      "topicId": "W11.1b",
+      "sources": [
+        "W11.1b"
+      ],
+      "subtopic": "Tricky: Spotting patterns in a design",
+      "basis": "body",
+      "ab3": [],
+      "stem": "A Notifier component is designed as follows. Class `Hub` has a private constructor and a public static `getInstance()` method. Classes outside the component use it only through `Hub`, which forwards requests to the internal `Queue` and `Formatter` classes. `Hub` keeps a `List<Listener>`; `Listener` is an interface implemented by the internal classes `EmailSender` and `SmsSender`, which register via `hub.subscribe(listener)`. On each new message, `Hub` calls `onMessage()` on every listener. Which design patterns are likely used? Select all that apply.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Singleton",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "text": "Command",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "Facade",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "text": "MVC",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "Observer",
+          "correct": true
+        }
+      ],
+      "explanation": "A private constructor with a static `getInstance()` is Singleton. All outside access going through one class that hides the internals is Facade. Notifying a list of subscribers through a shared interface is Observer. No command objects are stored and executed, so it is not Command, and there is no model-view-controller split.",
+      "optional": false,
+      "tricky": true
     },
     {
       "id": "W11.2-01",
@@ -19327,7 +22201,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "An architectural style is a reusable way of organizing the major parts of a system. Layered is about code organization, monolithic about packaging and deployment, event-driven about what triggers work, and client-server about who requests and who provides.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.2-02",
@@ -19365,7 +22240,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Layering does not require distribution and does not imply it. In both strict and relaxed layering, dependencies never point back up.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.2-03",
@@ -19403,7 +22279,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Layers are not tiers, although \"n-tier\" is often used loosely to mean layered. A desktop app can have several layers and run as a single tier.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.2-04",
@@ -19441,7 +22318,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The term describes how a system is deployed, not how well it is organized, and one deployable unit may run as several processes or copies.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.2-05",
@@ -19480,7 +22358,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A modular monolith keeps building, testing and debugging simple while encouraging clear responsibilities. A network boundary should be added only when a concrete requirement justifies its costs.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.2-06",
@@ -19518,7 +22397,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "An emitter raises an event and consumers react to it, with an event dispatching mechanism routing events to consumers. GUI code, where a click event is delivered to a registered handler, is event-driven.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.2-07",
@@ -19556,7 +22436,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A new consumer can subscribe without changing the emitter, but the list of consumers is held by the framework or broker, so it is hard to see at the point of emission what happens when an event is raised.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.2-08",
@@ -19594,7 +22475,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "With publish-subscribe the emitter need not know its consumers, and one event can reach any number of them.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.2-09",
@@ -19632,7 +22514,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A server provides a capability or data, and one or more clients use it; sharing data or processing among several installations is the most common reason.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.2-10",
@@ -19670,7 +22553,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A network boundary adds latency, partial failure, version compatibility and security concerns: a timeout does not reveal whether the server failed before or after doing the work, a new server may receive requests from an old client, and the server must decide who may read or change shared data. Remote calls still return results, and both sides may use the same language.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.2-11",
@@ -19708,7 +22592,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "\"Micro\" does not necessarily mean small: independent deployability around a focused responsibility matters more than size, and each service usually owns the data behind its interface.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.2-12",
@@ -19746,7 +22631,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Microservices trade operational simplicity for team and deployment independence. With a monolith you build and inspect one thing; with microservices you must start and coordinate many.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.2-13",
@@ -19784,7 +22670,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Both are deployment approaches, not architectural styles, and neither is required for microservices. Docker is a well-known container tool; AWS Lambda is a well-known serverless service.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.2-14",
@@ -19822,7 +22709,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "In pipes-and-filters, data flows through a sequence of steps that each transform it and pass it on. Peer-to-peer has each participant act as both client and server; a plug-in architecture has a minimal core with optional separately written features.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W11.2-15",
@@ -19863,7 +22751,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A monolith is deployed as a single unit; a modular monolith is additionally organized into well-defined components. Components are not tiers unless they are deployed separately.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.2-16",
@@ -19904,7 +22793,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "In relaxed layering a layer may use any lower layer, skipping intermediates, while dependencies still never point back up. The course's similar invoice manager is described the same way.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.2-17",
@@ -19944,7 +22834,142 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The UI framework delivers the event to a registered handler instead of the text field containing the follow-up logic. If you have written a GUI, you have written event-driven code.",
-      "optional": false
+      "optional": false,
+      "tricky": false
+    },
+    {
+      "id": "W11.2-18",
+      "type": "MCQ",
+      "week": 11,
+      "topic": "[W11.2] Architectural Styles",
+      "topicId": "W11.2c",
+      "sources": [
+        "W11.2c"
+      ],
+      "subtopic": "Tricky: What a monolith is",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Which statement about the monolithic style is incorrect?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A monolith is built and released as a single deployable unit.",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "A monolith may run as many identical copies behind a load balancer.",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "'Monolith' describes how a system is deployed, not how well it is organized.",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "A modular monolith is usually a sensible starting point for one team building one product.",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "A system launched as several processes cannot be a monolith.",
+          "correct": true
+        }
+      ],
+      "explanation": "A monolith is one deployable unit, built and released as a whole. That does not mean one running process: it may be launched as several processes or run as many identical copies. 'Monolith' describes deployment, not how well the code is organized.",
+      "optional": false,
+      "tricky": true
+    },
+    {
+      "id": "W11.2-19",
+      "type": "MCQ",
+      "week": 11,
+      "topic": "[W11.2] Architectural Styles",
+      "topicId": "W11.2f",
+      "sources": [
+        "W11.2f",
+        "W11.2e",
+        "W11.2b"
+      ],
+      "subtopic": "Tricky: Services, tiers and layers",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Which statement is incorrect?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A substantial payment service cannot be a microservice, because 'micro' means small.",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "text": "A tier is a separately deployed part, not necessarily one physical machine.",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "A good interface can limit, but not entirely avoid, the impact of moving to client-server.",
+          "correct": false
+        },
+        {
+          "key": "D",
+          "text": "Callers of a service depend on its published interface, not its programming language.",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "Layering neither requires nor implies distribution.",
+          "correct": false
+        }
+      ],
+      "explanation": "In microservices, 'micro' does not mean small: independent deployability around a focused responsibility matters far more than size. A tier is a separately deployed part, a good interface limits but does not avoid the cost of moving to client-server, services are used through published interfaces, and layering does not imply distribution.",
+      "optional": false,
+      "tricky": true
+    },
+    {
+      "id": "W11.2-20",
+      "type": "MRQ",
+      "week": 11,
+      "topic": "[W11.2] Architectural Styles",
+      "topicId": "W11.2d",
+      "sources": [
+        "W11.2d"
+      ],
+      "subtopic": "Tricky: Event-driven style",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Which statements about the event-driven style are correct? Select all that apply.",
+      "options": [
+        {
+          "key": "A",
+          "text": "A GUI button click is usually local, and not strictly synchronous.",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "text": "With publish-subscribe, the list of consumers no longer exists anywhere.",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "A new consumer can subscribe without changing the emitter.",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "text": "Event-driven systems must be distributed across a network.",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "Event delivery may be synchronous or asynchronous.",
+          "correct": true
+        }
+      ],
+      "explanation": "The consumer list still exists, held by the framework or broker; it is just not visible in the emitter, which is why traceability drops. A GUI click is local and usually queued rather than strictly synchronous. Events can be local or distributed, synchronous or asynchronous, and a new consumer can subscribe without the emitter changing.",
+      "optional": false,
+      "tricky": true
     },
     {
       "id": "W11.3-01",
@@ -19982,7 +23007,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "All combinations have a higher chance of finding bugs but need too many test cases, so smarter ways to combine inputs are needed.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.3-02",
@@ -20020,7 +23046,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "All combinations multiplies the number of values: 3 × 3 × 2 = 18.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.3-03",
@@ -20058,7 +23085,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Each test input must appear at least once, so the input with the most values (three) determines the minimum.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.3-04",
@@ -20096,7 +23124,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "All pairs is a middle ground between all combinations and at least once: it yields fewer test cases than all combinations and more than at least once.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.3-05",
@@ -20134,7 +23163,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "It is used when the set produced by another strategy is too big to run in full.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.3-06",
@@ -20172,7 +23202,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The heuristic is that each valid input must appear at least once in a positive test case. A case with Cherry and a valid price is needed.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.3-07",
@@ -20210,7 +23241,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "To verify that a particular invalid input is handled, test it without combining it with other invalid inputs. Combinations of invalid inputs are still worth testing afterwards.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.3-08",
@@ -20248,7 +23280,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The heuristics guide the choice of test cases but do not fix how many are needed.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.3-09",
@@ -20286,7 +23319,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "When inputs depend on each other, some combinations are themselves invalid. Other cases must keep the remaining inputs valid so that each tests only what it targets.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.3-10",
@@ -20326,7 +23360,52 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "If several invalid inputs are combined, a passing test cannot show which one the SUT reacted to.",
-      "optional": false
+      "optional": false,
+      "tricky": false
+    },
+    {
+      "id": "W11.3-11",
+      "type": "MCQ",
+      "week": 11,
+      "topic": "[W11.3] Test Cases: Combining Multiple Inputs",
+      "topicId": "W11.3b",
+      "sources": [
+        "W11.3b"
+      ],
+      "subtopic": "Tricky: Counting all-pairs test cases",
+      "basis": "panel",
+      "ab3": [],
+      "stem": "Inputs: `p1` ∈ {a, b, c}, `p2` ∈ {1, 2, 3}, `p3` ∈ {T, F}. What is the smallest number of test cases for the all pairs strategy?",
+      "options": [
+        {
+          "key": "A",
+          "text": "3",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "6",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "9",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "text": "18",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "21",
+          "correct": false
+        }
+      ],
+      "explanation": "Inputs p1 and p2 alone need 3 × 3 = 9 combinations, and 9 test cases can also cover every p1–p3 and p2–p3 pair. 21 counts pairs to cover, not test cases, since one test case covers three pairs; 18 is all combinations and 3 is at least once.",
+      "optional": false,
+      "tricky": true
     },
     {
       "id": "W11.4-01",
@@ -20364,7 +23443,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Testing is the most common QA activity, but QA also includes complementary techniques such as static analysis, code reviews and formal verification.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.4-02",
@@ -20402,7 +23482,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Quality assurance = validation + verification. Validation asks whether the requirements are correct; verification asks whether they are implemented correctly.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.4-03",
@@ -20440,7 +23521,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Developer testing is more about verification and acceptance testing more about validation, but which category an activity falls into is not that important; what matters is that both are done. A system crash is more likely a verification failure.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.4-04",
@@ -20478,7 +23560,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Testing can show only the presence of errors. Formal verification proves compliance with the specification, not the software's actual utility, and it is expensive because it needs specialised notations and knowledge.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.4-05",
@@ -20519,7 +23602,54 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "QA uses testing together with complementary techniques such as static analysis. Developer tests check the implementation against intended behavior (verification); they cannot show that the requirements themselves are right.",
-      "optional": false
+      "optional": false,
+      "tricky": false
+    },
+    {
+      "id": "W11.4-06",
+      "type": "MRQ",
+      "week": 11,
+      "topic": "[W11.4] Other QA Techniques",
+      "topicId": "W11.4c",
+      "sources": [
+        "W11.4c",
+        "W11.4b",
+        "W11.4a"
+      ],
+      "subtopic": "Tricky: Verification, validation and formal methods",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Which statements are correct? Select all that apply.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Formal verification proves compliance with the specification, not the usefulness of the software.",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "text": "Testing can prove the absence of bugs if 100% path coverage is reached.",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "Validation asks whether we are building the right system.",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "text": "Formal verification is cheap enough to be the usual QA technique for everyday apps.",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "Static analysis, code reviews and formal verification complement testing.",
+          "correct": true
+        }
+      ],
+      "explanation": "Formal verification proves compliance with the specification, not the software's usefulness, and its cost keeps it mostly to safety-critical software. Testing can show the presence of bugs, not their absence. Validation asks whether we are building the right system, and techniques such as static analysis, code reviews and formal verification complement testing.",
+      "optional": false,
+      "tricky": true
     },
     {
       "id": "W11.5-01",
@@ -20557,7 +23687,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Every engineer needs enough knowledge to recognise common risks, make safer decisions and know when expert help is needed.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.5-02",
@@ -20595,7 +23726,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The security mindset asks what is being trusted and what someone could do if that trust is misplaced. It is not the belief that every user is malicious; software must stay safe when inputs are mistaken, unusual, corrupted or hostile.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.5-03",
@@ -20633,7 +23765,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Integrity asks whether information and behavior have remained correct and free from improper change. Reading another's registration would violate confidentiality; the service being unusable at peak time would violate availability.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.5-04",
@@ -20676,7 +23809,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "An attack is an attempt to exploit a vulnerability. An asset is something worth protecting, and risk is the likelihood of a threat combined with the seriousness of its impact.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.5-05",
@@ -20714,7 +23848,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Authentication establishes which identity is making a request; authorization decides whether that identity may perform a specific action on a specific resource. A user can be authenticated yet unauthorized.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.5-06",
@@ -20752,7 +23887,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Security is about protection from unauthorized use; privacy goes further. Data that is never collected cannot later be leaked by that system.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.5-07",
@@ -20790,7 +23926,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Controls cost development time, performance and usability, so they are chosen where their benefits justify the costs. A useful security claim says what is protected, from whom, under what assumptions.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.5-08",
@@ -20828,7 +23965,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Injection occurs when a system interprets untrusted data as code or commands. XSS is untrusted content executing as script in another user's browser; broken access control lets someone act without authorization.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.5-09",
@@ -20866,7 +24004,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The value comes from the questions, not the format, and it starts with what matters — assets and stakeholders — rather than a list of attacks. Trust should be earned at each boundary rather than inherited from where data was first seen.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W11.5-10",
@@ -20904,7 +24043,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Agreeing the rule in advance means two people analysing the same threat reach the same answer. Budget should not go to exciting but implausible attacks while ordinary permission checks are ignored.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W11.5-11",
@@ -20942,7 +24082,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A risk can be reduced with a control, removed by dropping the feature or data, or accepted — and acceptance is legitimate only when recorded with a reason, an owner and a date to reconsider. Not every risk gets a control, and a control is only a claim until it has been reviewed or tested.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W11.5-12",
@@ -20980,7 +24121,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Deny by default refuses access unless a rule explicitly permits it. Minimizing the attack surface means reducing the features, interfaces, data, permissions and dependencies available to be attacked.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W11.5-13",
@@ -21018,7 +24160,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "When something goes wrong, the failure should deny rather than allow. This trades availability for confidentiality and integrity.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W11.5-14",
@@ -21056,7 +24199,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Authentication, password storage, encryption and session management are easy to get subtly wrong. Password facilities are deliberately expensive to compute and salt each password separately, so an ordinary fast hash is unsuitable.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W11.5-15",
@@ -21094,7 +24238,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Validation, separation from commands (e.g. parameterized queries) and output encoding protect different boundaries, and none replaces another.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W11.5-16",
@@ -21132,7 +24277,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Client-side validation improves usability but is not a security boundary, because requests can be crafted without using the form.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W11.5-17",
@@ -21170,7 +24316,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Executable commands should not be built by concatenating untrusted strings. Output encoding addresses a different boundary — placing data into structured output such as a web page.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W11.5-18",
@@ -21208,7 +24355,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "After identifying the requester, the server authorizes the particular action on the particular resource, and applies the same rule to every path to that action.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W11.5-19",
@@ -21251,7 +24399,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Secrets belong in a store built for the purpose and are supplied by the deployment, not committed with the code. The ecosystem's lock file, which records the exact resolved versions, should be committed. Reused code runs with the permissions of your software and so becomes part of its security. A clean scan does not prove security; verification needs both tools and human reasoning.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W11.5-20",
@@ -21289,7 +24438,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Security needs are stated as testable properties early, and the analysis is revisited whenever an important assumption changes — a new kind of user, new sensitive data, a new dependency or a changed trust boundary.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W11.5-21",
@@ -21327,7 +24477,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Withholding details until those responsible have had a reasonable chance to act is called coordinated disclosure. For someone else's system, report first and contain only what you are authorized to touch.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W11.5-22",
@@ -21365,7 +24516,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "AI-generated code must earn its place through understanding, review and verification; fluency, speed, compilation or generated tests are not evidence of security. The more a tool can act, the more least privilege and explicit approval matter.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W11.5-23",
@@ -21403,7 +24555,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Suggestions from the tool are hypotheses. Independent checks, adversarial tests and tracing untrusted data through the change are needed before accepting responsibility for it.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W11.5-24",
@@ -21444,7 +24597,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Validation checks that data is acceptable for its intended purpose as early as practical. The check sits at the point where user input enters the application, and it describes what is allowed rather than listing what is forbidden.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W11.5-25",
@@ -21484,7 +24638,52 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Data read from a file may have been edited or corrupted since the app wrote it, so it is validated again before it becomes model data.",
-      "optional": true
+      "optional": true,
+      "tricky": false
+    },
+    {
+      "id": "W11.5-26",
+      "type": "MCQ",
+      "week": 11,
+      "topic": "[W11.5] Secure Software Engineering",
+      "topicId": "W11.5a",
+      "sources": [
+        "W11.5a"
+      ],
+      "subtopic": "Tricky: Which CIA property",
+      "basis": "body",
+      "ab3": [],
+      "stem": "In a university event system, a student crafts a request that cancels another student's registration. Which security property is primarily violated?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Confidentiality",
+          "correct": false
+        },
+        {
+          "key": "B",
+          "text": "Availability",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "Integrity",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "text": "Authentication",
+          "correct": false
+        },
+        {
+          "key": "E",
+          "text": "Usability",
+          "correct": false
+        }
+      ],
+      "explanation": "Integrity is about information staying free from improper change or destruction; cancelling someone else's registration is the course's own integrity example. Nothing was disclosed, and the service still works for others.",
+      "optional": false,
+      "tricky": true
     },
     {
       "id": "W11.6-01",
@@ -21522,7 +24721,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A reused component can be a piece of code, a subsystem or a whole system — but reuse also has costs.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.6-02",
@@ -21565,7 +24765,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Other risks are that the component may stop being maintained or that malicious code sneaks in through compromised dependencies, and it may have bugs, missing features or vulnerabilities that are not a priority for its maintainers. Reuse is not automatically less secure than in-house code, and it does not force a change of language.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.6-03",
@@ -21603,7 +24804,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Private methods are not part of a class's API, and an API is an interface rather than the source code. Defining APIs early lets a team develop components in parallel. APIs can be code-level, like the `String` API, or web-based, like the GitHub API.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.6-04",
@@ -21641,7 +24843,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Preconditions must hold before calling; postconditions describe the system afterwards and do not say what happens during the operation.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W11.6-05",
@@ -21680,7 +24883,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The steps are: read the documentation to confirm fit, check the licence, make the library accessible (for example through a dependency management tool), and call its API.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.6-06",
@@ -21718,7 +24922,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Systems in the same category share structure and execution flow, which allows large-scale reuse. A runtime environment is the defining feature of a platform.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.6-07",
@@ -21756,7 +24961,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Libraries are meant to be used as is; frameworks are meant to be customized or extended, and use inversion of control — the \"Hollywood principle\": don't call us, we'll call you.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.6-08",
@@ -21794,7 +25000,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Platforms such as JavaEE and .NET are often bundled with libraries, tools and frameworks, but what makes them platforms is the runtime environment they provide.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.6-09",
@@ -21834,7 +25041,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "With a library your code calls the library; with a framework the framework calls your code.",
-      "optional": false
+      "optional": false,
+      "tricky": false
     },
     {
       "id": "W11.6-10",
@@ -21874,7 +25082,53 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "Rather than downloading the library by hand, the project lets its dependency management tool fetch it.",
-      "optional": false
+      "optional": false,
+      "tricky": false
+    },
+    {
+      "id": "W11.6-11",
+      "type": "MRQ",
+      "week": 11,
+      "topic": "[W11.6] Reuse",
+      "topicId": "W11.6b",
+      "sources": [
+        "W11.6b",
+        "W11.6g"
+      ],
+      "subtopic": "Tricky: Costs of reuse",
+      "basis": "body",
+      "ab3": [],
+      "stem": "Which statements about reuse are correct? Select all that apply.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Malicious code can enter a product through a compromised dependency.",
+          "correct": true
+        },
+        {
+          "key": "B",
+          "text": "Bugs in a widely used library will be fixed as fast as your product needs.",
+          "correct": false
+        },
+        {
+          "key": "C",
+          "text": "A library's license may restrict how you can develop your own software.",
+          "correct": true
+        },
+        {
+          "key": "D",
+          "text": "Reused code may be overkill, making your software bigger or slower.",
+          "correct": true
+        },
+        {
+          "key": "E",
+          "text": "Your code calls a framework, but a library calls your code.",
+          "correct": false
+        }
+      ],
+      "explanation": "Reuse can bring in malicious code through compromised dependencies, licences can restrict how you develop your software, and reused code can be overkill. Flaws that matter to you may not matter to the maintainers. Your code calls a library, while a framework calls your code.",
+      "optional": false,
+      "tricky": true
     },
     {
       "id": "W11.7-01",
@@ -21912,7 +25166,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "The provider maintains hardware and software at a remote location; users pay for what they use and can scale up or down.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W11.7-02",
@@ -21950,7 +25205,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "SaaS lets applications be accessed over the network. IaaS delivers infrastructure such as virtual servers, PaaS provides a platform on which developers build applications, and FaaS runs individual functions on demand.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W11.8-01",
@@ -21988,7 +25244,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A state machine diagram views an object's life cycle as a set of states, each with its own behavior. A sequence diagram captures behavior one scenario at a time.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     },
     {
       "id": "W11.8-02",
@@ -22026,7 +25283,8 @@ globalThis.COURSE_QUESTIONS = {
         }
       ],
       "explanation": "A timing diagram focuses on timing constraints. Decomposing a class into its internal structure is the job of a composite structure diagram.",
-      "optional": true
+      "optional": true,
+      "tricky": false
     }
   ]
 };

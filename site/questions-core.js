@@ -1,13 +1,14 @@
 /* Small, dependency-free rules for the Questions page, shared by the UI and tests. */
 (function (root) {
   'use strict';
-  const LETTERS = 'ABCDE';
+  const LETTERS = 'ABCDEFGHI';
   const FLAGS = ['skipped', 'incorrect'];
-  // Type: '' (all), 'MCQ' or 'MRQ'. Scope: '' (all), 'theory' or 'ab3'.
+  // Type: '' (all), 'MCQ' or 'MRQ'. Scope: '' (all), 'theory' or 'ab3'. Set: '' (all), 'standard' or 'tricky'.
   function filtered(questions, options, flags) {
-    const {type = '', scope = '', revisitOnly = false} = options || {};
+    const {type = '', scope = '', set = '', revisitOnly = false} = options || {};
     return questions.filter(question => (!type || question.type === type)
       && (!scope || (scope === 'ab3' ? question.ab3.length > 0 : question.ab3.length === 0))
+      && (!set || (set === 'tricky') === Boolean(question.tricky))
       && (!revisitOnly || Boolean(flags[question.id])));
   }
   function pick(questions, seen, allowRepeats, previousId, random = Math.random) {
@@ -53,16 +54,30 @@
     }
     return flags;
   }
-  // Splits bank text into plain text, `inline code` and ``` fenced blocks. Rendered with textContent only.
+  // Splits bank text into plain text, `inline code`, ``` fenced blocks and diagrams. Rendered with textContent only.
+  // A diagram is ![alt text](question-assets/name.svg); any other target stays plain text.
+  const IMAGE = /!\[([^\]\n`]+)\]\((question-assets\/[a-z0-9-]+\.svg)\)/g;
+  function images(text) {
+    const parts = [];
+    let last = 0;
+    for (const match of text.matchAll(IMAGE)) {
+      if (match.index > last) parts.push({type: 'text', text: text.slice(last, match.index)});
+      parts.push({type: 'img', alt: match[1], src: './' + match[2]});
+      last = match.index + match[0].length;
+    }
+    if (last < text.length) parts.push({type: 'text', text: text.slice(last)});
+    return parts;
+  }
+  // Inline code is split out first, so a diagram token inside backticks stays code.
   function inline(text) {
     const parts = [];
     let last = 0;
     for (const match of text.matchAll(/`([^`\n]+)`/g)) {
-      if (match.index > last) parts.push({type: 'text', text: text.slice(last, match.index)});
+      if (match.index > last) parts.push(...images(text.slice(last, match.index)));
       parts.push({type: 'code', text: match[1]});
       last = match.index + match[0].length;
     }
-    if (last < text.length) parts.push({type: 'text', text: text.slice(last)});
+    if (last < text.length) parts.push(...images(text.slice(last)));
     return parts;
   }
   function tokens(text) {
